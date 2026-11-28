@@ -1,0 +1,12 @@
+[
+{"pdf_page":194,"char_errors":1,"punct_errors":0,"errors":["newinstitutionaleconomics -> new institutional economics"],"structure_issues":[],"notes":"Only defect is Latin words run together (spaces lost)."},
+{"pdf_page":284,"char_errors":0,"punct_errors":0,"errors":[],"structure_issues":[],"notes":"Clean."},
+{"pdf_page":379,"char_errors":2,"punct_errors":0,"errors":["economicrent -> economic rent","Mrs.J.Robinson -> Mrs. J. Robinson"],"structure_issues":[],"notes":"Latin spacing lost; comma after 1903-1983 is half-width in image, not counted."},
+{"pdf_page":498,"char_errors":0,"punct_errors":0,"errors":[],"structure_issues":["Last line is a library ownership stamp (Hong Kong Public Libraries), not book text; appended to the body as a paragraph"],"notes":"Body paragraph itself is exact. Page has no printed number or running header."},
+{"pdf_page":611,"char_errors":2,"punct_errors":0,"errors":["仿者 -> 仿傚者","tradesecrets -> trade secrets"],"structure_issues":[],"notes":"One dropped character; Latin spacing lost."},
+{"pdf_page":704,"char_errors":0,"punct_errors":0,"errors":[],"structure_issues":[],"notes":"Clean."},
+{"pdf_page":831,"char_errors":0,"punct_errors":1,"errors":[",'\" -> ,\""],"structure_issues":[],"notes":"Bibliography page; extra apostrophe before closing quote in McManus entry, and space lost after it (not counted). Italic titles not marked, not counted."},
+{"pdf_page":980,"char_errors":0,"punct_errors":2,"errors":["可以—公司 -> 可以——公司","吧。”” -> 吧。”"],"structure_issues":[],"notes":"Second em dash truncated to single; duplicated closing quote."},
+{"pdf_page":1121,"char_errors":2,"punct_errors":1,"errors":["ATheory -> A Theory","oftheState -> of the State","事實．上 -> 事實上"],"structure_issues":[],"notes":"Latin spacing lost in English title; stray mid-dot inserted in 事實上."},
+{"pdf_page":1254,"char_errors":3,"punct_errors":0,"errors":["註意 -> 注意","vonThünen -> von Thünen","H.S.Gordon -> H. S. Gordon"],"structure_issues":[],"notes":"註/注 counted as an error (distinct characters, not a glyph variant); Latin spacing lost twice."}
+]

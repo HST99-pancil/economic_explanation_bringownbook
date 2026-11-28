@@ -1,0 +1,134 @@
+[
+ {
+  "id": "M01",
+  "fixed": {
+   "cases": [
+    {
+     "id": "4.3-09",
+     "how": "Meade's claim that nectar and pollination had no market was a myth; a few days of field work on Washington orchards found contracts and prices, and the variation in details produced many testable implications."
+    },
+    {
+     "id": "5.1-21",
+     "how": "He sets the bees study beside his month spent tracing Pigou's footnotes on farm institutions without finding any supporting evidence, to show how an unchecked example becomes accepted 'fact' unless the details are investigated."
+    }
+   ],
+   "steps": [
+    "State what was observed, where and when, and how you know; if the fact rests on someone else's example or a chain of citations, check it.",
+    "Collect the details: the contract terms, the prices actually charged, how the arrangement varies across cases.",
+    "Ask whether the phenomenon is a regularity, not a one-off: a rare stray observation in living behaviour need not overturn a regular pattern (卷五 p. 208), but an awkward fact may not simply be set aside as an exception (卷一 p. 89).",
+    "If the user's fact cannot be confirmed, say the analysis is conditional on it rather than explain a phenomenon that may not exist."
+   ]
+  },
+  "why": "Case 2 wording overstated Pigou's footnotes as about sharecropping; step 3 relied on an uncited page and omitted his warning against treating hard cases as exceptions.",
+  "source": "audit 2026-11-28"
+ },
+ {
+  "id": "M02",
+  "fixed": {
+   "cases": [
+    {
+     "id": "1.1-06",
+     "how": "Lester inferred from managers not knowing marginal product that wages do not equal marginal value product, which he classes as denying the antecedent."
+    },
+    {
+     "id": "1.1-04",
+     "how": "Testing whether private firms produce at minimum cost is a tautology under the definition of profit-seeking, so the test can never fail and has no content."
+    },
+    {
+     "id": "3.1-13",
+     "how": "He rejects Alchian's non-profit explanation of underpriced good seats: a non-profit seller could equally well price good seats high, and the same underpricing appears in Hong Kong where non-profit operation is hard to imagine, so the hypothesis does not generalise."
+    }
+   ],
+   "steps": [
+    "Write the implication as: if this observable change occurs, this observable result follows.",
+    "Write the refuting observation (A present, B absent) and check the test is not run the wrong way (from not-A to not-B).",
+    "Check each of the five untestable forms; a tautology can become useful only once constraints narrow it.",
+    "Check the prediction is restricted: a list of possible outcomes with no limit cannot be refuted.",
+    "If facts refute it, either abandon the theory or rescue it with added conditions, and rescue only when the price of doing so is not too high."
+   ]
+  },
+  "why": "Case 3 framed the Hong Kong evidence as a failed implication, which his own contrapositive rule does not support; step 5 overstated a preference for abandonment.",
+  "source": "audit 2026-11-28"
+ },
+ {
+  "id": "M12",
+  "fixed": {
+   "move": "Competition must be constrained or rent dissipation would destroy people, and every way of constraining it (private property, rank, regulation, custom and religion) can be read as a contract, explicit or implicit, voluntary or forced. When different contracts give the same production result, as share, wage and fixed-rent contracts do, the question becomes why one is chosen, and the answer lies in transaction costs (which he later takes to include information costs, 訊息費用, in place of risk; for the firm, the cost of knowing prices). The firm is one contract replacing another, not the firm replacing the market. His working routine: first view the arrangements as variants of a piece-rate contract to see what they share, then add constraint differences to explain why they differ.",
+   "steps": [
+    "Restate the arrangement as a contract: who gives up which right to whom, on what terms, and what competition it restrains.",
+    "Check whether alternative contracts would give the same resource use if transaction costs were zero; if so, the choice among them is what needs explaining.",
+    "Reduce the alternatives to a common form (payment by measured output) to see what is the same.",
+    "Name the observable constraint (measurement cost, the cost of knowing prices or other information, enforcement) that differs across cases, and predict which contract appears where.",
+    "Do not ask whether the institution is good; ask why it is there."
+   ],
+   "li": [
+    {
+     "anchor": "L14.S4.P04",
+     "what": "Li restates Coase's firm-for-market substitution as factor contracts replacing product contracts and treats a choice of institution as a choice of contract."
+    }
+   ],
+   "aa": {
+    "counterpart": "property-rights-shape-competition",
+    "relation": "Same root (Alchian's view that the rules deciding competition are property rights, which he credits at 卷四 p. 131), extended by him: every constraint on competition, rank and custom included, is a contract, and the choice among contracts is explained by observable transaction costs rather than by comparing how systems perform. Alchian and Allen also explain firm organisation, but through team production, shirking and a monitoring owner, which he rejects as resting on unobservables and reverses (not knowing prices causes shirking).",
+    "anchors": [
+     "ch01.p02",
+     "ch01.s04.s05.p01",
+     "ch22.s04.p03"
+    ],
+    "crosswalk": [
+     "CONTRACT",
+     "FIRM",
+     "STATE"
+    ]
+   }
+  },
+  "why": "The move text and step 4 glossed his later information-cost view as 'what cannot be known'; li missed a paragraph that teaches the move; aa omitted Alchian and Allen's own, rejected, account of the firm.",
+  "source": "audit 2026-11-28"
+ },
+ {
+  "id": "M13",
+  "fixed": {
+   "aa": {
+    "counterpart": "property-rights-shape-competition",
+    "relation": "Same family: both read competition and resource use through property rights, and both split private property into use, income and transfer rights (Alchian and Allen ch02.s02.p01). His version adds ownership as a fourth right only to dismiss it, holds that leaving even part of the income undefined dissipates rent just as undefined use does (the commons), and supplies the rent-versus-tax test of how clearly the income right is defined.",
+    "anchors": [
+     "ch02.s02.p01",
+     "ch22.s05.s09.p05",
+     "ch01.p02"
+    ],
+    "crosswalk": [
+     "COASE",
+     "DISSIPATION",
+     "STATE"
+    ]
+   },
+   "pitfalls": [
+    {
+     "text": "Using taxation to redistribute income, which blurs income rights and dissipates rent.",
+     "pages": [
+      {
+       "vol": 4,
+       "page": 119
+      }
+     ]
+    },
+    {
+     "text": "Focusing on formal ownership rather than on who holds the use and income rights.",
+     "pages": [
+      {
+       "vol": 4,
+       "page": 141
+      },
+      {
+       "vol": 4,
+       "page": 142
+      }
+     ]
+    }
+   ],
+   "note": "name_zh is a descriptive phrase taken from the title of 卷四 第四章 第一節 (4.4.1)."
+  },
+  "why": "The Alchian and Allen relation credited him with a rights split their book already makes; the ownership pitfall's clearest statement is on p. 142; the note misplaced the source of name_zh.",
+  "source": "audit 2026-11-28"
+ }
+]

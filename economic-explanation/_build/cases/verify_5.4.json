@@ -1,0 +1,36 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "ok", "reason": ""},
+    {"index": 1, "verdict": "fix", "reason": "place_time says the data came from the Taiwan authorities; p. 183 says only that Alchian had him contact the relevant Taiwan authorities to ask how the data were collected, and calls the data Asian",
+     "fixed": {"place_time": "Asian agriculture (the Taiwan authorities were asked how the data had been collected); his childhood year in a Guangxi village at age eight"}},
+    {"index": 2, "verdict": "ok", "reason": ""},
+    {"index": 3, "verdict": "ok", "reason": ""},
+    {"index": 4, "verdict": "ok", "reason": "Named with one detail only, but the detail is used to argue a point of method and to reject the consumer-surplus view, so it stands as a case; it claims no more than p. 182 says."},
+    {"index": 5, "verdict": "ok", "reason": ""},
+    {"index": 6, "verdict": "ok", "reason": "A dated episode with people, a rule and a consequence (pp. 182-183, returned to on p. 192), not a bare general claim. Note p. 192 speaks of 'the West' and 'a few universities', not the United States by name; the entry's place applies to the pp. 182-183 part."},
+    {"index": 7, "verdict": "ok", "reason": "One of three listed studies, but the page gives its particulars and uses it for the argument that reliable figures are scarce."},
+    {"index": 8, "verdict": "fix", "reason": "place_time should be an empty string when the text gives none (INSTRUCTIONS field rule)",
+     "fixed": {"place_time": ""}},
+    {"index": 9, "verdict": "ok", "reason": "This is the pipeline and tanker entry (index 9, not 10). Pp. 185-186 name only Alchian ('his teacher and two authors') for the 1978 article; no co-author is named in the body. The co-authors' names appear only in the chapter's reference list on p. 193, which is outside the pages read for cases, so the source field is correct as it stands."},
+    {"index": 10, "verdict": "ok", "reason": ""},
+    {"index": 11, "verdict": "ok", "reason": ""},
+    {"index": 12, "verdict": "ok", "reason": "Stylised, but he uses it to argue about a situation: that the note's disappearance can be predicted beforehand, and that where custom holds the note is left or handed in. It is more than an illustration of a definition, so it is kept."}
+  ],
+  "missed": [
+    {
+      "name_zh": "價格分歧與需求彈性的解釋",
+      "name_en": "Price discrimination and the elasticity explanation",
+      "kind": "observed",
+      "place_time": "",
+      "phenomenon": "Different prices are charged in different markets or shops, which he calls price discrimination (價格分歧). The traditional account says the sellers face different demand elasticities.",
+      "constraint": "Whether the seller has idle resources, and whether there are information costs (訊息費用): without either, he says, price discrimination does not appear. On p. 189 he adds that his inference on this brought in transaction or institution costs (制度費用).",
+      "conclusion": "The elasticity account is logically sound but explains nothing, and elasticity cannot be measured anyway. Bringing in the presence or change of these constraints predicts when price discrimination appears and when it does not; he offers it as the first example that one cannot explain a phenomenon without knowing what it is.",
+      "problem_types": ["price-discrimination", "information-cost", "method-testing"],
+      "terms_zh": ["價格分歧", "需求彈性係數", "訊息費用", "局限轉變"],
+      "pages": [{"vol": 5, "from": 180, "to": 180}, {"vol": 5, "from": 189, "to": 189}],
+      "anchor_terms": ["價格分歧", "彈性係數"],
+      "source": "own",
+      "uncertain": ""
+    }
+  ]
+}

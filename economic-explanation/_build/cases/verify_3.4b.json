@@ -1,0 +1,45 @@
+{
+  "entries": [
+    {"index": 16, "verdict": "ok", "reason": ""},
+    {"index": 17, "verdict": "fix", "reason": "conclusion says the secret was disclosed for sale or use; the page says only that the restaurant told the customer the recipe on request, and draws no separate conclusion beyond calling the case more remarkable",
+     "fixed": {"conclusion": "No separate conclusion is drawn. He calls it an even more remarkable lawsuit than the detergent case, told alongside it where he explains that a secret passed to an outsider is hard to be paid for without the law's help."}},
+    {"index": 18, "verdict": "fix", "reason": "constraint says the right is poorly defined; the page says only that whether a trade secret counts as a property right is open to dispute. Not a duplicate of the other p. 130 entries.",
+     "fixed": {"constraint": "A secret holder can in principle stop free use but cannot forbid others from finding the secret out by fair means or their own research, so whether a trade secret is a property right at all is open to dispute; theft, illegal leakage and independent discovery are each hard to prove."}},
+    {"index": 19, "verdict": "fix", "reason": "place_time supplies 'about the 1970s' and 'patent study', which p. 130 does not say (it says only 'in those years, with an assistant'); 'or a deposit' is not on the page, which speaks of collateral being required or specified",
+     "fixed": {"place_time": "Not stated on the page (an earlier survey by him and an assistant)",
+               "phenomenon": "Among several hundred knowledge licence agreements he and an assistant surveyed, those for trade secrets were fewer than one tenth of those for patents. Trade-secret licences usually carried a requirement or stipulation of collateral (抵押); patent licences did not."}},
+    {"index": 20, "verdict": "ok", "reason": "Numbers (1975, 1,500, 320, 1976, 105) match; the two authors of the 1976 article are indeed unnamed on p. 131."},
+    {"index": 21, "verdict": "ok", "reason": ""},
+    {"index": 22, "verdict": "ok", "reason": ""},
+    {"index": 23, "verdict": "ok", "reason": ""},
+    {"index": 24, "verdict": "ok", "reason": ""},
+    {"index": 25, "verdict": "ok", "reason": ""},
+    {"index": 26, "verdict": "fix", "reason": "conclusion reads as if Gordon ignored the mechanism and then Gordon ('He') gave the mathematical proof; on p. 137 the proof is the author's own, and on p. 135 the neglect of the mechanism is a fault of the analysis (Gordon's and Knight's)",
+     "fixed": {"conclusion": "That rent is dissipated when no owner collects it is true by definition, but the analysis (Gordon's, and Knight's before it) neglected the mechanism by which it happens: in principle each competing fisher wants to reduce the dissipation. The author says he himself proved mathematically that full dissipation needs entry free of any policy restriction, identical costs and skills among fishers, and an unlimited number of them, so rent dissipation is not easy. Unlike a single patent prize, in the open sea any catch, large or small, is a reward."}},
+    {"index": 27, "verdict": "ok", "reason": "The uncertain note is right: p. 134 dates Barzel's article 1967, pp. 116 and 121 (and the reference list on p. 144) give 1968. No field states a date for it."},
+    {"index": 28, "verdict": "ok", "reason": ""},
+    {"index": 29, "verdict": "ok", "reason": ""},
+    {"index": 30, "verdict": "ok", "reason": "About one per cent, the 1970s and the three-and-a-half-year average all as printed on p. 139; nothing added from outside."},
+    {"index": 31, "verdict": "ok", "reason": ""},
+    {"index": 32, "verdict": "fix", "reason": "phenomenon makes the 1870 claim the reason natural-law discoveries could no longer be registered; p. 142 says they cannot be registered because their scope is too wide, and that after the claim there were no more lawsuits over whether something was a natural law. It should also be marked that the description of the claim is his own reading of it. Dates (1471, 1793, 1870, 1952) are as printed.",
+     "fixed": {"phenomenon": "Patents first appeared in Italy in 1471 and the US adopted them in 1793; in 1870 the US added the patent claim (佔有權), which he reads as converting the invention into an observable object or process and setting out in drawings and words what is claimed. Discoveries of natural laws cannot be registered because their scope is too wide, and after the claim was introduced there were no more lawsuits over whether something was a natural law. The once-common utility (功用) criterion faded because utility was vague, and in 1952 the US authorities decided that an application would not be refused because of how the invention was developed, ending inquiries into flashes of genius and into the inventor's research equipment."}},
+    {"index": 33, "verdict": "ok", "reason": "Nothing is supplied beyond p. 143: no country, court or case citation is added, and the 1862 date, the judge's reasoning and the two novelty points are as printed."}
+  ],
+  "missed": [
+    {
+      "name_zh": "家中物品皆曾有發明專利",
+      "name_en": "Everything in his own home was once under a patent",
+      "kind": "observed",
+      "place_time": "His own home, at the time of writing",
+      "phenomenon": "Looking round his own home, he finds hardly any object that was not at some time covered by one or more patents, although he calls himself an old-fashioned person with no taste for novelty and his furniture is nothing as rich as Ming or Qing pieces.",
+      "constraint": "not stated",
+      "conclusion": "Mankind has long been in the industrial age, and the patent system matters far more to industry than to an economy based mainly on handicraft.",
+      "problem_types": ["patents-knowledge"],
+      "terms_zh": ["發明專利", "手工藝", "工業時代"],
+      "pages": [{"vol": 3, "from": 143, "to": 143}],
+      "anchor_terms": ["遊目四顧", "家具"],
+      "source": "own",
+      "uncertain": "A short observation of two or three sentences; borderline as a case."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "ok", "reason": ""},
+    {"index": 1, "verdict": "ok", "reason": ""},
+    {"index": 2, "verdict": "ok", "reason": ""},
+    {"index": 3, "verdict": "ok", "reason": ""},
+    {"index": 4, "verdict": "ok", "reason": ""},
+    {"index": 5, "verdict": "fix", "reason": "date of the talk: the page says the author arrived at Chicago in autumn 1967 and heard the talk two months later; it does not date the talk itself to autumn 1967",
+     "fixed": {"place_time": "University of Chicago, two months after the author arrived there in autumn 1967"}},
+    {"index": 6, "verdict": "ok", "reason": ""},
+    {"index": 7, "verdict": "ok", "reason": ""},
+    {"index": 8, "verdict": "ok", "reason": ""},
+    {"index": 9, "verdict": "ok", "reason": ""},
+    {"index": 10, "verdict": "ok", "reason": "p. 69 checked against the scan: 1991, December, Sweden, over two billion and 'about ten years' all read as in the index"},
+    {"index": 11, "verdict": "ok", "reason": ""},
+    {"index": 12, "verdict": "ok", "reason": ""},
+    {"index": 13, "verdict": "ok", "reason": ""},
+    {"index": 14, "verdict": "ok", "reason": ""},
+    {"index": 15, "verdict": "ok", "reason": ""},
+    {"index": 16, "verdict": "ok", "reason": ""},
+    {"index": 17, "verdict": "fix", "reason": "the page gives the time for bonuses to fall near zero as eight to ten years, not ten years or so; place_time likewise",
+     "fixed": {"place_time": "Japan, 1970s to some eight to ten years after the late 1980s",
+               "phenomenon": "In the 1970s Japan had the most widespread profit-sharing bonus contracts, with bonuses so large they made international news yearly. When the economy began to fall fast in the late 1980s, unemployment stayed unchanged while bonuses dropped sharply, nearly to zero after eight to ten years; the author does not know how they stand today."}},
+    {"index": 18, "verdict": "ok", "reason": ""},
+    {"index": 19, "verdict": "ok", "reason": ""}
+  ],
+  "missed": []
+}

@@ -1,0 +1,425 @@
+[
+ {
+  "id": "3.2-11",
+  "chapter": "3.2",
+  "checked": true,
+  "name_zh": "斯密的造針工廠",
+  "name_en": "Smith's pin factory",
+  "kind": "others-work",
+  "place_time": "Adam Smith's pin-making example",
+  "phenomenon": "Specialisation and division of labour in pin making yield large gains; the author thinks Smith may even have understated them.",
+  "constraint": "The contract form: in principle each step can be paid by piece rate (件工), though time wages are common; transaction costs make time wages a different way of measuring contribution.",
+  "conclusion": "Viewed as piece-rate contracts, each cooperating worker is like the lone peanut seller and the market supply curve is the sum of their individual curves; working alone and cooperating are the same thing added up, and firm versus market is a substitution of contracts within one market, contrary to Coase. The gains from cooperation are rent to be shared, which in principle affects average not marginal cost, though with diminishing returns and changing methods marginal cost can first fall and then rise.",
+  "source": "斯密",
+  "problem_types": [
+   "piece-rate-wages",
+   "firm-organisation",
+   "contract-choice"
+  ],
+  "terms_zh": [
+   "分工合作",
+   "件工",
+   "時間工資",
+   "租值",
+   "合約的選擇"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 59,
+    "to": 61
+   }
+  ],
+  "anchor_terms": [
+   "造針",
+   "件工"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "3.3-02",
+  "chapter": "3.3",
+  "checked": false,
+  "name_zh": "孫女兒出售她的愛",
+  "name_en": "His granddaughter as a monopolist in the family market",
+  "kind": "observed",
+  "place_time": "The author's home",
+  "phenomenon": "Opening the chapter with the dictionary sense of monopoly (one seller in a market, which may be as large as the globe or as small as a street food stall), he says his granddaughter, a few years old, sells her affection whenever she visits and is an absolute monopolist.",
+  "constraint": "not stated",
+  "conclusion": "However much she extracts from him, he is still left with a large consumer surplus; he calls this family market a peculiar one.",
+  "source": "own",
+  "problem_types": [
+   "monopoly-licensing",
+   "competition-criteria"
+  ],
+  "terms_zh": [
+   "壟斷",
+   "消費者盈餘",
+   "天倫市場"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 89,
+    "to": 89
+   }
+  ],
+  "anchor_terms": [
+   "孫女兒",
+   "天倫市場"
+  ],
+  "uncertain": "A brief, playful illustration of three sentences; kept because he uses it to show the literal meaning of monopoly."
+ },
+ {
+  "id": "3.3-10",
+  "chapter": "3.3",
+  "checked": true,
+  "name_zh": "長三角與珠三角的經驗",
+  "name_en": "Yangtze River Delta versus Pearl River Delta",
+  "kind": "historical",
+  "place_time": "China, Pearl River Delta from about 1981; Yangtze River Delta after 1992-94",
+  "phenomenon": "The Pearl River Delta, with few large state enterprises, took off first from about 1981: Hong Kong businessmen invested in private firms, licences took days, and three years on several townships were growing 50 percent a year, while under that pressure the state employee system gave ground and contract labour rose. The Yangtze Delta, full of large state enterprises, made private licences nearly impossible to obtain and its employee system could not be broken up; it rose only after Deng Xiaoping's southern tour in spring 1992, showed promise from 1993, and eight years after the regional competition system took shape it overtook the Pearl River Delta on important economic figures, though the latter had started more than ten years earlier and was still growing fast.",
+  "constraint": "Government blocking of competition to protect state-enterprise monopolies, enforced through licensing of private firms.",
+  "conclusion": "Removing most state-enterprise monopolies, i.e. greatly relaxing licences for private firms, was the main reason for the Yangtze Delta's rise, and without it China's regional competition system (地區競爭制度) could not have worked; the Yangtze Delta won from behind because under that system its land use was far more flexible than the Pearl River Delta's.",
+  "source": "own",
+  "problem_types": [
+   "monopoly-licensing",
+   "institutional-change",
+   "growth-wealth-accumulation"
+  ],
+  "terms_zh": [
+   "長三角",
+   "珠三角",
+   "國企",
+   "地區競爭制度"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 101,
+    "to": 101
+   }
+  ],
+  "anchor_terms": [
+   "長三角",
+   "珠三角",
+   "職工制"
+  ],
+  "uncertain": "The page gives no year for the overtaking. 'Eight years later' comes straight after the statement that the uniform value-added tax of early 1994 formed the regional competition system, so the nearest reading counts from 1994 (about 2002), but the text does not say so."
+ },
+ {
+  "id": "3.3-16",
+  "chapter": "3.3",
+  "checked": true,
+  "name_zh": "公用事業與地役權",
+  "name_en": "Public utilities, natural monopoly and easements",
+  "kind": "observed",
+  "place_time": "",
+  "phenomenon": "Water, electricity and gas supply have been treated as natural monopolies with ever-falling average cost, so marginal-cost pricing means losses; economists proposed subsidy or government operation, and Coase (1946) argued instead for average-cost pricing because subsidy and regulation are costly. In practice these utilities are generally regulated or entered into by government, though supply is often privately run.",
+  "constraint": "Easements (地役權): supply lines must pass through many plots and buildings with different uses and owners, and refusal by just a few, or later reversal by some who agreed, blocks the project.",
+  "conclusion": "Government intervenes in utilities because easements are hard to handle without it, not because average cost keeps falling; once it intervenes some regulation is unavoidable. Whether charges should be regulated is a separate issue. Coase erred by ignoring overhead cost and Demsetz by ignoring easements.",
+  "source": "own for the easement explanation; R. H. Coase (1946) for the average-cost pricing argument; H. Demsetz (1968) is the utilities analysis he criticises",
+  "problem_types": [
+   "government-regulation",
+   "land",
+   "monopoly-licensing"
+  ],
+  "terms_zh": [
+   "地役權",
+   "公用事業",
+   "自然壟斷",
+   "邊際成本的爭議"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 103,
+    "to": 104
+   },
+   {
+    "vol": 3,
+    "from": 107,
+    "to": 108
+   }
+  ],
+  "anchor_terms": [
+   "地役權",
+   "公用事業",
+   "煤氣"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "3.4-02",
+  "chapter": "3.4",
+  "checked": false,
+  "name_zh": "唐宋富庶沒有知識產權法律",
+  "name_en": "Tang and Song prosperity without intellectual property law",
+  "kind": "historical",
+  "place_time": "Italy, 1471 (Renaissance; the Ming period in China); China in the Tang and Song dynasties; Chinese patent law less than a hundred years old",
+  "phenomenon": "Patent law arrived late, first in Italy in 1471 during the Renaissance, which was the Ming period in China. China's wealth and cultural flowering in the Tang and Song dynasties came with no law protecting knowledge property. China has had patent law for less than a century, and he guesses it has been worth looking at for perhaps under twenty years.",
+  "constraint": "not stated",
+  "conclusion": "One should not assume that the West's patent law is something to learn from; he says he does not know, and that Western law on protecting knowledge has great difficulties.",
+  "source": "own",
+  "problem_types": [
+   "patents-knowledge",
+   "institutional-change"
+  ],
+  "terms_zh": [
+   "發明專利",
+   "知識產權",
+   "文藝復興"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 113,
+    "to": 113
+   }
+  ],
+  "anchor_terms": [
+   "唐、宋",
+   "文藝復興",
+   "一四七一年"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "3.4-06",
+  "chapter": "3.4",
+  "checked": false,
+  "name_zh": "香港玉器市場的訊息費用調查",
+  "name_en": "His fieldwork on information costs in the Hong Kong jade market and collectibles",
+  "kind": "investigation",
+  "place_time": "Hong Kong, from 1975; later extended to many kinds of collectibles",
+  "phenomenon": "In 1975 he began studying information costs in the Hong Kong jade market by street-level fieldwork that started from small real observations, and later moved on to investigate many kinds of collectibles. Collectibles all carry very high information costs and every piece is different, and these costs give rise to all sorts of odd phenomena.",
+  "constraint": "Information costs (訊息費用), which are high for collectibles because no two items are alike.",
+  "conclusion": "Research on knowledge investment, which stressed statistical studies of the return to schooling, was dull; to be interesting it should turn towards information costs, and investment that lowers information costs is another way of seeing knowledge investment. The aim is to explain phenomena, not to judge them good or bad or ask whether government should regulate. Fuller treatment is put off to chapter 8.",
+  "source": "own",
+  "problem_types": [
+   "information-cost",
+   "method-testing"
+  ],
+  "terms_zh": [
+   "訊息費用",
+   "知識投資",
+   "實地調查"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 115,
+    "to": 115
+   }
+  ],
+  "anchor_terms": [
+   "玉器市場",
+   "收藏品"
+  ],
+  "uncertain": "Only a brief account on this page; no findings from the jade market are reported here."
+ },
+ {
+  "id": "3.4-13",
+  "chapter": "3.4",
+  "checked": true,
+  "name_zh": "專利租用合約的一次性收費與按件收費",
+  "name_en": "Patent licence contracts: lump-sum fee plus per-unit royalty",
+  "kind": "investigation",
+  "place_time": "His funded patent study, up to the mid-1970s; place of the contracts not stated",
+  "phenomenon": "The patent licence contracts he examined generally put a fairly large lump-sum fee up front, followed by a per-unit charge that declines, which he reads as showing that the patent holder wants the licensee to produce more.",
+  "constraint": "The patent holder's interest in extracting consumer surplus (消費者盈餘); transaction costs determine how far lump-sum charging can go.",
+  "conclusion": "In principle the best arrangement for the holder is one large lump sum, different for each user and re-set from time to time if transaction costs allow, with nothing charged per unit, so that his highest wealth comes with a zero charge at the margin. If charging can be arranged this way, the view Arrow took from Hotelling and Samuelson, that zero marginal cost means there should be no charge, is overturned; he adds that they did not say no charge at all, only that the charge should not affect marginal use. The holder's pursuit of wealth then does not conflict with Arrow's social aim. The contract terms he saw do not support Arrow, or at least raise an important question.",
+  "source": "own",
+  "problem_types": [
+   "patents-knowledge",
+   "pricing-arrangement",
+   "public-goods"
+  ],
+  "terms_zh": [
+   "租用合約",
+   "一次性收費",
+   "共用品",
+   "消費者盈餘"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 123,
+    "to": 124
+   }
+  ],
+  "anchor_terms": [
+   "一次性收費",
+   "租用合約"
+  ],
+  "uncertain": "The page says the per-unit charge declines but does not say whether it declines with output or over time."
+ },
+ {
+  "id": "3.4-21",
+  "chapter": "3.4",
+  "checked": true,
+  "name_zh": "工業間諜活動與仿冒",
+  "name_en": "Industrial espionage and imitation of secret products",
+  "kind": "observed",
+  "place_time": "United States, 1960s estimates; imitation of secret products through history",
+  "phenomenon": "In the 1960s some US scholars estimated that national annual spending on industrial espionage and on preventing it was astronomical. Products that made fortunes through secrecy have had countless imitators and counterfeiters, some of whose copies were better than the original.",
+  "constraint": "A secret holder can in principle stop free use but cannot forbid others from finding the secret out by fair means or their own research, so whether a trade secret is a property right at all is open to dispute; theft, illegal leakage and independent discovery are each hard to prove.",
+  "conclusion": "Trade secrets readily invite rent dissipation (租值消散), which logically could make a secret's social value negative; but because outsiders also gain hints and better products, one cannot judge whether the dissipation exceeds the contribution. Suppressing the natural right to keep secrets would plainly do harm.",
+  "source": "own",
+  "problem_types": [
+   "rent-dissipation",
+   "patents-knowledge"
+  ],
+  "terms_zh": [
+   "工業間諜",
+   "租值消散",
+   "商業秘密"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 130,
+    "to": 132
+   }
+  ],
+  "anchor_terms": [
+   "工業間諜",
+   "假冒"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "3.4-27",
+  "chapter": "3.4",
+  "checked": true,
+  "name_zh": "專利與秘密雙管齊下",
+  "name_en": "Patenting part of an invention and keeping the rest secret",
+  "kind": "observed",
+  "place_time": "",
+  "phenomenon": "An inventor with a valuable result, or his lawyer, tends to patent the parts that are hard to keep secret or easy to reverse engineer and keep the rest secret. The patent office generally demands full disclosure, but this does not stop registrants from hiding some knowledge here and there.",
+  "constraint": "How easily each part can be kept secret or reverse engineered, against the office's full-disclosure requirement.",
+  "conclusion": "not stated",
+  "source": "own",
+  "problem_types": [
+   "patents-knowledge",
+   "contract-choice"
+  ],
+  "terms_zh": [
+   "雙管齊下",
+   "倒推工程",
+   "商業秘密"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 133,
+    "to": 133
+   }
+  ],
+  "anchor_terms": [
+   "雙管齊下",
+   "倒推工程"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "3.4-37",
+  "chapter": "3.4",
+  "checked": false,
+  "name_zh": "家中物品皆曾有發明專利",
+  "name_en": "Everything in his own home was once under a patent",
+  "kind": "observed",
+  "place_time": "His own home, at the time of writing",
+  "phenomenon": "Looking round his own home, he finds hardly any object that was not at some time covered by one or more patents, although he calls himself an old-fashioned person with no taste for novelty and his furniture is nothing as rich as Ming or Qing pieces.",
+  "constraint": "not stated",
+  "conclusion": "Mankind has long been in the industrial age, and the patent system matters far more to industry than to an economy based mainly on handicraft.",
+  "source": "own",
+  "problem_types": [
+   "patents-knowledge"
+  ],
+  "terms_zh": [
+   "發明專利",
+   "手工藝",
+   "工業時代"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 143,
+    "to": 143
+   }
+  ],
+  "anchor_terms": [
+   "遊目四顧",
+   "家具"
+  ],
+  "uncertain": "A short observation of two or three sentences; borderline as a case."
+ },
+ {
+  "id": "3.5-02",
+  "chapter": "3.5",
+  "checked": true,
+  "name_zh": "膠卷停產案",
+  "name_en": "Discontinued photographic film suit",
+  "kind": "observed",
+  "place_time": "United States, 1970s, under the Carter administration",
+  "phenomenon": "The largest US maker of photographic film stopped producing its cameras that used a low-selling film type, and so stopped making that film. A small firm whose cameras could only use that film was left with cameras and no film, sued, won and was awarded damages.",
+  "constraint": "not stated",
+  "conclusion": "He doubts the verdict was reasonable: products whose parts can no longer be bought are common, and it is hard to see why the small firm built a camera needing a film that only one producer in the world made and few photographers used.",
+  "source": "own",
+  "problem_types": [
+   "government-regulation",
+   "competition-criteria"
+  ],
+  "terms_zh": [
+   "反托拉斯",
+   "停產"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 150,
+    "to": 150
+   }
+  ],
+  "anchor_terms": [
+   "膠卷",
+   "照相機"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "3.5-11",
+  "chapter": "3.5",
+  "checked": true,
+  "name_zh": "串謀的虛假證據",
+  "name_en": "Misleading evidence of collusion in company files",
+  "kind": "observed",
+  "place_time": "Large US organisations; no date given",
+  "phenomenon": "An employee friendly with someone at another firm writes in letters a wish that the two could act together, though nothing is done, and the letters are later used as evidence of conspiracy. Employees unhappy with their superiors or facing dismissal may deliberately plant documents that look like collusion in company files to frame their bosses. Separately, uniform prices, which perfect competition implies, can be judged a sign of conspiracy.",
+  "constraint": "Outsiders do not know what is happening and judge from what they see; collusion is a serious offence.",
+  "conclusion": "He remarks that anyone who sets out to collude, knowing it is an offence, can easily avoid leaving incriminating evidence, and that outsiders who do not know what is going on judge rashly from appearances. He does not go on to state what such letters and planted documents are worth as proof.",
+  "source": "own",
+  "problem_types": [
+   "competition-criteria",
+   "information-cost"
+  ],
+  "terms_zh": [
+   "串謀",
+   "價格一致",
+   "反托拉斯"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 161,
+    "to": 162
+   }
+  ],
+  "anchor_terms": [
+   "書信",
+   "嫁禍"
+  ],
+  "uncertain": ""
+ }
+]

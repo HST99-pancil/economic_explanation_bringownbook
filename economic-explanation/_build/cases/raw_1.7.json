@@ -1,0 +1,47 @@
+[
+  {
+    "name_zh": "美國兄弟炒銀破產",
+    "name_en": "Two rich American brothers' silver speculation",
+    "kind": "historical",
+    "place_time": "United States, 1970s",
+    "phenomenon": "Two very wealthy American brothers tried to grow richer by speculating in silver. After the silver price shot up, large numbers of housewives brought out silverware handed down in their families and sold it, and the brothers went bankrupt.",
+    "constraint": "The extent of the market is hard to estimate: at the higher price, supply came from households the speculators had not counted on. More generally, anyone who trades reveals his intentions through the market price, which acts as the collecting centre for all traders' information.",
+    "conclusion": "People who believe their private knowledge is a sure thing and buy or sell in bulk usually face a higher chance of going broke than of getting rich, because the scope of the market is hard to judge accurately.",
+    "problem_types": ["information-cost"],
+    "terms_zh": ["炒銀", "訊息", "市價", "獨得之秘"],
+    "pages": [{"vol": 1, "from": 198, "to": 199}],
+    "anchor_terms": ["炒銀", "銀器", "家庭主婦"],
+    "source": "own",
+    "uncertain": "The brothers are not named on the page."
+  },
+  {
+    "name_zh": "灣仔書院同學交換公仔紙",
+    "name_en": "Schoolboys trading picture cards",
+    "kind": "observed",
+    "place_time": "Wan Chai school (灣仔書院), Hong Kong, during the author's childhood",
+    "phenomenon": "His schoolmates collected picture cards (公仔紙) that adults received free when buying cigarettes. Some card designs were in greater demand than others, and after class the boys traded them: two for one, three for two, sometimes for pocket money from their mothers, sometimes for a little cash plus cards.",
+    "constraint": "Each boy compared the exchange ratio (換值, exchange value) of a card with his own marginal use value (邊際用值); the case is taken on the assumption that transaction costs are too small to sway the choices.",
+    "conclusion": "He calls this a complete market: the boys followed market rules, using exchange ratios to gauge their own marginal use values, and the exchange ratio is the price. It illustrates his point that self-interested buying and selling brings every demander's marginal use value into line with the market price, so that marginal use values become equal across people.",
+    "problem_types": ["pareto-efficiency"],
+    "terms_zh": ["公仔紙", "邊際用值", "換值", "交換的比率"],
+    "pages": [{"vol": 1, "from": 199, "to": 199}],
+    "anchor_terms": ["公仔紙", "灣仔書院", "零用錢"],
+    "source": "own",
+    "uncertain": ""
+  },
+  {
+    "name_zh": "價格管制下的補充準則",
+    "name_en": "Non-price criteria under a price ceiling",
+    "kind": "stylised",
+    "place_time": "Not stated; a price controlled below the market price in general, with reference to his 1974 《價格管制理論》",
+    "phenomenon": "When a price is held by control below the market price, demanders whose marginal use value exceeds the price compete to buy and cannot all get the good. The traditional scissors analysis calls this a shortage (短缺) and disequilibrium.",
+    "constraint": "The legal ceiling on the money price; competition must then be settled by criteria other than money price, such as queuing (排隊輪購), seniority, force, political means or personal connections.",
+    "conclusion": "There is no shortage and no disequilibrium: the cost of the supplementary non-money criteria plus the money price equals marginal use value, giving another equilibrium. The real difficulty of price-control analysis is knowing which non-money criterion will be used, which his 1974 theory of price control was meant to derive; he adds that before that work economics had no theory to explain the many behaviours price control causes.",
+    "problem_types": ["price-control", "competition-criteria"],
+    "terms_zh": ["價格管制", "短缺", "補充準則", "排隊輪購", "剪刀"],
+    "pages": [{"vol": 1, "from": 200, "to": 200}, {"vol": 1, "from": 202, "to": 203}],
+    "anchor_terms": ["價格管制", "排隊輪購", "論資排輩"],
+    "source": "own",
+    "uncertain": "Generic policy situation with no specific place, date or good attached."
+  }
+]

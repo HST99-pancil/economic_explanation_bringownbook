@@ -1,0 +1,351 @@
+[
+ {
+  "term": "國家理論",
+  "verdict": "correct",
+  "fixed": {
+   "variants": [
+    "國政理論",
+    "政制理論"
+   ],
+   "gloss": "The question of what a state is and why states exist, distinct from the study of state policy (國政). Finding Barzel's force-and-territory definition too wide, he treats a state recorded in history as a firm combining income distribution, rights definition and a shared culture."
+  },
+  "reason": "5:104 grants Barzel's description but says villages and gangs would also fit it, so 'rejecting' was too strong. 1:111 prints 政制或國家理論. Pages, English and 李俊慧 paragraph check out."
+ },
+ {
+  "term": "縣際競爭",
+  "verdict": "correct",
+  "fixed": {
+   "note": "No one-line definition; 5:60-62 give the mechanism (county as landlord, layered sharing) and 5:61 the point that competitors without ownership rights do not matter much. 李俊慧 never names it (no hit for 县际竞争, 地区竞争, 县+竞争). Nearest traces: the footnote to L23.S1.P13, which cites 《中国的经济制度》 for local governments sharing value-added tax with investors, and an anecdote at L22.S2.P06 of a city government courting investors, neither analysed as competition."
+  },
+  "reason": "Entry right on the pages; li stays null after a fresh search of L13, L14, L20, L22, L23. Note corrected: the second book does touch the system in one footnote."
+ },
+ {
+  "term": "承包合約",
+  "verdict": "correct",
+  "fixed": {
+   "english": "responsibility contract",
+   "gloss": "The contracts of China's reform: farm household contracting (包乾到戶) and layered industrial contracting. He reads the fixed farm levies as rent, urged that use rights be split from state ownership, calls such contracts a possible substitute for private property, and judges industrial contracting a failure."
+  },
+  "reason": "5:52 and 4:141 say he advised separating use right from ownership, not that the contracts had done so. 'Contract responsibility system' renders 承包責任制, not the headword. 李俊慧: no hit for 承包, 责任制, 包产到户, 联产; null confirmed."
+ },
+ {
+  "term": "佃農分成",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "Pages and gloss check out. 李俊慧 has no farm-tenancy discussion (佃农 only in the note to L08.S5.P04; 地主 and 地租 only in the rent lecture L12; nothing in L14, L20 or L23); share contracts in general are at L13.S4, already used by group E's 分成合約. Note for the merge: raw_E lists 佃農分成 as a variant of 分成合約."
+ },
+ {
+  "term": "收入分配",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "貨幣",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_more": [
+    {
+     "vol": 3,
+     "page": 17
+    },
+    {
+     "vol": 5,
+     "page": 154
+    },
+    {
+     "vol": 5,
+     "page": 160
+    },
+    {
+     "vol": 5,
+     "page": 164
+    }
+   ]
+  },
+  "reason": "The gloss's stable-value and no-steering points are on 5:160 and 5:164, which were not cited; 2:33 only says interest does not need money and is dropped. 5:145 (unnumbered, flagged) does carry the summary line as the note says."
+ },
+ {
+  "term": "錨",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "No definition anywhere; the gloss stays within 5:160, 5:164-167. The metal and peg examples are implied (5:164 鈔票局下錨制度, 5:166) rather than listed by him."
+ },
+ {
+  "term": "無錨貨幣",
+  "verdict": "correct",
+  "fixed": {
+   "li": {
+    "term": "法币（fiat money）",
+    "anchor": "L19.S6.P09",
+    "def_kind": "explained",
+    "more": [
+     "L19.S6.P11",
+     "L19.S14.P21"
+    ]
+   },
+   "li_differs": "李俊慧 names fiat money only in passing, as what fully gold-backed notes are not, and describes unbacked issue as 伪金本位制 (L19.S6.P11); 張五常's criterion is whether monetary policy is used to manage the economy."
+  },
+  "reason": "L19.S6.P09 mentions the word by contrast only; the paragraph that explains unbacked paper is P11. Cheung side confirmed."
+ },
+ {
+  "term": "幣量理論",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "Pages right. 貨幣量理論 is the list's form and is not printed in the book (as the note says); kept as a variant only because other entries' related fields use it."
+ },
+ {
+  "term": "通脹",
+  "verdict": "correct",
+  "fixed": {
+   "li": {
+    "term": "通货膨胀",
+    "anchor": "L19.S3.P03",
+    "def_kind": "defined",
+    "more": [
+     "L19.S3.P04",
+     "L19.S14.P14"
+    ]
+   }
+  },
+  "reason": "Added L19.S14.P14, where 李俊慧 separates a rise in prices from inflation, the counterpart of 5:167-168. Rest confirmed."
+ },
+ {
+  "term": "通脹預期",
+  "verdict": "correct",
+  "fixed": {
+   "def_kind": "explained"
+  },
+  "reason": "2:31 defines 通脹 and then uses 通脹預期 with its English; it does not define the expectation itself."
+ },
+ {
+  "term": "匯率",
+  "verdict": "correct",
+  "fixed": {
+   "gloss": "Not defined; used in the ordinary sense. He treats it as an outcome of the monetary system (currency board, peg with exchange controls, or his basket anchor) and notes a strong currency is easier to weaken than a weak one to strengthen.",
+   "li": {
+    "term": "汇率",
+    "anchor": "L19.S6.P04",
+    "def_kind": "defined",
+    "more": [
+     "L19.S3.P04",
+     "L19.S11.P09",
+     "L19.S13.P11"
+    ]
+   }
+  },
+  "reason": "The opening sentence was a textbook definition presented as his; no page gives one. 李俊慧 does define it (exchange ratio of two currencies) at L19.S6.P04, a better anchor than L19.S11.P09, which only uses the word."
+ },
+ {
+  "term": "購買力平價說",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "2:80 as described (he also gives a second, opposite reading and says the 'theory' picks neither). 李俊慧: no hit for 购买力平价, 平价, 一价; null confirmed."
+ },
+ {
+  "term": "葛氏定律",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "李俊慧: no hit for 劣币, 良币, 格雷欣, Gresham; his lemons paragraph (L17.S7.P05) does not make the link. Null confirmed."
+ },
+ {
+  "term": "宏觀經濟學",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_def": [
+    {
+     "vol": 2,
+     "page": 57
+    }
+   ],
+   "cheung_more": [
+    {
+     "vol": 1,
+     "page": 85
+    },
+    {
+     "vol": 2,
+     "page": 71
+    },
+    {
+     "vol": 1,
+     "page": 231
+    }
+   ],
+   "li_differs": "李俊慧 presents the Chicago/UCLA relabelling as price theory versus monetary theory, a division by whether money matters, and organises his account around it; 張五常 mentions that usage (1:85) but wants no separate discipline.",
+   "note": "2:57 says what the field covers; 1:85 is the earlier statement that there is no such discipline; English printed at 2:71."
+  },
+  "reason": "1:85 only denies the field; 2:57 is where he says what the term covers, so it is the definition page."
+ },
+ {
+  "term": "微觀經濟學",
+  "verdict": "correct",
+  "fixed": {
+   "def_kind": "defined"
+  },
+  "reason": "2:57 states outright that 微觀 means price theory and nothing else."
+ },
+ {
+  "term": "乘數效應",
+  "verdict": "correct",
+  "fixed": {
+   "li": {
+    "term": "乘数理论",
+    "anchor": "L21.S3.P01",
+    "def_kind": "explained",
+    "more": [
+     "L21.S3.P03",
+     "L21.S3.P08",
+     "L21.S4.P08"
+    ]
+   },
+   "li_differs": "李俊慧 adds the broken-window argument; like 張五常 he also uses Friedman's permanent and transitory income to break the multiplier (L21.S4.P08). His 货币乘数 (L19.S9) is a different concept."
+  },
+  "reason": "The claimed difference was wrong: L21.S4.P08 makes the same transitory-income point. L19.S9.P09 is the money multiplier, not this term, and is removed."
+ },
+ {
+  "term": "注入",
+  "verdict": "correct",
+  "fixed": {
+   "variants": [
+    "流失",
+    "漏失",
+    "漏出"
+   ],
+   "cheung_more": [
+    {
+     "vol": 2,
+     "page": 59
+    },
+    {
+     "vol": 1,
+     "page": 231
+    },
+    {
+     "vol": 5,
+     "page": 204
+    }
+   ],
+   "note": "The variants are the paired term for saving (leakage, printed beside 漏失或漏出 at 2:58; 流失 at 1:231), not other forms of 注入. 李俊慧 makes the same saving-equals-investment critique at L21.S2.P05-P07 without the injection/leakage terms, and uses 漏出 only for money leaving the banking system (L19.S11.P05)."
+  },
+  "reason": "5:204 restates the pair and his rejection. li null confirmed: 注入 in the second book means only injecting money or funds."
+ },
+ {
+  "term": "調控銀根",
+  "verdict": "correct",
+  "fixed": {
+   "english": "control of base money",
+   "li": {
+    "term": "基础货币",
+    "anchor": "L19.S9.P05",
+    "def_kind": "defined",
+    "more": []
+   },
+   "note": "Kept as a pointer only: one passing mention (5:164), no definition. The English printed there is base money, glossing 銀根; elsewhere he writes 收緊銀根 loosely for tightening money (5:162, 3:35). 李俊慧 also uses 收紧银根 in that loose sense (L19.S13.P02)."
+  },
+  "reason": "Belongs only because the page prints an English equivalent; the gloss says no more than 5:164. English should follow the printed words. L19.S13.P02 merely uses the word and is removed."
+ },
+ {
+  "term": "金屬本位制",
+  "verdict": "correct",
+  "fixed": {
+   "li": {
+    "term": "金本位制",
+    "anchor": "L19.S6.P04",
+    "def_kind": "explained",
+    "more": [
+     "L19.S6.P10",
+     "L19.S13.P08"
+    ]
+   }
+  },
+  "reason": "The paragraph's word for the system is 金本位制; 本位货币 there means the standard metal itself."
+ },
+ {
+  "term": "一籃子物品",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "交換量度單位",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "OCR text of 2:33 is coherent and numeraire is found on no other page; I read the index text, not the scan image, so the flag itself is not cleared."
+ },
+ {
+  "term": "商業周期",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "新制度經濟學",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "2:57 also carries the 1960s praise and game-theory complaint and could be added to cheung_more."
+ },
+ {
+  "term": "尋租",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "No hit for 尋租, 競租, rent seeking in 經濟解釋; absent confirmed."
+ },
+ {
+  "term": "利益團體",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_more": [
+    {
+     "vol": 4,
+     "page": 60
+    },
+    {
+     "vol": 5,
+     "page": 92
+    },
+    {
+     "vol": 5,
+     "page": 93
+    },
+    {
+     "vol": 2,
+     "page": 70
+    }
+   ]
+  },
+  "reason": "The statement that voting on rights invites interest groups is on 5:93; 5:92 has only the heading and the rent-control story."
+ },
+ {
+  "term": "鈔票局",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "權利定律",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "李俊慧: no hit for 权利定律, 人权, 平等; null confirmed."
+ },
+ {
+  "term": "層層分成",
+  "verdict": "correct",
+  "fixed": {
+   "li": {
+    "term": "分成",
+    "anchor": "L23.S1.P13",
+    "def_kind": "explained",
+    "more": []
+   },
+   "note": "李俊慧 treats it only in the footnote to L23.S1.P13, which reports from 《中国的经济制度》 that local governments share value-added tax with investors and each level of government takes a share; he does not use the phrase 层层分成."
+  },
+  "reason": "A second-book paragraph does exist, in a footnote."
+ },
+ {
+  "term": "租與稅",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "4:116 and 5:63 as described. No 租與稅 entry in raw_C, so no duplicate at present; check again if group C's checker adds one. 李俊慧 prints the pair with quotation marks around each word."
+ }
+]

@@ -1,0 +1,108 @@
+[
+ {
+  "id": "5.1-33",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "5.1-47",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "5.1-48",
+  "verdict": "minor",
+  "faults": [
+   {
+    "field": "conclusion",
+    "kind": "other",
+    "note": "Entry says getting 'good value-added receipts' back is 'already a fair result'. p. 68 says that obtaining considerable value-added tax (增值稅) revenue in exchange for land given cheaply or free is a very good result; 'fair' understates it and 'value-added receipts' blurs that the receipts are VAT revenue."
+   }
+  ],
+  "fixed": {
+   "conclusion": "Giving land away cheaply is not always easy: getting considerable value-added tax (增值稅) revenue in return is already a very good result, but whether it lifts other land values is less certain. Taken as a whole, China's gains from the practice have been considerable, which means considerable wealth accumulation."
+  }
+ },
+ {
+  "id": "5.2-14",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "5.2-23",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "5.2-35",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "5.2-47",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "5.2-55",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "5.2-64",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "5.2-67",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "5.3-18",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "5.3-22",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "5.3-26",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "5.4-02",
+  "verdict": "substantive",
+  "faults": [
+   {
+    "field": "kind",
+    "kind": "not a case",
+    "note": "p. 180 is a general methodological claim: the traditional elasticity account of price discrimination (價格分歧) is logically right but empty, and idle resources and information costs are the constraints that matter. No place, market, firm or episode is described; it is a criticism of another theory with no situation attached, which INSTRUCTIONS.md excludes. p. 189 only mentions price discrimination in passing as a small phenomenon he has explained with transaction costs. place_time is empty because there is no situation, and kind 'observed' does not fit."
+   }
+  ],
+  "fixed": {
+   "drop": true
+  }
+ },
+ {
+  "id": "5.6-05",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ }
+]

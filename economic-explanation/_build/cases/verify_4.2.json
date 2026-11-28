@@ -1,0 +1,47 @@
+{
+  "entries": [
+    {
+      "index": 0,
+      "verdict": "fix",
+      "reason": "Constraint says frequencies were owned by no one; p. 49 says only that use was unregulated and that Coase asked who owns them. Everything else matches pp. 49-50 and 64.",
+      "fixed": {
+        "constraint": "Use of frequencies was unregulated, so boats shared the same frequency. The page does not say who, if anyone, owned them: Coase's question was who owns a frequency and why it was not defined as private property (私產) so that the market could decide who uses it."
+      }
+    },
+    {"index": 1, "verdict": "ok", "reason": ""},
+    {"index": 2, "verdict": "ok", "reason": "Claims only the standard view given on p. 50; nothing added from the author's own bee study."},
+    {"index": 3, "verdict": "ok", "reason": ""},
+    {"index": 4, "verdict": "ok", "reason": ""},
+    {"index": 5, "verdict": "ok", "reason": "Kept: he uses the episode to argue that the theorem did not originate with Friedman, since the 1959 paper came before the dinner. Names, the three hours and the Stigler, Coase and McGee recollections match pp. 51-52."},
+    {"index": 6, "verdict": "ok", "reason": ""},
+    {
+      "index": 7,
+      "verdict": "fix",
+      "reason": "Content matches. Only the uncertain note changes: p. 55 was compared with the scan image (pdf 842) and the three examples and the surrounding sentences read the same.",
+      "fixed": {
+        "uncertain": ""
+      }
+    },
+    {"index": 8, "verdict": "ok", "reason": ""},
+    {"index": 9, "verdict": "ok", "reason": "Thin, a one-sentence comparison on p. 60, but he uses it to make the point about interest groups; nothing is claimed beyond the page."},
+    {
+      "index": 10,
+      "verdict": "fix",
+      "reason": "place_time says the prediction was published in 1981. The pages say he wrote the paper and made the prediction in 1981 (pp. 58, 61); the chapter's reference list dates the publication 1982 (p. 68).",
+      "fixed": {
+        "place_time": "China; prediction made in 1981 in the paper Will China Go Capitalist? (the chapter's reference list dates its publication 1982)"
+      }
+    },
+    {"index": 11, "verdict": "ok", "reason": "No finding of the study is claimed; the entry reports only its length, sources, reception and the research-strategy lesson, as on pp. 64-65."},
+    {"index": 12, "verdict": "ok", "reason": "No finding of the study is claimed; the year, place, thirteen visits and the one-plus-two months match p. 65."},
+    {
+      "index": 13,
+      "verdict": "fix",
+      "reason": "Small number slip: p. 65 says the whole job took a little over a week, with the writing done in one weekend after returning to the United States, not about a week.",
+      "fixed": {
+        "conclusion": "Good seats are underpriced so that they fill first, which cuts the cost of policing seat-jumping. The whole job took a little over a week, the writing itself one weekend, and the paper is still cited; the efficiency-wage theory is said to have drawn on it, but the author considers efficiency wages wrong."
+      }
+    }
+  ],
+  "missed": []
+}

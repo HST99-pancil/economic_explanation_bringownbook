@@ -1,0 +1,48 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "ok", "reason": ""},
+    {"index": 1, "verdict": "ok", "reason": "Thin, but it has a period, a thing and an outcome (fifty years of technical advance resting on monopolistic inventions), so it meets the definition."},
+    {"index": 2, "verdict": "ok", "reason": ""},
+    {"index": 3, "verdict": "ok", "reason": "p. 108 checked: the cited passage is body text closing section 5 (the references start only at the foot of that page)."},
+    {"index": 4, "verdict": "ok", "reason": "Short, but it is a dated prediction with a stated outcome, so it is a case."},
+    {"index": 5, "verdict": "ok", "reason": ""},
+    {"index": 6, "verdict": "drop", "reason": "A general claim about the perfect-competition model with no situation attached: the goods are only named in a list, nothing is observed or happens, and the Shennong remark is a hypothetical. Fails the definition of a case."},
+    {"index": 7, "verdict": "ok", "reason": ""},
+    {"index": 8, "verdict": "ok", "reason": ""},
+    {"index": 9, "verdict": "fix", "reason": "The page names the regional competition system (地區競爭制度), not a county one: 'county' was supplied. The page says the state employee system retreated and contract labour rose, not that one replaced the other. The 'eight years later' sentence follows directly on the early-1994 tax reform, with no year named.",
+     "fixed": {
+       "phenomenon": "The Pearl River Delta, with few large state enterprises, took off first from about 1981: Hong Kong businessmen invested in private firms, licences took days, and three years on several townships were growing 50 percent a year, while under that pressure the state employee system gave ground and contract labour rose. The Yangtze Delta, full of large state enterprises, made private licences nearly impossible to obtain and its employee system could not be broken up; it rose only after Deng Xiaoping's southern tour in spring 1992, showed promise from 1993, and eight years after the regional competition system took shape it overtook the Pearl River Delta on important economic figures, though the latter had started more than ten years earlier and was still growing fast.",
+       "conclusion": "Removing most state-enterprise monopolies, i.e. greatly relaxing licences for private firms, was the main reason for the Yangtze Delta's rise, and without it China's regional competition system (地區競爭制度) could not have worked; the Yangtze Delta won from behind because under that system its land use was far more flexible than the Pearl River Delta's.",
+       "uncertain": "The page gives no year for the overtaking. 'Eight years later' comes straight after the statement that the uniform value-added tax of early 1994 formed the regional competition system, so the nearest reading counts from 1994 (about 2002), but the text does not say so."
+     }},
+    {"index": 10, "verdict": "ok", "reason": ""},
+    {"index": 11, "verdict": "ok", "reason": ""},
+    {"index": 12, "verdict": "ok", "reason": ""},
+    {"index": 13, "verdict": "ok", "reason": ""},
+    {"index": 14, "verdict": "ok", "reason": ""},
+    {"index": 15, "verdict": "ok", "reason": ""},
+    {"index": 16, "verdict": "ok", "reason": ""},
+    {"index": 17, "verdict": "ok", "reason": ""},
+    {"index": 18, "verdict": "fix", "reason": "The wording already separates Coase's average-cost argument from the author's easement explanation and is accurate, but `source` says only 'own' although the entry reports Coase (1946) and criticises Demsetz (1968). p. 108 checked: body text.",
+     "fixed": {
+       "source": "own for the easement explanation; R. H. Coase (1946) for the average-cost pricing argument; H. Demsetz (1968) is the utilities analysis he criticises"
+     }}
+  ],
+  "missed": [
+    {
+      "name_zh": "孫女兒出售她的愛",
+      "name_en": "His granddaughter as a monopolist in the family market",
+      "kind": "observed",
+      "place_time": "The author's home",
+      "phenomenon": "Opening the chapter with the dictionary sense of monopoly (one seller in a market, which may be as large as the globe or as small as a street food stall), he says his granddaughter, a few years old, sells her affection whenever she visits and is an absolute monopolist.",
+      "constraint": "not stated",
+      "conclusion": "However much she extracts from him, he is still left with a large consumer surplus; he calls this family market a peculiar one.",
+      "problem_types": ["monopoly-licensing", "competition-criteria"],
+      "terms_zh": ["壟斷", "消費者盈餘", "天倫市場"],
+      "pages": [{"vol": 3, "from": 89, "to": 89}],
+      "anchor_terms": ["孫女兒", "天倫市場"],
+      "source": "own",
+      "uncertain": "A brief, playful illustration of three sentences; kept because he uses it to show the literal meaning of monopoly."
+    }
+  ]
+}

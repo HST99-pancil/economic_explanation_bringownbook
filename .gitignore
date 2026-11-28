@@ -1,0 +1,44 @@
+# This repository must never hold the books' text. Everything you build from your own copies stays out.
+
+# built page text and section indexes
+*.parquet
+*_qa_pages.csv
+
+# the books themselves, scans and page images
+*.pdf
+*.epub
+*.mobi
+*.azw3
+*.djvu
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+
+# OCR output and build records that hold page text
+*.jsonl
+*.tsv
+manual_pages.json
+summaries.json
+economic-explanation/_build/summaries/
+economic-explanation/_build/look/
+bookbuild/
+tessdata/
+*.traineddata
+
+# packages and archives
+*.zip
+*.7z
+*.tar
+*.gz
+
+# local and editor files
+__pycache__/
+*.pyc
+.env
+desktop.ini
+.DS_Store
+Thumbs.db
+~$*
+*.tmp

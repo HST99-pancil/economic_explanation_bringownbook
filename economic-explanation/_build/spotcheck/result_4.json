@@ -1,0 +1,12 @@
+[
+  {"pdf_page": 184, "char_errors": 0, "punct_errors": 0, "errors": [], "structure_issues": [], "notes": "Clean."},
+  {"pdf_page": 227, "char_errors": 7, "punct_errors": 0, "errors": ["[missing] -> N", "[missing] -> F", "[missing] -> X", "[missing] -> Y", "[missing] -> second P (price axis label)", "$dA}$M -> dA, M", "(cid:) -> [none, invented]"], "structure_issues": ["Figure axis/curve labels (S, SB, E, D, 0, qA qB Q*) emitted as '###' heading lines and scattered; figure label text is out of reading order and garbled", "Body prose is accurate; all errors are inside the chart"], "notes": "All errors are in the diagram labels, not body text. Counting only figure label items clearly visible in image."},
+  {"pdf_page": 373, "char_errors": 0, "punct_errors": 0, "errors": [], "structure_issues": [], "notes": "Clean; spacing in initials (J.S.Mill) ignored."},
+  {"pdf_page": 463, "char_errors": 1, "punct_errors": 0, "errors": ["ParetoOptimality -> Pareto Optimality"], "structure_issues": [], "notes": "Only a missing space between two English words."},
+  {"pdf_page": 578, "char_errors": 0, "punct_errors": 0, "errors": [], "structure_issues": [], "notes": "Clean."},
+  {"pdf_page": 688, "char_errors": 0, "punct_errors": 0, "errors": [], "structure_issues": [], "notes": "Clean; short narrow-column page."},
+  {"pdf_page": 825, "char_errors": 2, "punct_errors": 2, "errors": ["DarkSide -> Dark Side", "ofthe -> of the", "— (single) -> ——", "— (single) -> ——"], "structure_issues": [], "notes": "English title words run together; both dashes around the people's-commune aside are single instead of double."},
+  {"pdf_page": 942, "char_errors": 0, "punct_errors": 0, "errors": [], "structure_issues": [], "notes": "Clean."},
+  {"pdf_page": 1118, "char_errors": 2, "punct_errors": 0, "errors": ["一九的 -> 一九〇〇的"], "structure_issues": [], "notes": "Two digit characters 〇〇 dropped from the year."},
+  {"pdf_page": 1244, "char_errors": 0, "punct_errors": 1, "errors": ["學生。”” -> 學生。”"], "structure_issues": [], "notes": "Extra closing quote mark at end of last paragraph."}
+]

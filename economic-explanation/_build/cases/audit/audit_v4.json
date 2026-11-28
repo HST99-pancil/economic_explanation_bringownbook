@@ -1,0 +1,88 @@
+[
+ {
+  "id": "4.2-05",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "4.3-01",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "4.4-01",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "4.4-03",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "4.4-04",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "4.5-04",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "4.5-05",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "4.5-09",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "4.6-14",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "4.6-26",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "4.7-10",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "4.7-19",
+  "verdict": "substantive",
+  "faults": [
+   {
+    "field": "kind",
+    "kind": "not a case",
+    "note": "The entry builds a case around the two brothers selling snacks. On p. 205 they appear in one clause, a hypothetical with no place, numbers or events, only to grant that a firm can have a boundary in principle. The rest of the paragraph states the general claim of 公司無界 (firms have no boundary), with no particular situation attached. This is a stylised example that only illustrates a definition, so it is not a case under the rules. The concrete cases behind 公司無界 are on pp. 204-205: Hong Kong floor-laying subcontracting, Guangdong plastics factories and the shared fish-pond expert."
+   }
+  ],
+  "fixed": {
+   "drop": true
+  }
+ },
+ {
+  "id": "4.7-25",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ }
+]

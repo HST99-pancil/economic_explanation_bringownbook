@@ -1,0 +1,29 @@
+{
+  "entries": [
+    {"index": 20, "verdict": "ok", "reason": ""},
+    {"index": 21, "verdict": "ok", "reason": ""},
+    {"index": 22, "verdict": "fix", "reason": "place_time supplies the year 1997; p. 77 says only 'before the return to China' and gives no year for either the return or the welfare rise",
+     "fixed": {"place_time": "Hong Kong, before the return to China and afterwards; no dates given"}},
+    {"index": 23, "verdict": "ok", "reason": ""},
+    {"index": 24, "verdict": "ok", "reason": ""},
+    {"index": 25, "verdict": "ok", "reason": ""},
+    {"index": 26, "verdict": "ok", "reason": ""},
+    {"index": 27, "verdict": "ok", "reason": "Crediting is as the page gives it: the tautology view is Alchian's, the airport coffee is the author's own illustration of it. The page's wording for the coffee price can also be read as 'five times higher than' outside rather than 'five times' the outside price; left as is."},
+    {"index": 28, "verdict": "ok", "reason": ""},
+    {"index": 29, "verdict": "ok", "reason": ""},
+    {"index": 30, "verdict": "fix", "reason": "phenomenon adds a 'collapse' and a causal link (Lehman 'set off' the crisis) that p. 82 does not state; the page says only that the Lehman affair broke in 2008 and the financial crisis shook the world. Conclusion also omits that he expected the lost ground to be recovered soon.",
+     "fixed": {"phenomenon": "When the Lehman Brothers affair broke in 2008 and the financial crisis shook the world, the author at once said US resources, both real estate and knowledge assets, were unchanged.",
+               "conclusion": "Judged by resources alone the US outlook had not changed; a man-made disaster can in principle be corrected by man-made means, and he expected the lost ground to be recovered before long. Such correction traditionally belongs to macroeconomics, yet he sees no contribution from the field and thinks probably not a few professors would score zero on this test."}},
+    {"index": 31, "verdict": "ok", "reason": ""},
+    {"index": 32, "verdict": "ok", "reason": ""},
+    {"index": 33, "verdict": "ok", "reason": ""},
+    {"index": 34, "verdict": "ok", "reason": ""},
+    {"index": 35, "verdict": "ok", "reason": "Becker's critique and the author's own observations of Chinese firms and cadres are each credited as pp. 85-87 credit them."},
+    {"index": 36, "verdict": "ok", "reason": ""},
+    {"index": 37, "verdict": "ok", "reason": ""},
+    {"index": 38, "verdict": "ok", "reason": ""},
+    {"index": 39, "verdict": "fix", "reason": "place_time should be an empty string when the text gives none, not the words 'not stated'. Also the judgment that these subsidies usually have no worthwhile social effect is the author's own ('those I know of'), with Buchanan and other scholars cited in support, so source should credit both.",
+     "fixed": {"place_time": "", "source": "own; 布坎南 and other scholars cited in support", "kind": "observed"}}
+  ],
+  "missed": []
+}

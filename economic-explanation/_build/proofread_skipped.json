@@ -1,0 +1,386 @@
+[
+{
+"pdf_page": 47,
+"wrong": "黃腳鯛的",
+"right": "黃腳魶的",
+"why": "skip list"
+},
+{
+"pdf_page": 50,
+"wrong": "生長 / 這是規律",
+"right": "same paragraph",
+"why": "structure"
+},
+{
+"pdf_page": 54,
+"wrong": "問題¶或答案",
+"right": "問題——或答案 (same paragraph)",
+"why": "structure"
+},
+{
+"pdf_page": 58,
+"wrong": "（NotB",
+"right": "（Not B",
+"why": "snippet found 3 times"
+},
+{
+"pdf_page": 58,
+"wrong": "B一Not",
+"right": "B→Not",
+"why": "snippet found 2 times"
+},
+{
+"pdf_page": 65,
+"wrong": "librium）",
+"right": "librium）。",
+"why": "snippet found 2 times"
+},
+{
+"pdf_page": 112,
+"wrong": "貝克爾）諾斯",
+"right": "貝克爾）、諾斯",
+"why": "snippet found 0 times"
+},
+{
+"pdf_page": 113,
+"wrong": "1965.韓非子",
+"right": "1965.¶韓非子",
+"why": "structure"
+},
+{
+"pdf_page": 196,
+"wrong": "+($0.80一",
+"right": "+（$0.80－",
+"why": "skip list"
+},
+{
+"pdf_page": 196,
+"wrong": "$0.80一$0.50",
+"right": "$0.80－$0.50",
+"why": "skip list"
+},
+{
+"pdf_page": 196,
+"wrong": "$0.80一$0.60",
+"right": "$0.80－$0.60",
+"why": "skip list"
+},
+{
+"pdf_page": 196,
+"wrong": "$0.80一$0.70",
+"right": "$0.80－$0.70",
+"why": "skip list"
+},
+{
+"pdf_page": 196,
+"wrong": "$1.20—$0.80",
+"right": "$1.20－$0.80",
+"why": "skip list"
+},
+{
+"pdf_page": 226,
+"wrong": "# ...結構與 / ### 哲學性質",
+"right": "one chapter heading, two lines",
+"why": "structure"
+},
+{
+"pdf_page": 266,
+"wrong": "tB香B Hono",
+"right": "(none)",
+"why": "skip list"
+},
+{
+"pdf_page": 287,
+"wrong": "後。二九年薩",
+"right": "後。二〇〇九年",
+"why": "snippet found 0 times"
+},
+{
+"pdf_page": 288,
+"wrong": "para 3/4 split",
+"right": "one paragraph",
+"why": "structure"
+},
+{
+"pdf_page": 292,
+"wrong": "para 7/8 split",
+"right": "one paragraph",
+"why": "structure"
+},
+{
+"pdf_page": 303,
+"wrong": "過的 / 投資",
+"right": "過的——投資",
+"why": "structure"
+},
+{
+"pdf_page": 313,
+"wrong": "投資 / 不管",
+"right": "投資——不管",
+"why": "structure"
+},
+{
+"pdf_page": 327,
+"wrong": "之處 / 這樣",
+"right": "one paragraph",
+"why": "structure"
+},
+{
+"pdf_page": 340,
+"wrong": "增長\n\n高於",
+"right": "增長——高於",
+"why": "structure"
+},
+{
+"pdf_page": 341,
+"wrong": "\",Economic",
+"right": "” Economic",
+"why": "snippet found 0 times"
+},
+{
+"pdf_page": 378,
+"wrong": "para split before differential",
+"right": "joined to para 2",
+"why": "structure"
+},
+{
+"pdf_page": 397,
+"wrong": "定律\"(empiri",
+"right": "定律”（empiri",
+"why": "snippet found 0 times"
+},
+{
+"pdf_page": 430,
+"wrong": "成本曲線 有多個",
+"right": "曲線——有多個",
+"why": "snippet found 0 times"
+},
+{
+"pdf_page": 430,
+"wrong": "曲線¶有多個",
+"right": "曲線——有多個 (one para)",
+"why": "structure"
+},
+{
+"pdf_page": 526,
+"wrong": "(theory of",
+"right": "（theory of",
+"why": "snippet found 0 times"
+},
+{
+"pdf_page": 567,
+"wrong": "1803. A. A. Cournot",
+"right": "separate paragraphs",
+"why": "structure"
+},
+{
+"pdf_page": 599,
+"wrong": "的保護¶給社會",
+"right": "的保護——給社會",
+"why": "structure"
+},
+{
+"pdf_page": 605,
+"wrong": "uncertaintyindivisibilityinappropriability",
+"right": "uncertainty、indivisibility、inappropriability",
+"why": "not a usable edit"
+},
+{
+"pdf_page": 605,
+"wrong": "ability",
+"right": "ability。",
+"why": "snippet found 4 times"
+},
+{
+"pdf_page": 606,
+"wrong": "公開佔有的",
+"right": "公開估有的",
+"why": "skip list"
+},
+{
+"pdf_page": 633,
+"wrong": "(StandardOil",
+"right": "(Standard Oil",
+"why": "snippet found 0 times"
+},
+{
+"pdf_page": 634,
+"wrong": "一員\n\n一九六七",
+"right": "一員——一九六七",
+"why": "structure"
+},
+{
+"pdf_page": 642,
+"wrong": "（A Tand T）",
+"right": "（AT and T）",
+"why": "unsafe or empty edit"
+},
+{
+"pdf_page": 654,
+"wrong": "與\n\n擠迫理論",
+"right": "one heading",
+"why": "structure"
+},
+{
+"pdf_page": 698,
+"wrong": "(new para) 其差距",
+"right": "joined to para 4",
+"why": "structure"
+},
+{
+"pdf_page": 740,
+"wrong": "活得久 / 雖然為",
+"right": "same paragraph",
+"why": "structure"
+},
+{
+"pdf_page": 800,
+"wrong": "理論The General",
+"right": "理論 / The Ge",
+"why": "structure"
+},
+{
+"pdf_page": 865,
+"wrong": "ality) O",
+"right": "ality）",
+"why": "skip list"
+},
+{
+"pdf_page": 895,
+"wrong": "頻頻出",
+"right": "出錯。",
+"why": "snippet found 3 times"
+},
+{
+"pdf_page": 911,
+"wrong": "叫絕\n\n英雄所見",
+"right": "叫絕——英雄所見",
+"why": "structure"
+},
+{
+"pdf_page": 927,
+"wrong": "名著 / 《力量",
+"right": "名著——《力量",
+"why": "structure"
+},
+{
+"pdf_page": 954,
+"wrong": "上鈕¶皆各有",
+"right": "上鈕——皆各有",
+"why": "structure"
+},
+{
+"pdf_page": 989,
+"wrong": "要考該試¶考土地",
+"right": "要考該試——考土地",
+"why": "structure"
+},
+{
+"pdf_page": 989,
+"wrong": "考該試¶考土",
+"right": "考該試——考土",
+"why": "snippet found 0 times"
+},
+{
+"pdf_page": 1055,
+"wrong": "成本\n\n覆水",
+"right": "成本——覆水",
+"why": "structure"
+},
+{
+"pdf_page": 1090,
+"wrong": "1930. J. L. Buck",
+"right": "1930.¶J. L. Buck",
+"why": "structure"
+},
+{
+"pdf_page": 1104,
+"wrong": "瓦解 / 在南中",
+"right": "瓦解——在南中",
+"why": "structure"
+},
+{
+"pdf_page": 1108,
+"wrong": "財產(priv",
+"right": "財產（priv",
+"why": "snippet found 0 times"
+},
+{
+"pdf_page": 1108,
+"wrong": "perty)，",
+"right": "perty），",
+"why": "snippet found 0 times"
+},
+{
+"pdf_page": 1130,
+"wrong": "附錄一：從藝術文化",
+"right": "### 附錄一：從藝術",
+"why": "structure"
+},
+{
+"pdf_page": 1182,
+"wrong": "paragraph split after 變動",
+"right": "joined: 變動——這二者",
+"why": "structure"
+},
+{
+"pdf_page": 1184,
+"wrong": "paragraph split after 指數",
+"right": "joined: 指數——後者",
+"why": "structure"
+},
+{
+"pdf_page": 1190,
+"wrong": "O",
+"right": "stray para; belongs to para 5",
+"why": "structure"
+},
+{
+"pdf_page": 1202,
+"wrong": "增加\n\n是那麼",
+"right": "增加——是那麼",
+"why": "structure"
+},
+{
+"pdf_page": 1204,
+"wrong": "聲譽等\n\n的存在",
+"right": "聲譽等——的存在",
+"why": "structure"
+},
+{
+"pdf_page": 1208,
+"wrong": "採用的\n\n那紙百元",
+"right": "採用的——那紙百元",
+"why": "structure"
+},
+{
+"pdf_page": 1216,
+"wrong": "對\n\n對的看",
+"right": "對——對的看",
+"why": "structure"
+},
+{
+"pdf_page": 1224,
+"wrong": "(new para) 嚴格來說",
+"right": "joined to para 4",
+"why": "structure"
+},
+{
+"pdf_page": 1225,
+"wrong": "(new para) 其他經濟學",
+"right": "joined to para 4",
+"why": "structure"
+},
+{
+"pdf_page": 1231,
+"wrong": "1803. A. Marshall",
+"right": "separate paragraphs",
+"why": "structure"
+},
+{
+"pdf_page": 1253,
+"wrong": "看 / 而是源於",
+"right": "看——而是源於",
+"why": "structure"
+}
+]

@@ -1,0 +1,35 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "ok", "reason": "Stylised example with figures (500, 200, 100) on p. 116; counts as a case."},
+    {"index": 1, "verdict": "ok", "reason": "Figures (80, 100, 180), the weekend rush and the bad-haircut variant are all on p. 117."},
+    {"index": 2, "verdict": "ok", "reason": "All four variants are on pp. 117-118 as described."},
+    {"index": 3, "verdict": "ok", "reason": "Short, but a situation with a person, a thing and a decision, used to make the historical-cost point; p. 119."},
+    {"index": 4, "verdict": "ok", "reason": "Place, decade and all four prices (300, 500, 200, 400, over a thousand) are on p. 119."},
+    {"index": 5, "verdict": "ok", "reason": "Every figure is stated in full sentences on pp. 121-122; the scan of p. 121 (p0372.png) confirms the table: cloth 100 and 90, wine 120 and 80, output 1 each, totals 2. The note in 'uncertain' can stand or be cleared."},
+    {"index": 6, "verdict": "ok", "reason": "Year, the fall of nearly all Asian currencies, the link to the US dollar, the lost advantage and the several years of deflation as adjustment are all on p. 122; nothing added from outside."},
+    {"index": 7, "verdict": "fix", "reason": "Page range one too wide: the doctor-typist example is wholly on p. 123. The p. 124 sentence about advantage meaning lower cost, not greater ability, is a general restatement drawn from Ricardo's labour figures and does not mention this example.",
+     "fixed": {
+       "conclusion": "In both versions he chooses to be a doctor, a choice by comparative cost. Where factors move freely, choosing the higher-paid occupation is choosing the one where one's comparative cost is lower, which is specialisation. The principle applies within a country, a town or among friends as between nations.",
+       "pages": [{"vol": 2, "from": 123, "to": 123}],
+       "uncertain": ""
+     }},
+    {"index": 8, "verdict": "ok", "reason": "Brief but used to make the point about markets and private property; p. 123."},
+    {"index": 9, "verdict": "ok", "reason": "As printed on pp. 123-124."},
+    {"index": 10, "verdict": "ok", "reason": "Income figures, the truck-driving job, the traditional reading and his three vantage points are on pp. 128-129; no dates or facts added from outside."},
+    {"index": 11, "verdict": "ok", "reason": "Ages, the new rule, the 45 per cent and the one-year renewal are on pp. 129-130."},
+    {"index": 12, "verdict": "ok", "reason": "As printed on pp. 130-131."},
+    {"index": 13, "verdict": "ok", "reason": "Year, Stigler and the island example are on p. 131."},
+    {"index": 14, "verdict": "ok", "reason": "As printed on p. 133."},
+    {"index": 15, "verdict": "ok", "reason": "1982, the students, three fairs, over two hundred pots, the half hour and the dearer covered site are on p. 135; the other kinds of loss are correctly given as his hypothetical variants."},
+    {"index": 16, "verdict": "fix", "reason": "Last sentence of the conclusion is stronger than the page. On p. 136 he says profit in his usage always means an unforeseen windfall, but adds that the losses spoken of elsewhere in the book are not necessarily unforeseen and follow ordinary textbook usage. Everything else (1950, China's entry, stocks, agency rights, 1953, perishable drugs, bankruptcies, the father's shop) is on the page.",
+     "fixed": {
+       "conclusion": "The first gain was a windfall profit (風落盈利). The gains sustained for a time by agency rights were no longer windfall but rent, which can be discounted. The bankruptcies after 1953 were windfall losses. Profit (盈利) in his usage always means an unforeseen windfall; he adds that 'loss' elsewhere in the book follows textbook usage and is not always unforeseen, since economics has no handy substitute word."
+     }},
+    {"index": 17, "verdict": "ok", "reason": "Dates, the three museums, the queue figures, the eight feet and the 60/120 illustration are on pp. 137-138."},
+    {"index": 18, "verdict": "ok", "reason": "As printed on pp. 138-139."},
+    {"index": 19, "verdict": "ok", "reason": "As printed on p. 139."},
+    {"index": 20, "verdict": "ok", "reason": "January 2008, the article date, the definition of rent, the 2008 closures and the argument about unions and rent-raising investment are on pp. 139-140."},
+    {"index": 21, "verdict": "ok", "reason": "Every detail is on pp. 140-141: largest output, brands, patents, the 2008 crisis, the union not yielding, negative net asset value in 2009 and government takeover. No outside figures or causes added."}
+  ],
+  "missed": []
+}

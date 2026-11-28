@@ -1,0 +1,12 @@
+[
+  {"pdf_page": 76, "char_errors": 0, "punct_errors": 0, "errors": [], "structure_issues": [], "notes": "Single paragraph matches. Hand-drawn pencil circles in image ignored."},
+  {"pdf_page": 206, "char_errors": 1, "punct_errors": 0, "errors": ["CoaseTheorem -> Coase Theorem"], "structure_issues": [], "notes": "Merged Latin words (missing space); counted as 1. Heading and reference list OK. Space also missing in Rights,\"Journal (not counted)."},
+  {"pdf_page": 322, "char_errors": 0, "punct_errors": 0, "errors": [], "structure_issues": [], "notes": "All paragraphs and the section heading match."},
+  {"pdf_page": 426, "char_errors": 0, "punct_errors": 0, "errors": [], "structure_issues": ["Cost table flattened into one run-on paragraph with no cell or row separators (values themselves all correct)", "Table caption lines marked as ### headings"], "notes": "All numbers in the table verified digit by digit."},
+  {"pdf_page": 533, "char_errors": 0, "punct_errors": 0, "errors": [], "structure_issues": ["Indented block quotes (two) are not marked as quotes; run on as normal paragraphs"], "notes": "Text content all matches."},
+  {"pdf_page": 635, "char_errors": 1, "punct_errors": 0, "errors": ["pricediscrimination -> price discrimination"], "structure_issues": [], "notes": "Merged Latin words (missing space); counted as 1. Rest matches."},
+  {"pdf_page": 762, "char_errors": 0, "punct_errors": 0, "errors": [], "structure_issues": [], "notes": "All paragraphs and heading match."},
+  {"pdf_page": 881, "char_errors": 1, "punct_errors": 0, "errors": ["一九七年 -> 一九七〇年"], "structure_issues": [], "notes": "Digit 〇 dropped where the year wraps across the line break. Rest matches."},
+  {"pdf_page": 1032, "char_errors": 0, "punct_errors": 1, "errors": ["例子一封閉 -> 例子——封閉"], "structure_issues": ["Library stamp (Hong Kong Public Libraries) at page foot OCR'd as body text with errors (a missing 香 and misspelled Lbranies); not book content, so not counted in char_errors; should be dropped"], "notes": "Em dash rendered as single 一 character."},
+  {"pdf_page": 1162, "char_errors": 0, "punct_errors": 0, "errors": [], "structure_issues": [], "notes": "Single paragraph matches. Bottom image is blank."}
+]

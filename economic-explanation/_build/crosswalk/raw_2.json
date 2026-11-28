@@ -1,0 +1,1942 @@
+[
+  {
+    "code": "COST",
+    "topic": "Cost as the highest forgone alternative; sunk cost; marginal reasoning",
+    "cheung": {
+      "coverage": "main",
+      "chapters": [
+        "2.5",
+        "2.6"
+      ],
+      "main_pages": [
+        {
+          "vol": 2,
+          "from": 115,
+          "to": 119
+        },
+        {
+          "vol": 2,
+          "from": 146,
+          "to": 160
+        }
+      ],
+      "position": "Cost (成本, also rendered 代價 'price paid') is the highest-valued option that must be given up; since every cost is of this kind, he drops the word 'opportunity' as redundant. Cost arises only where there is a choice, so outlays already made (歷史成本, historical cost) are not cost and cost always looks forward. On production cost he keeps the law of diminishing marginal product as an empirical law, rejects the Marshallian short-run/long-run split, and rebuilds cost curves on Alchian's distinction between rate and volume of output, adding transaction and set-up costs.",
+      "key_claims": [
+        {
+          "claim": "Cost is the highest-valued alternative necessarily forgone; it exists only because there is a choice, and options other than the best forgone one are irrelevant.",
+          "pages": [
+            {
+              "vol": 2,
+              "page": 116
+            }
+          ]
+        },
+        {
+          "claim": "If the highest forgone option is unchanged, cost is unchanged: a badly cut haircut lowers the value of what was chosen, not its cost, and the two must be kept apart to explain behaviour.",
+          "pages": [
+            {
+              "vol": 2,
+              "page": 117
+            }
+          ]
+        },
+        {
+          "claim": "Historical outlays such as the building cost of a pool are bygones and not cost; cost always looks forward, and historical cost misleads a decision only when information is lacking, as with his underpriced camera lens.",
+          "pages": [
+            {
+              "vol": 2,
+              "page": 118
+            },
+            {
+              "vol": 2,
+              "page": 119
+            }
+          ]
+        },
+        {
+          "claim": "Following Alchian, a larger volume at a given rate lowers average cost and a faster rate for a given volume raises it; he adds that lower transaction costs per unit and spread-out set-up and trial-run costs are further reasons.",
+          "pages": [
+            {
+              "vol": 2,
+              "page": 158
+            },
+            {
+              "vol": 2,
+              "page": 159
+            },
+            {
+              "vol": 2,
+              "page": 160
+            }
+          ]
+        }
+      ]
+    },
+    "aa": {
+      "coverage": "main",
+      "chapters": [
+        3,
+        7,
+        14,
+        16,
+        17
+      ],
+      "main_sections": [
+        "ch03.s01",
+        "ch03.s03",
+        "ch07.s04",
+        "ch07.s06",
+        "ch14.s10",
+        "ch14.s18",
+        "ch16.s01",
+        "ch17.s06"
+      ],
+      "position": "An act's cost is the best option it forces one to give up; 'opportunity' is attached only for emphasis. Chapter 3 lists confusions to avoid (bad consequences versus cost, money price versus full cost, obligated payments, depreciation from current rather than purchase value, sunk cost), and chapter 7 teaches decisions at the margin with numerical tables, ending in the rule of equalising marginal returns. Production cost is set out in terms of rate versus volume and diminishing marginal returns, with short-run and long-run average costs used for entry and shutdown.",
+      "key_claims": [
+        {
+          "claim": "What an act costs is the most valuable option given up for it, and the label opportunity cost only stresses that point.",
+          "anchors": [
+            "ch03.s01.p01",
+            "ch03.s03.s02.p02"
+          ]
+        },
+        {
+          "claim": "A sunk cost belongs to a past act and is irrelevant to present choices, though a foreseen sunk cost matters before the act is undertaken; only the non-recoverable part of an outlay is sunk.",
+          "anchors": [
+            "ch03.s03.s07.p02",
+            "ch16.s01.p01"
+          ]
+        },
+        {
+          "claim": "Full cost includes the value of time, which is why richer buyers pay higher money prices for faster service.",
+          "anchors": [
+            "ch03.s03.s04.p01",
+            "ch03.s03.s04.p02"
+          ]
+        },
+        {
+          "claim": "Averages summarise the past and can mislead; resources should be allocated so that marginal returns are equalised, as the two-machine token example shows.",
+          "anchors": [
+            "ch07.s04.p01",
+            "ch07.s06.p01",
+            "ch07.s06.s01.p07"
+          ]
+        }
+      ]
+    },
+    "li": {
+      "coverage": "main",
+      "lectures": [
+        "L11"
+      ],
+      "position": "Lecture 11 restates 張五常's concept of cost as the highest forgone income, quoting his maxim that what has been spent is not cost, and works it through simple numbered choice tables. It extends him in two ways: a rule for when forgone options are added (jointly given up) rather than compared (mutually exclusive), and an information-cost account of why people still reckon with historical cost, built on his camera-lens story.",
+      "key_claims": [
+        {
+          "claim": "Economic cost is the highest income forgone among the alternatives, unlike the accounting, historical or money-outlay sense used in daily life.",
+          "anchors": [
+            "L11.S1.P03",
+            "L11.S1.P07"
+          ]
+        },
+        {
+          "claim": "Options that are mutually exclusive are compared and only the highest counts, while options that must be given up together are summed, as with a student's tuition plus forgone wages.",
+          "anchors": [
+            "L11.S1.P11"
+          ]
+        },
+        {
+          "claim": "Historical cost is not cost because the past cannot be chosen again, and sunk cost is the same thing under another name; the 2003 SARS mask price rise shows sellers pricing by opportunity cost, not purchase cost.",
+          "anchors": [
+            "L11.S2.P03",
+            "L11.S2.P14"
+          ]
+        },
+        {
+          "claim": "People lean on historical cost because forgone income is costly to learn, so it serves as a rough estimate under high information costs.",
+          "anchors": [
+            "L11.S3.P01"
+          ]
+        }
+      ]
+    },
+    "agreements": [
+      {
+        "point": "Both define cost as the highest-valued alternative forgone and treat 'opportunity' as adding nothing but emphasis.",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 116
+          }
+        ],
+        "aa": [
+          "ch03.s01.p01",
+          "ch03.s03.s02.p02"
+        ]
+      },
+      {
+        "point": "Both hold that past outlays are bygones irrelevant to present choice: cost is forward-looking, and what an asset could fetch now is what matters.",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 118
+          },
+          {
+            "vol": 2,
+            "page": 119
+          }
+        ],
+        "aa": [
+          "ch03.s03.s07.p02",
+          "ch16.s01.p01",
+          "ch17.s06.p02"
+        ]
+      },
+      {
+        "point": "Both separate the cost of a choice from an unwelcome result of it: a bad haircut (張五常) or a sore arm from tennis (Alchian & Allen) changes the value of the act, not its cost.",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 117
+          }
+        ],
+        "aa": [
+          "ch03.s03.s01.p01"
+        ]
+      },
+      {
+        "point": "Both use Alchian's distinction between rate and volume of output: more volume at a given rate lowers unit cost, while producing a given volume faster raises it.",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 158
+          },
+          {
+            "vol": 2,
+            "page": 160
+          }
+        ],
+        "aa": [
+          "ch14.s10.p02",
+          "ch14.s10.p03",
+          "ch14.s10.p05"
+        ]
+      }
+    ],
+    "differences": [
+      {
+        "point": "張五常 discards the Marshallian short-run/long-run cost curves, saying the time-based split no longer holds and that holding inputs fixed is the economist's choice, not the producer's; Alchian & Allen keep a short run (until replacement investment) and a long run, with separate minimum average costs for shutdown and entry.",
+        "kind": "substance",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 152
+          },
+          {
+            "vol": 2,
+            "page": 157
+          }
+        ],
+        "aa": [
+          "ch16.s14.p01",
+          "ch16.s16.p01"
+        ]
+      },
+      {
+        "point": "On why cost rises with faster production, Alchian & Allen cite reserve equipment and diminishing marginal returns; 張五常 accepts those but stresses transaction costs and repeated set-up and trial-run costs as further causes.",
+        "kind": "emphasis",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 159
+          },
+          {
+            "vol": 2,
+            "page": 160
+          }
+        ],
+        "aa": [
+          "ch14.s17.p01"
+        ]
+      },
+      {
+        "point": "Alchian & Allen teach marginal reasoning through numbered tables of totals, marginals and averages and a token-allocation exercise; 張五常's cost chapter argues through everyday cases (a free film, a haircut, a backyard pool, a camera lens) with no tables.",
+        "kind": "method",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 116
+          },
+          {
+            "vol": 2,
+            "page": 117
+          }
+        ],
+        "aa": [
+          "ch07.s02.p01",
+          "ch07.s06.s01.p05"
+        ]
+      },
+      {
+        "point": "Both reject backward-looking cost, but they develop different corollaries: Alchian & Allen work out depreciation from current value with numbers, while 張五常 asks why people still use historical cost and answers with lack of information.",
+        "kind": "emphasis",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 119
+          }
+        ],
+        "aa": [
+          "ch03.s03.s06.p02"
+        ]
+      }
+    ],
+    "column_use": "Cite 張五常 (vol. 2, pp. 116-119) for the definition and the rule that historical cost is not cost; take worked numbers on full cost, depreciation and marginal allocation from Alchian & Allen ch. 3 and ch. 7; use 李俊慧 L11 for the SARS-mask example and a step-by-step treatment of joint versus exclusive forgone options.",
+    "glossary_terms": [
+      "成本",
+      "歷史成本",
+      "邊際產量下降定律",
+      "邊際成本"
+    ],
+    "status": "ok",
+    "note": "李俊慧 equates sunk and historical cost (L11.S2.P03 note); Alchian & Allen count as sunk only the non-recoverable part of an outlay (ch16.s01.p01). Not a 張五常 vs Alchian & Allen difference."
+  },
+  {
+    "code": "RENT",
+    "topic": "Rent, quasi-rent, profit and windfalls",
+    "cheung": {
+      "coverage": "main",
+      "chapters": [
+        "2.5"
+      ],
+      "main_pages": [
+        {
+          "vol": 2,
+          "from": 124,
+          "to": 136
+        }
+      ],
+      "position": "租值 (rent) is income that can change without changing some supply behaviour; it is a way of looking at income from the angle of what does not vary, and he uses one word for land rent, economic rent and quasi-rent alike. Rent is at the same time a cost, the forgone price of selling the whole asset or business, so calling it 'not a cost' is wrong. 盈利 (profit, which he will not render 利潤) is only unexpected income above interest cost: it cannot be discounted, cannot be sought, and has no theory.",
+      "key_claims": [
+        {
+          "claim": "Rent is discountable income whose change leaves some supply behaviour unchanged, and it is also a cost in the sense of the forgone sale value of the business or asset.",
+          "pages": [
+            {
+              "vol": 2,
+              "page": 124
+            },
+            {
+              "vol": 2,
+              "page": 125
+            }
+          ]
+        },
+        {
+          "claim": "Whether income is rent depends on the angle: from the individual's side every alternative is a cost (Elvis can sing elsewhere), while from a fixed-occupation angle most of his income is rent.",
+          "pages": [
+            {
+              "vol": 2,
+              "page": 129
+            }
+          ]
+        },
+        {
+          "claim": "Income above factor cost that rivals cannot compete away because of a patent or licence is monopoly rent, and it is still a cost because the right could be sold.",
+          "pages": [
+            {
+              "vol": 2,
+              "page": 130
+            },
+            {
+              "vol": 2,
+              "page": 131
+            }
+          ]
+        },
+        {
+          "claim": "Since interest is the whole of cost once rent is counted, profit can only be windfall income above interest; it cannot be discounted, explains no behaviour, and economics has no theory of it.",
+          "pages": [
+            {
+              "vol": 2,
+              "page": 132
+            },
+            {
+              "vol": 2,
+              "page": 134
+            },
+            {
+              "vol": 2,
+              "page": 136
+            }
+          ]
+        }
+      ]
+    },
+    "aa": {
+      "coverage": "main",
+      "chapters": [
+        10,
+        16,
+        17,
+        18,
+        32
+      ],
+      "main_sections": [
+        "ch10.s10",
+        "ch10.s11",
+        "ch10.s12",
+        "ch17.s07",
+        "ch16.s21",
+        "ch16.s23",
+        "ch32.s03"
+      ],
+      "position": "Rent is the value of a durable resource's services, often the excess over the current cost of maintaining it; Alchian & Allen separate pure or economic rent (no effect on present or future amount) from quasi-rent (no effect now, but affects future supply). Profit is an unforeseen rise in the value of resources, which competition then capitalises into the value and cost of the responsible resource, so profits turn into costs. They also give profit a role: entrepreneurs invest in risky experiment in hope of it, and profit marks value created.",
+      "key_claims": [
+        {
+          "claim": "Rent often means the excess of a durable resource's service value over the current cost of using it, and for long-lasting land the whole payment can be called rent.",
+          "anchors": [
+            "ch10.s11.p01"
+          ]
+        },
+        {
+          "claim": "Pure rent leaves present and future supply unaffected, while quasi-rent leaves only current supply unaffected; an engineer earning 20,000 more than his next-best job has that much quasi-rent.",
+          "anchors": [
+            "ch10.s12.p01",
+            "ch10.s13.box01.p11",
+            "ch10.s13.box01.p12",
+            "ch17.s07.p02"
+          ]
+        },
+        {
+          "claim": "Competition for the resource responsible for a profit (a patent, a talented manager, special equipment) bids up its value until the profit becomes a cost of using it.",
+          "anchors": [
+            "ch16.s21.p01",
+            "ch16.s21.p03",
+            "ch16.s21.p04"
+          ]
+        },
+        {
+          "claim": "Profit is an increase in wealth beyond savings plus interest that the market did not anticipate, so any rise unexpected by the market is a profit.",
+          "anchors": [
+            "ch32.s03.p01",
+            "ch32.s03.p03"
+          ]
+        }
+      ]
+    },
+    "li": {
+      "coverage": "main",
+      "lectures": [
+        "L12"
+      ],
+      "position": "Lecture 12 follows 張五常: it renames the textbook's 'economic profit' as 租值 (rent), keeps 盈利 for unexpected income, and retells his Elvis example. It extends him with numbered tables showing that rent shrinks toward zero as the alternatives are viewed more finely, and with three formulas separating rent, accounting profit and 盈利.",
+      "key_claims": [
+        {
+          "claim": "Income minus opportunity cost should be called rent, not economic profit, and maximising income, minimising cost and maximising rent pick the same option.",
+          "anchors": [
+            "L12.S1.P04",
+            "L12.S1.P05"
+          ]
+        },
+        {
+          "claim": "The more finely the alternatives are described, the closer the second-best income comes to the best, so measured rent falls; the same land use can show large or small rent depending on the view taken.",
+          "anchors": [
+            "L12.S2.P05",
+            "L12.S2.P09"
+          ]
+        },
+        {
+          "claim": "Rent is expected income minus expected cost, accounting profit is actual income minus historical cost, and 盈利 is actual minus expected income, a windfall that leaves later choices unaffected.",
+          "anchors": [
+            "L12.S5.P03",
+            "L12.S5.P04"
+          ]
+        }
+      ]
+    },
+    "agreements": [
+      {
+        "point": "Both treat rent as income that can change without changing the amount supplied, and both use a star performer's earnings over his next-best job as the example (Elvis for 張五常, Tiger Woods and an engineer for Alchian & Allen).",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 125
+          },
+          {
+            "vol": 2,
+            "page": 129
+          }
+        ],
+        "aa": [
+          "ch10.s12.p02",
+          "ch17.s07.p02"
+        ]
+      },
+      {
+        "point": "Both hold that profit in the strict sense is unexpected: a gain beyond the return that interest on wealth would predict.",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 132
+          },
+          {
+            "vol": 2,
+            "page": 134
+          }
+        ],
+        "aa": [
+          "ch32.s03.p01",
+          "ch32.s03.p04"
+        ]
+      },
+      {
+        "point": "Both say competition turns the extra returns of patents, special talent and good management into costs or rent of the responsible resource, so they are not profit.",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 132
+          },
+          {
+            "vol": 2,
+            "page": 133
+          }
+        ],
+        "aa": [
+          "ch16.s21.p03",
+          "ch16.s22.p01"
+        ]
+      },
+      {
+        "point": "Both deny that gains from an exclusive right are profit: 張五常 calls them monopoly rent, Alchian & Allen call them contrived-monopoly rents.",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 131
+          },
+          {
+            "vol": 2,
+            "page": 132
+          }
+        ],
+        "aa": [
+          "ch16.s23.p04"
+        ]
+      }
+    ],
+    "differences": [
+      {
+        "point": "Alchian & Allen give profit a function: entrepreneurs invest in risky experiments hoping for it, and profit signals that value was created. 張五常 says windfalls cannot be foreseen or sought, so profit connects to no theory and explains no behaviour.",
+        "kind": "substance",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 134
+          },
+          {
+            "vol": 2,
+            "page": 135
+          },
+          {
+            "vol": 2,
+            "page": 136
+          }
+        ],
+        "aa": [
+          "ch18.s01.p02",
+          "ch18.s01.p04",
+          "ch16.s23.p03"
+        ]
+      },
+      {
+        "point": "Alchian & Allen keep two terms, pure or economic rent and quasi-rent, separated by whether future supply responds; 張五常 treats quasi-rent and economic rent as the same and prefers the single word 租值 for every such case.",
+        "kind": "terminology",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 125
+          },
+          {
+            "vol": 2,
+            "page": 128
+          }
+        ],
+        "aa": [
+          "ch10.s12.p01",
+          "ch10.s13.box01.p11",
+          "ch10.s13.box01.p12"
+        ]
+      },
+      {
+        "point": "Alchian & Allen define rent against the current cost of maintaining a resource and show profit becoming cost through capitalisation; 張五常 insists that rent is itself always a cost (the sale value of the business) and that a rent which is not a cost disappears once every option is counted.",
+        "kind": "emphasis",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 130
+          },
+          {
+            "vol": 2,
+            "page": 131
+          }
+        ],
+        "aa": [
+          "ch10.s11.p01",
+          "ch16.s21.p04"
+        ]
+      },
+      {
+        "point": "張五常 builds rent through the history of thought (Smith, Ricardo, Mill, Marshall, Robinson) and anecdotes (Elvis, his own salary cut, a TV franchise, an island refuelling strip); Alchian & Allen use a worked machine-valuation table to show profit capitalised into depreciation.",
+        "kind": "method",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 126
+          },
+          {
+            "vol": 2,
+            "page": 127
+          },
+          {
+            "vol": 2,
+            "page": 130
+          }
+        ],
+        "aa": [
+          "ch16.s23.box01.s01.p03",
+          "ch16.s23.box01.s01.p04"
+        ]
+      }
+    ],
+    "column_use": "Cite 張五常 vol. 2, pp. 124-136 for rent as a viewpoint and for profit as an unexplainable windfall; use Alchian & Allen ch. 16 (the machine table) to show numerically how a windfall is capitalised into cost, and ch. 10 and 17 for the quasi-rent distinction; 李俊慧 L12 gives the rent, accounting-profit and 盈利 formulas side by side.",
+    "glossary_terms": [
+      "租值",
+      "準租值",
+      "盈利",
+      "歸屬租值",
+      "壟斷租值"
+    ],
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "code": "OVERHEAD",
+    "topic": "Overhead (上頭成本) versus direct cost, and how prices recover them",
+    "cheung": {
+      "coverage": "main",
+      "chapters": [
+        "2.6",
+        "2.7",
+        "3.2",
+        "3.6"
+      ],
+      "main_pages": [
+        {
+          "vol": 2,
+          "from": 161,
+          "to": 168
+        },
+        {
+          "vol": 2,
+          "from": 173,
+          "to": 182
+        },
+        {
+          "vol": 3,
+          "from": 64,
+          "to": 73
+        },
+        {
+          "vol": 3,
+          "from": 172,
+          "to": 184
+        }
+      ],
+      "position": "Before entry every planned outlay is direct cost (直接成本, cost avoided by not producing); after entry, sunk outlays and non-cancellable contracts are no longer cost, and what remains is 上頭成本 (overhead), which he recasts as rent. Overhead is not allocated from the top down: each product's margin over direct cost is set by market competition and the margins sum to the overhead rent, which the entry costs of would-be rivals protect. Marginal cost contains only direct cost, and his 'law of cost' (成本定律) says whatever is paid by measured output is direct, so contract structure decides where the line falls.",
+      "key_claims": [
+        {
+          "claim": "Overhead exists only after investment and entry; outlays already made and payments bound by contract are not cost, so overhead must be seen as rent, valued at what the asset or contract could be transferred for.",
+          "pages": [
+            {
+              "vol": 2,
+              "page": 162
+            },
+            {
+              "vol": 2,
+              "page": 163
+            }
+          ]
+        },
+        {
+          "claim": "There is no economic rule for dividing overhead among products; instead the market prices each product, the margins over direct cost add up to the overhead rent, and the firm's equity is that rent stream discounted.",
+          "pages": [
+            {
+              "vol": 2,
+              "page": 163
+            },
+            {
+              "vol": 2,
+              "page": 164
+            },
+            {
+              "vol": 2,
+              "page": 165
+            }
+          ]
+        },
+        {
+          "claim": "Marginal cost can be built only from direct cost; overhead and imputed rent enter the average but not the marginal cost curve, and a firm quits when price falls below direct average cost.",
+          "pages": [
+            {
+              "vol": 3,
+              "page": 72
+            },
+            {
+              "vol": 3,
+              "page": 73
+            }
+          ]
+        },
+        {
+          "claim": "By his law of cost, any payment made according to measured output is direct cost, so renting a plant by the day instead of buying it turns overhead into direct cost and lowers the owner's rent without changing output or price.",
+          "pages": [
+            {
+              "vol": 3,
+              "page": 178
+            },
+            {
+              "vol": 3,
+              "page": 180
+            }
+          ]
+        }
+      ]
+    },
+    "aa": {
+      "coverage": "partial",
+      "chapters": [
+        16,
+        18
+      ],
+      "main_sections": [
+        "ch16.s09",
+        "ch16.s16",
+        "ch16.s23",
+        "ch18.s05"
+      ],
+      "position": "Alchian & Allen divide a firm's costs into constant daily costs (rent, insurance, administration, payable even at zero output but not sunk) and variable costs; only the variable ones enter marginal cost, and once the plant exists the firm produces so long as price exceeds minimum average variable cost. Common costs of joint products cannot be allocated except arbitrarily, and they call this problem real but unimportant, since decisions need only marginal costs and pricing is a separate question. They value an existing machine by what its services now earn, not by its purchase price.",
+      "key_claims": [
+        {
+          "claim": "Constant daily costs do not change with the rate of output and so do not enter marginal cost; they are not sunk costs.",
+          "anchors": [
+            "ch16.s09.s01.p01",
+            "ch16.s09.s01.p02"
+          ]
+        },
+        {
+          "claim": "Once the investment is made, it pays to keep producing as long as price covers minimum average variable cost, even though the original investment proves unprofitable.",
+          "anchors": [
+            "ch16.s16.p01",
+            "ch16.s16.p02"
+          ]
+        },
+        {
+          "claim": "Common costs of joint products can be divided only arbitrarily, which does not matter for decisions because only marginal costs are needed, and what price to charge is a different question from what the costs are.",
+          "anchors": [
+            "ch18.s05.p02",
+            "ch18.s05.p04",
+            "ch18.s05.p10"
+          ]
+        },
+        {
+          "claim": "When a product price turns out higher than expected, the special machine's value rises to the discounted excess of price over other unit costs, and depreciation is reckoned on that new value.",
+          "anchors": [
+            "ch16.s23.box01.s01.p03",
+            "ch16.s23.box01.s01.p04"
+          ]
+        }
+      ]
+    },
+    "li": {
+      "coverage": "main",
+      "lectures": [
+        "L13"
+      ],
+      "position": "Lecture 13 restates 張五常's replacement of fixed and variable cost by overhead and direct cost, defining overhead three ways (cost borne with zero output, revenue minus direct cost, and the rent of the whole business). It extends him by arguing that producers maximise overhead rather than profit, and by showing with a vegetable-seller example that fixed-sum contracts create overhead while share contracts make every cost direct.",
+      "key_claims": [
+        {
+          "claim": "Textbook fixed cost is circularly defined by the short run and is really historical cost, which by the opportunity-cost rule is not cost; inputs can be changed, only at high transaction cost.",
+          "anchors": [
+            "L13.S1.P02",
+            "L13.S1.P04"
+          ]
+        },
+        {
+          "claim": "Overhead is the cost borne with no output while the business continues, equals revenue minus direct cost, and is in substance the rent of the whole business.",
+          "anchors": [
+            "L13.S2.P02",
+            "L13.S2.P08"
+          ]
+        },
+        {
+          "claim": "A producer stays in as long as revenue does not cut into direct cost, so overhead is a fat reserve, and producers seek to maximise overhead through R&D, star managers and brands.",
+          "anchors": [
+            "L13.S3.P02",
+            "L13.S3.P03",
+            "L13.S3.P04"
+          ]
+        },
+        {
+          "claim": "Inputs hired on fixed-sum contracts make cost overhead, while inputs hired on share contracts make all cost direct, so firms built on sharing can best ride out falling revenue.",
+          "anchors": [
+            "L13.S4.P04",
+            "L13.S4.P05",
+            "L13.S4.P06"
+          ]
+        }
+      ]
+    },
+    "agreements": [
+      {
+        "point": "Both exclude costs that do not vary with output from marginal cost: 張五常's overhead and Alchian & Allen's constant costs leave the marginal cost curve untouched.",
+        "cheung": [
+          {
+            "vol": 3,
+            "page": 72
+          }
+        ],
+        "aa": [
+          "ch16.s09.s01.p02",
+          "ch16.s09.s03.p01"
+        ]
+      },
+      {
+        "point": "Both say there is no economic principle for dividing a common cost among several products.",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 163
+          }
+        ],
+        "aa": [
+          "ch18.s05.p04",
+          "ch18.s05.p09"
+        ]
+      },
+      {
+        "point": "Both value a sunk asset by what its use now earns, not by its purchase price: 張五常 counts the discounted margins over direct cost as the firm's rent, and Alchian & Allen revalue the machine and depreciate the new value.",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 164
+          },
+          {
+            "vol": 2,
+            "page": 165
+          }
+        ],
+        "aa": [
+          "ch16.s23.box01.s01.p03",
+          "ch16.s23.box01.s01.p04"
+        ]
+      },
+      {
+        "point": "Both say an existing firm keeps producing while price covers the costs it would avoid by stopping (張五常's direct average cost, Alchian & Allen's average variable cost), and payments already bound by contract are not costs of the present decision.",
+        "cheung": [
+          {
+            "vol": 3,
+            "page": 73
+          },
+          {
+            "vol": 2,
+            "page": 163
+          }
+        ],
+        "aa": [
+          "ch16.s16.p01",
+          "ch03.s03.s05.p01"
+        ]
+      }
+    ],
+    "differences": [
+      {
+        "point": "Alchian & Allen call the impossibility of allocating common costs correct but not significant and leave pricing to demand analysis; 張五常 grants this holds for some behaviour but says it leaves unexplained how prices recover investment, and answers with overhead as rent built up from each product's market margin and protected by the entry cost of rivals.",
+        "kind": "emphasis",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 163
+          },
+          {
+            "vol": 2,
+            "page": 165
+          },
+          {
+            "vol": 2,
+            "page": 168
+          }
+        ],
+        "aa": [
+          "ch18.s05.p02",
+          "ch18.s05.p10"
+        ]
+      },
+      {
+        "point": "Alchian & Allen keep the constant/variable cost vocabulary and a short-run shutdown rule at minimum average variable cost; 張五常 rejects the textbook mapping of overhead to fixed cost and direct to variable cost and the fixed/variable framing of exit, though his own rule (quit when price falls below direct average cost) reaches the same shutdown point.",
+        "kind": "terminology",
+        "cheung": [
+          {
+            "vol": 3,
+            "page": 73
+          },
+          {
+            "vol": 3,
+            "page": 176
+          }
+        ],
+        "aa": [
+          "ch16.s09.s01.p01",
+          "ch16.s16.p01"
+        ]
+      },
+      {
+        "point": "張五常 makes the line between direct and overhead cost depend on contract form (paying by measured output makes a cost direct; a day-to-day plant lease is direct, a purchased plant is overhead); Alchian & Allen list costs such as building rent as constant costs without tying the classification to the contract.",
+        "kind": "emphasis",
+        "cheung": [
+          {
+            "vol": 3,
+            "page": 178
+          },
+          {
+            "vol": 3,
+            "page": 180
+          }
+        ],
+        "aa": [
+          "ch16.s09.s01.p01"
+        ]
+      },
+      {
+        "point": "張五常 grounds overhead in field data, a 2001 Hong Kong printer's quotation for a paperback at different print runs and the practice of subcontracting among rival firms; Alchian & Allen use stylised tables, such as a baker supplying cookies to two retailers.",
+        "kind": "method",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 175
+          },
+          {
+            "vol": 2,
+            "page": 176
+          }
+        ],
+        "aa": [
+          "ch18.s05.p06",
+          "ch18.s05.p08"
+        ]
+      }
+    ],
+    "column_use": "Cite 張五常 vol. 2, pp. 162-168 and vol. 3, pp. 72-73 and 178-180 for overhead as market-set rent and for the law of cost; use Alchian & Allen ch. 18 (cookie table) for why common costs cannot be allocated and ch. 16 for the shutdown arithmetic; 李俊慧 L13 gives the clearest worked examples (a training class, a vegetable seller on fixed versus share contracts).",
+    "glossary_terms": [
+      "上頭成本",
+      "直接成本",
+      "成本定律",
+      "歸屬租值"
+    ],
+    "status": "ok",
+    "note": "張五常's exit ordering by rent content (vol. 3, pp. 65-68: the firm with least rent quits first, imputed rent mattering most) has no counterpart in Alchian & Allen, so it is not entered as a difference."
+  },
+  {
+    "code": "INTEREST",
+    "topic": "Interest, capital value, income and wealth",
+    "cheung": {
+      "coverage": "main",
+      "chapters": [
+        "2.2",
+        "2.4"
+      ],
+      "main_pages": [
+        {
+          "vol": 2,
+          "from": 30,
+          "to": 53
+        },
+        {
+          "vol": 2,
+          "from": 95,
+          "to": 110
+        }
+      ],
+      "position": "Following 費雪 (Irving Fisher), 利息 (interest) is the price of consuming earlier, the gap between present and future value; it needs a market and relative prices but not money, inflation, risk or transaction costs, and it is positive because of impatience and investment opportunity. Wealth is all expected income discounted at the market rate, capital is the market value of any income-yielding asset (labour and knowledge included), annuity income is wealth times the rate, and so interest is the whole of income. He explains the many observed rates by expected inflation and transaction costs, preferring transaction costs to 'risk', and treats saving and investment as one act seen from two sides.",
+      "key_claims": [
+        {
+          "claim": "Interest exists without money, inflation, risk or transaction costs so long as there is a market; it is positive because people are impatient to consume and because investment yields a return.",
+          "pages": [
+            {
+              "vol": 2,
+              "page": 33
+            },
+            {
+              "vol": 2,
+              "page": 34
+            }
+          ]
+        },
+        {
+          "claim": "Income is a stream and wealth its discounted present value; wealth times the interest rate is annuity income, the same as Friedman's permanent income, so maximising wealth and maximising annuity income are the same goal.",
+          "pages": [
+            {
+              "vol": 2,
+              "page": 35
+            },
+            {
+              "vol": 2,
+              "page": 36
+            }
+          ]
+        },
+        {
+          "claim": "Since wealth times the rate is both income and interest, interest is the whole of income, and every income-yielding asset, a horse, labour or a doctor's licence, has a capital value only where a market and an interest rate exist.",
+          "pages": [
+            {
+              "vol": 2,
+              "page": 37
+            },
+            {
+              "vol": 2,
+              "page": 38
+            },
+            {
+              "vol": 2,
+              "page": 39
+            }
+          ]
+        },
+        {
+          "claim": "A loan-shark's high rate can be described as high risk or high transaction cost but not both; he chooses transaction cost because, unlike risk, it is a constraint whose changes can in principle be observed.",
+          "pages": [
+            {
+              "vol": 2,
+              "page": 32
+            }
+          ]
+        },
+        {
+          "claim": "Saving and investment are the same thing seen from different angles: income not consumed now is investment from the side of later consumption.",
+          "pages": [
+            {
+              "vol": 2,
+              "page": 40
+            }
+          ]
+        }
+      ]
+    },
+    "aa": {
+      "coverage": "main",
+      "chapters": [
+        30,
+        31,
+        32,
+        33,
+        36
+      ],
+      "main_sections": [
+        "ch30.s03",
+        "ch32.s05",
+        "ch32.s06.s05",
+        "ch32.s06.s08",
+        "ch33.s01",
+        "ch33.s03",
+        "ch33.s07",
+        "ch36.s02"
+      ],
+      "position": "Alchian & Allen teach interest through the arithmetic of present and future values, annuity tables and bond prices, and define standard or maintainable income as the flow that can be consumed without reducing wealth. The interest rate rests on the productivity of investment and on what they prefer to call certainty preference rather than time preference. The quoted rate is a package: a pure rate plus add-ons for negotiation costs, default risk, market risk and inflation, less a liquidity discount; saving becomes investment only when it is used to create more future income.",
+      "key_claims": [
+        {
+          "claim": "A present value grown at the interest rate equals the future value, so a sum now and its grown value later are equivalent prices.",
+          "anchors": [
+            "ch30.s03.p04",
+            "ch30.s03.p10"
+          ]
+        },
+        {
+          "claim": "Standard or maintainable income is the perpetual flow a stock of wealth yields at the interest rate, which can be consumed without reducing the wealth.",
+          "anchors": [
+            "ch32.s05.p01",
+            "ch32.s06.s08.p18"
+          ]
+        },
+        {
+          "claim": "Interest rests on the net productivity of investment and on an unwillingness to trade a sure dollar now for only a dollar later, better called certainty preference than impatience.",
+          "anchors": [
+            "ch32.s06.s08.p09",
+            "ch36.s02.p02",
+            "ch36.s02.s02.p01"
+          ]
+        },
+        {
+          "claim": "The nominal rate is a package of the pure rate plus add-ons for loan-negotiation costs and for default risk, as with a pawnshop's 40 percent made up of about 5 percent pure interest and the rest for other costs and risks.",
+          "anchors": [
+            "ch33.s01.p01",
+            "ch33.s03.s01.p01",
+            "ch33.s03.s02.p01"
+          ]
+        }
+      ]
+    },
+    "li": {
+      "coverage": "main",
+      "lectures": [
+        "L18"
+      ],
+      "position": "Lecture 18 restates the Fisher framework as 張五常 presents it (interest as the price of time from consumption and production sides, income as a stream, wealth and capital as discounted value, saving and investment as one thing, the separation theorem) and quotes his examples. It adds discounting formulas, bond pricing and a zero-profit argument that all lines of business earn the pure rate; unlike 張五常 it freely speaks of risk premiums, while measuring risk as information cost.",
+      "key_claims": [
+        {
+          "claim": "Interest has a consumption cause (life is uncertain, so present goods are worth more) and a production cause (grain sown grows), and the rate is the relative price of present and future goods.",
+          "anchors": [
+            "L18.S1.P03",
+            "L18.S1.P04",
+            "L18.S1.P05"
+          ]
+        },
+        {
+          "claim": "Observed rates differ because of inflation expectations and transaction costs; longer and riskier loans carry premiums that are really information and enforcement costs, as with loan sharks.",
+          "anchors": [
+            "L18.S2.P02",
+            "L18.S2.P03"
+          ]
+        },
+        {
+          "claim": "Competition pushes profit rates in every line toward the pure rate, which reflects the economy's productivity, so government control of rates only raises information costs.",
+          "anchors": [
+            "L18.S2.P05",
+            "L18.S2.P06"
+          ]
+        },
+        {
+          "claim": "Saving and investment are the same act seen from now and from the future, and deposits become others' investment through banks or securities.",
+          "anchors": [
+            "L18.S4.P09",
+            "L18.S4.P10"
+          ]
+        }
+      ]
+    },
+    "agreements": [
+      {
+        "point": "Both follow Fisher in grounding a positive rate of interest in two forces: the productivity of investment and a preference for present over future goods.",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 33
+          },
+          {
+            "vol": 2,
+            "page": 34
+          }
+        ],
+        "aa": [
+          "ch32.s06.s08.p09",
+          "ch36.s02.p02"
+        ]
+      },
+      {
+        "point": "Both define income from wealth: the flow that can be consumed each period without reducing wealth (張五常's annuity income, Alchian & Allen's standard or maintainable income).",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 35
+          },
+          {
+            "vol": 2,
+            "page": 40
+          }
+        ],
+        "aa": [
+          "ch32.s05.p01",
+          "ch32.s06.s08.p18"
+        ]
+      },
+      {
+        "point": "Both treat a person's earning power as capital valued at the discounted stream of future earnings, like land or a building.",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 38
+          },
+          {
+            "vol": 2,
+            "page": 39
+          }
+        ],
+        "aa": [
+          "ch32.app08.s01.p01",
+          "ch36.s02.s01.p04"
+        ]
+      },
+      {
+        "point": "Both say the real rate is the money rate less anticipated inflation, so the realised real return can differ from the expected one.",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 31
+          }
+        ],
+        "aa": [
+          "ch33.s07.p01"
+        ]
+      }
+    ],
+    "differences": [
+      {
+        "point": "Alchian & Allen list default risk as an add-on in the nominal rate separate from negotiation and collection costs; 張五常 holds that the same loan-shark premium may be called risk or transaction cost but not both, and drops 'risk' in favour of transaction cost because only the latter is observable.",
+        "kind": "substance",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 32
+          }
+        ],
+        "aa": [
+          "ch33.s03.s01.p01",
+          "ch33.s03.s02.p01"
+        ]
+      },
+      {
+        "point": "張五常 treats saving and investment as one thing seen from two angles; Alchian & Allen describe two stages, so that saving does not become investment unless it is used to create future income (money left in a bank that is not lent out is not investment).",
+        "kind": "substance",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 40
+          }
+        ],
+        "aa": [
+          "ch32.s06.s05.p02"
+        ]
+      },
+      {
+        "point": "Alchian & Allen recast time preference as certainty preference, so uncertainty about the future helps explain why interest is positive; 張五常 keeps Fisher's pure interest, which would exist in a world without risk, and explains it by impatience to consume.",
+        "kind": "emphasis",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 33
+          }
+        ],
+        "aa": [
+          "ch36.s02.s02.p01",
+          "ch36.s03.p01"
+        ]
+      },
+      {
+        "point": "Alchian & Allen give the arithmetic in full (future-value and present-value formulas, annuity tables, bond prices); 張五常 leaves the formulas to other books and argues through Fisher's maxims, the timing of harvests and cases such as China's contract workers and the 2008 crisis.",
+        "kind": "method",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 35
+          },
+          {
+            "vol": 2,
+            "page": 39
+          }
+        ],
+        "aa": [
+          "ch30.s03.p13",
+          "ch30.s03.p19"
+        ]
+      }
+    ],
+    "column_use": "Cite 張五常 vol. 2, pp. 33-40 for Fisher's concepts and the maxim that interest is the whole of income, and p. 32 for preferring transaction cost to risk; take all present-value, annuity and bond arithmetic from Alchian & Allen ch. 30, 31 and 33; 李俊慧 L18 links the concepts in one diagram and walks through discounting step by step.",
+    "glossary_terms": [
+      "利息",
+      "現值",
+      "財富",
+      "分離定律",
+      "倉庫理論"
+    ],
+    "status": "ok",
+    "note": "張五常's warehouse theory of wealth accumulation (vol. 2, ch. 4, pp. 95-110) belongs to this topic in his book but has no counterpart in the Alchian & Allen chapters searched, so it appears only in main_pages and glossary_terms."
+  },
+  {
+    "code": "TAKER",
+    "topic": "Price-takers, supply and the timing of adjustment",
+    "cheung": {
+      "coverage": "main",
+      "chapters": [
+        "3.2",
+        "2.6"
+      ],
+      "main_pages": [
+        {
+          "vol": 3,
+          "from": 45,
+          "to": 68
+        },
+        {
+          "vol": 2,
+          "from": 152,
+          "to": 160
+        }
+      ],
+      "position": "He adopts Alchian's term 受價 (price taking) in place of 'perfect competition': the seller faces a flat demand at the market price and produces until marginal cost equals it, an equilibrium with interest return but no windfall 盈利. He rejects the textbook reason (countless tiny sellers) in favour of potential entry and low information costs, treats the supply curve as the mirror image of the demand curve (marginal use value), and regards the Marshallian scissors as a summary of outcomes, not a cause, so explanation must start from individuals facing changed constraints rather than from shifting curves. On timing he keeps Alchian's view that time matters through the cost of faster adjustment, not through a fixed short and long run.",
+      "key_claims": [
+        {
+          "claim": "A price-taker faces a horizontal demand curve and sells at the market price, producing where rising marginal cost equals that price; in equilibrium average cost, average and marginal revenue, marginal use value and price all coincide, with interest return but no profit in his sense.",
+          "pages": [
+            {
+              "vol": 3,
+              "page": 45
+            },
+            {
+              "vol": 3,
+              "page": 46
+            }
+          ]
+        },
+        {
+          "claim": "The number of observed sellers is the wrong test: potential competitors must be counted, so price taking appears where goods are durable, easily verified and entry is easy, as with a cheap Coke in a desert hamlet.",
+          "pages": [
+            {
+              "vol": 3,
+              "page": 47
+            },
+            {
+              "vol": 3,
+              "page": 50
+            },
+            {
+              "vol": 3,
+              "page": 51
+            }
+          ]
+        },
+        {
+          "claim": "A supply curve is the demand curve, the line of marginal use value, seen in a mirror; he takes this as the plainest version of Say's law.",
+          "pages": [
+            {
+              "vol": 3,
+              "page": 54
+            },
+            {
+              "vol": 3,
+              "page": 55
+            },
+            {
+              "vol": 3,
+              "page": 57
+            }
+          ]
+        },
+        {
+          "claim": "The intersection of supply and demand is the result of individuals competing, not the reason for price; shifting curves explains little, as a unit tax on cigarettes that led to longer cigarettes shows.",
+          "pages": [
+            {
+              "vol": 3,
+              "page": 62
+            },
+            {
+              "vol": 3,
+              "page": 63
+            },
+            {
+              "vol": 3,
+              "page": 64
+            }
+          ]
+        }
+      ]
+    },
+    "aa": {
+      "coverage": "main",
+      "chapters": [
+        16,
+        17
+      ],
+      "main_sections": [
+        "ch16.s03",
+        "ch16.s04",
+        "ch16.s07",
+        "ch16.s17",
+        "ch16.s18",
+        "ch16.s19",
+        "ch17.s01",
+        "ch17.s03",
+        "ch17.s04",
+        "ch17.s05"
+      ],
+      "position": "A price-taker sells a homogeneous product at a market price it cannot affect, so its marginal revenue equals price and it produces where marginal cost equals price; what makes it a price-taker is homogeneity plus quick entry, not the number of sellers present. The market supply curve is the horizontal sum of firms' marginal cost curves above minimum average variable cost, and equal marginal costs across firms minimise industry cost. Chapter 17 traces a tax through short-run and long-run supply and demand curves, with less mobile resources bearing it at first and consumers bearing all of it once capacity adjusts.",
+      "key_claims": [
+        {
+          "claim": "Price taking requires homogeneous offerings and entry quick enough to stop a seller raising price; the speed and cost of entry matter, not the number of sellers.",
+          "anchors": [
+            "ch16.s03.p06",
+            "ch16.s03.p09",
+            "ch16.s03.p10"
+          ]
+        },
+        {
+          "claim": "The price-taker sees a horizontal, infinitely elastic demand, so its marginal revenue is the market price and profit is maximised where marginal cost equals price.",
+          "anchors": [
+            "ch16.s04.p02",
+            "ch16.s07.p01",
+            "ch16.s10.s01.p02"
+          ]
+        },
+        {
+          "claim": "Each firm's marginal cost curve above minimum average variable cost is its supply curve, and summing them horizontally gives the market supply; equal marginal costs minimise the cost of industry output without anyone intending it.",
+          "anchors": [
+            "ch16.s17.p01",
+            "ch16.s18.p01",
+            "ch16.s19.p02",
+            "ch16.s19.p03"
+          ]
+        },
+        {
+          "claim": "Short-run elasticities are smaller because faster adjustment costs more, so a tax falls partly on immobile resources at first and wholly on consumers once worn-out capacity is not replaced.",
+          "anchors": [
+            "ch17.s03.p03",
+            "ch17.s04.p02",
+            "ch17.s05.p03"
+          ]
+        }
+      ]
+    },
+    "li": {
+      "coverage": "main",
+      "lectures": [
+        "L09",
+        "L15"
+      ],
+      "position": "L09 and L15 restate 張五常: price taking defined by a flat demand curve facing the seller, rare in practice and nearest in futures markets, with the number of sellers irrelevant and potential entrants decisive; and the supply curve as the demand curve folded over. L15 then follows the standard textbook in deriving the firm's supply from marginal cost above average direct cost (relabelling AVC) and the market supply by horizontal summation with external economies and diseconomies, and states a zero-profit theorem in which apparent excess profit is rent, monopoly rent or a risk premium.",
+      "key_claims": [
+        {
+          "claim": "Without production, a person's supply curve is the part of his demand curve above his holding point folded over, so whether he buys or sells depends on price.",
+          "anchors": [
+            "L09.S1.P02",
+            "L09.S1.P03"
+          ]
+        },
+        {
+          "claim": "Price taking needs identical products and no information costs, is rare and closest in futures markets, and depends on easy entry by outsiders rather than the number of sellers.",
+          "anchors": [
+            "L15.S1.P06",
+            "L15.S1.P08"
+          ]
+        },
+        {
+          "claim": "Competition equalises rates of return across all lines at the market interest rate, so apparently high profits are rents, monopoly rents or risk premiums.",
+          "anchors": [
+            "L15.S4.P05",
+            "L15.S4.P06"
+          ]
+        },
+        {
+          "claim": "The firm's supply is marginal cost above minimum average direct cost, consistent with supply as mirrored demand, and market supply is the horizontal sum adjusted for external economies or diseconomies.",
+          "anchors": [
+            "L15.S5.P06",
+            "L15.S5.P07"
+          ]
+        }
+      ]
+    },
+    "agreements": [
+      {
+        "point": "Both define the price-taker by the horizontal demand it faces at the market price, with marginal revenue equal to price and output set where marginal cost equals price.",
+        "cheung": [
+          {
+            "vol": 3,
+            "page": 45
+          },
+          {
+            "vol": 3,
+            "page": 46
+          }
+        ],
+        "aa": [
+          "ch16.s04.p02",
+          "ch16.s07.p01"
+        ]
+      },
+      {
+        "point": "Both reject the number of sellers as the test of price taking and stress potential entry instead (a desert Coke seller for 張五常, a village seamstress for Alchian & Allen).",
+        "cheung": [
+          {
+            "vol": 3,
+            "page": 50
+          },
+          {
+            "vol": 3,
+            "page": 51
+          }
+        ],
+        "aa": [
+          "ch16.s03.p09",
+          "ch16.s03.p10"
+        ]
+      },
+      {
+        "point": "Both tie the timing of supply response to the cost of speed: faster adjustment costs more, so responses are larger the longer the time allowed.",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 157
+          },
+          {
+            "vol": 2,
+            "page": 160
+          }
+        ],
+        "aa": [
+          "ch17.s04.p02"
+        ]
+      },
+      {
+        "point": "Both hold that in competitive equilibrium returns are brought to the interest rate, with no surplus beyond it once resources are revalued.",
+        "cheung": [
+          {
+            "vol": 3,
+            "page": 46
+          }
+        ],
+        "aa": [
+          "ch17.s05.p04",
+          "ch16.s21.p01"
+        ]
+      }
+    ],
+    "differences": [
+      {
+        "point": "Alchian & Allen analyse a tax by first identifying shifts in the supply and demand curves; 張五常 calls curve-shifting a weak method with a low hit rate, treats the intersection as an outcome rather than a cause, and cites a unit cigarette tax that lengthened cigarettes as a result curve shifts cannot produce.",
+        "kind": "method",
+        "cheung": [
+          {
+            "vol": 3,
+            "page": 62
+          },
+          {
+            "vol": 3,
+            "page": 63
+          },
+          {
+            "vol": 3,
+            "page": 64
+          }
+        ],
+        "aa": [
+          "ch17.s01.p01",
+          "ch17.s01.s01.p01"
+        ]
+      },
+      {
+        "point": "Alchian & Allen build market supply by summing firms' marginal cost curves above minimum average variable cost; 張五常 regards supply as the mirror image of demand (marginal use value) and calls the textbook horizontal summation a student exercise of little use in explaining behaviour.",
+        "kind": "emphasis",
+        "cheung": [
+          {
+            "vol": 2,
+            "page": 153
+          },
+          {
+            "vol": 2,
+            "page": 154
+          },
+          {
+            "vol": 3,
+            "page": 57
+          }
+        ],
+        "aa": [
+          "ch16.s17.p01",
+          "ch16.s18.p01"
+        ]
+      },
+      {
+        "point": "Alchian & Allen describe the price-taker's equilibrium as profit-maximising and make profits a condition of survival; 張五常 says the same equilibrium has 利潤 (interest return) but no 盈利, reserving 'profit' for windfalls.",
+        "kind": "terminology",
+        "cheung": [
+          {
+            "vol": 3,
+            "page": 46
+          }
+        ],
+        "aa": [
+          "ch16.s10.s01.p02",
+          "ch16.s19.p04"
+        ]
+      },
+      {
+        "point": "Alchian & Allen give many ordinary examples of price-takers (farm products, metals, shares, most wage earners); 張五常 finds clear price taking mainly in futures markets and sees farm goods as only closer to it than manufactures.",
+        "kind": "emphasis",
+        "cheung": [
+          {
+            "vol": 3,
+            "page": 65
+          }
+        ],
+        "aa": [
+          "ch16.s03.p03",
+          "ch16.s03.p05"
+        ]
+      }
+    ],
+    "column_use": "Cite 張五常 vol. 3, pp. 45-51 for price taking defined by potential entry and pp. 61-64 against curve-shifting; use Alchian & Allen ch. 17 for a worked short-run versus long-run tax incidence and ch. 16 for the marginal-cost supply curve; 李俊慧 L09 and L15 show the folded demand curve and the zero-profit argument step by step.",
+    "glossary_terms": [
+      "受價",
+      "邊際成本",
+      "盈利",
+      "歸屬租值"
+    ],
+    "status": "ok",
+    "note": "張五常's claim that exit order follows rent content (vol. 3, pp. 65-68) and his futures-market discussion (vol. 3, pp. 76-83) were not set against Alchian & Allen ch. 37; a checker may want to look there."
+  },
+  {
+    "code": "SEARCHER",
+    "topic": "Price-searchers and monopoly: its sources and its cost",
+    "cheung": {
+      "coverage": "main",
+      "chapters": [
+        "3.3",
+        "3.6"
+      ],
+      "main_pages": [
+        {
+          "vol": 3,
+          "from": 89,
+          "to": 108
+        },
+        {
+          "vol": 3,
+          "from": 168,
+          "to": 197
+        }
+      ],
+      "position": "He defines 壟斷 (monopoly) as facing a downward-sloping demand curve and so having to search for a price (覓價, Alchian's term), which makes almost every seller a monopolist in some degree. Monopolies won by talent, effort or invention (his Teresa Teng example) only benefit society; the monopolies to condemn are those created when government or groups block competition. He denies the textbook charges: the deadweight triangle disappears because sellers extract consumer surplus through all-or-nothing and similar pricing, Chamberlin's excess capacity confuses rent with direct cost, and natural monopoly rests on wrongly counting entry investment as direct cost, utilities being regulated because of easements.",
+      "key_claims": [
+        {
+          "claim": "Monopoly in economics means a seller facing a downward-sloping demand who must search for a price; by this test nearly every shop is a monopolist, and which test to use depends on the problem.",
+          "pages": [
+            {
+              "vol": 3,
+              "page": 89
+            },
+            {
+              "vol": 3,
+              "page": 90
+            }
+          ]
+        },
+        {
+          "claim": "Monopoly gained through one's own talent or invention without help from government is wholly beneficial, while monopoly created by government or groups blocking competition is reward without contribution, and only the latter should be condemned.",
+          "pages": [
+            {
+              "vol": 3,
+              "page": 98
+            },
+            {
+              "vol": 3,
+              "page": 100
+            },
+            {
+              "vol": 3,
+              "page": 103
+            }
+          ]
+        },
+        {
+          "claim": "A deadweight triangle would leave gains both seller and buyers could share; sellers capture it through all-or-nothing pricing, entry fees and similar devices, so unless government controls intervene the triangle does not exist.",
+          "pages": [
+            {
+              "vol": 3,
+              "page": 187
+            },
+            {
+              "vol": 3,
+              "page": 188
+            },
+            {
+              "vol": 3,
+              "page": 189
+            }
+          ]
+        },
+        {
+          "claim": "Natural monopoly analysis counts entry investment as direct cost; after entry the direct average cost of a snack shop or a harbour tunnel is bowl-shaped, and governments step into utilities because of easements, not falling cost.",
+          "pages": [
+            {
+              "vol": 3,
+              "page": 105
+            },
+            {
+              "vol": 3,
+              "page": 106
+            },
+            {
+              "vol": 3,
+              "page": 107
+            },
+            {
+              "vol": 3,
+              "page": 108
+            }
+          ]
+        }
+      ]
+    },
+    "aa": {
+      "coverage": "main",
+      "chapters": [
+        19,
+        20,
+        24
+      ],
+      "main_sections": [
+        "ch19.s01",
+        "ch19.s03",
+        "ch19.s13",
+        "ch19.s16",
+        "ch19.s20",
+        "ch19.s22",
+        "ch19.s23",
+        "ch20.s01",
+        "ch20.s02",
+        "ch24.s16"
+      ],
+      "position": "Price-searchers face negatively sloped demand because sellers and offerings differ and information is costly, so marginal revenue lies below price and they set output where marginal revenue equals marginal cost; any such seller may be called a monopolist. Alchian & Allen separate this from closed markets, where contrived restrictions such as exclusive grants yield monopoly rents, waste resources on political rent-seeking and weaken competitive discipline. They present the output shortfall at a single price as a sacrifice of potential consumer worth, then qualify it: waste is only what can be avoided at lower cost, and price-searchers' pricing tactics push output toward the efficient level.",
+      "key_claims": [
+        {
+          "claim": "Because sellers and their services differ and information is costly, a price-searcher faces a negatively sloped demand and marginal revenue below price.",
+          "anchors": [
+            "ch19.s01.p02",
+            "ch19.s01.p03",
+            "ch19.s03.p01",
+            "ch19.s03.p03"
+          ]
+        },
+        {
+          "claim": "Contrived restrictions on access, such as royal grants, patents, exclusive utilities or tariffs, create closed markets whose protected sellers earn monopoly rents.",
+          "anchors": [
+            "ch19.s13.p03",
+            "ch19.s13.s01.p01",
+            "ch19.s13.s01.p02"
+          ]
+        },
+        {
+          "claim": "Closed markets are objected to because they keep out able rivals, divert effort into political rent-seeking, and weaken the spur of competition.",
+          "anchors": [
+            "ch19.s20.p01",
+            "ch19.s20.p02",
+            "ch19.s20.p04"
+          ]
+        },
+        {
+          "claim": "Producing where marginal revenue equals marginal cost leaves price above marginal cost, a lost potential gain; but it is waste only if avoidable at lower cost, and abolishing price-searchers would abolish variety.",
+          "anchors": [
+            "ch19.s22.p04",
+            "ch19.s23.p01",
+            "ch19.s23.p02"
+          ]
+        }
+      ]
+    },
+    "li": {
+      "coverage": "main",
+      "lectures": [
+        "L16"
+      ],
+      "position": "Lecture 16 follows 張五常: price searching is defined by the downward-sloping demand facing a seller, its key is the cost of entry rather than the number of sellers, and so-called monopoly profit is the rent of the entry barrier, an overhead cost. It restates his rejection of the deadweight triangle (sellers pick up the money on the ground by not charging a single price), of natural monopoly (an easement problem) and of antitrust aimed at market share, and adds Chinese cases of administrative monopoly and a critique of game theory.",
+      "key_claims": [
+        {
+          "claim": "Whether a market is price-taking or price-searching depends on the cost of entry, not the number of sellers inside it, and the price-searcher is defined by a downward-sloping demand curve.",
+          "anchors": [
+            "L16.S1.P08",
+            "L16.S1.P09"
+          ]
+        },
+        {
+          "claim": "Apparent monopoly profit is the rent of the entry barrier, a cost and an overhead, so it does not breach the zero-profit theorem.",
+          "anchors": [
+            "L16.S1.P10",
+            "L16.S1.P13"
+          ]
+        },
+        {
+          "claim": "The textbook monopoly equilibrium cannot be a true equilibrium, because sellers who are not confined to one price will recover the deadweight loss.",
+          "anchors": [
+            "L16.S7.P02",
+            "L16.S7.P03",
+            "L16.S7.P05"
+          ]
+        },
+        {
+          "claim": "So-called natural monopoly is a fallacy; water and power supply are really an easement problem.",
+          "anchors": [
+            "L16.S4.P03"
+          ]
+        }
+      ]
+    },
+    "agreements": [
+      {
+        "point": "Both define the price-searcher (monopolist in the economist's sense) by the downward-sloping demand it faces, so that almost any shop, restaurant or grocer qualifies.",
+        "cheung": [
+          {
+            "vol": 3,
+            "page": 89
+          },
+          {
+            "vol": 3,
+            "page": 90
+          }
+        ],
+        "aa": [
+          "ch19.s03.p01",
+          "ch19.s16.p03"
+        ]
+      },
+      {
+        "point": "Both locate the real harm in monopolies created by government or groups restricting entry, which earn monopoly rents without productive contribution.",
+        "cheung": [
+          {
+            "vol": 3,
+            "page": 98
+          },
+          {
+            "vol": 3,
+            "page": 100
+          }
+        ],
+        "aa": [
+          "ch19.s13.s01.p02",
+          "ch19.s20.p01"
+        ]
+      },
+      {
+        "point": "Both say a world of pure price-takers would lack variety and novelty, so price searching is the price of differentiated, improving products.",
+        "cheung": [
+          {
+            "vol": 3,
+            "page": 98
+          },
+          {
+            "vol": 3,
+            "page": 99
+          }
+        ],
+        "aa": [
+          "ch19.s23.p02"
+        ]
+      },
+      {
+        "point": "Both see sellers' pricing tactics, beyond a single uniform price, as pushing output toward the point where marginal cost meets buyers' marginal worth.",
+        "cheung": [
+          {
+            "vol": 3,
+            "page": 188
+          },
+          {
+            "vol": 3,
+            "page": 189
+          }
+        ],
+        "aa": [
+          "ch19.s23.p02",
+          "ch20.s02.p03"
+        ]
+      }
+    ],
+    "differences": [
+      {
+        "point": "Alchian & Allen present the shortfall of output at a single price as a sacrifice of potential consumer worth, softened by the point that waste must be avoidable at lower cost; 張五常 goes further, holding that because the gain is shareable by both sides the deadweight triangle does not exist in practice unless government controls stop sellers capturing it.",
+        "kind": "substance",
+        "cheung": [
+          {
+            "vol": 3,
+            "page": 187
+          },
+          {
+            "vol": 3,
+            "page": 189
+          }
+        ],
+        "aa": [
+          "ch19.s22.p04",
+          "ch19.s23.p01"
+        ]
+      },
+      {
+        "point": "Alchian & Allen accept that utilities are natural monopolies because one firm supplies more cheaply than duplicate systems, and explain regulation by protecting customers' dependent investments; 張五常 says direct average cost is bowl-shaped once entry investment is treated as overhead, so falling-cost natural monopoly is a mistake, and traces utility regulation to easements.",
+        "kind": "substance",
+        "cheung": [
+          {
+            "vol": 3,
+            "page": 106
+          },
+          {
+            "vol": 3,
+            "page": 107
+          },
+          {
+            "vol": 3,
+            "page": 108
+          }
+        ],
+        "aa": [
+          "ch24.s16.p01",
+          "ch24.s16.p02"
+        ]
+      },
+      {
+        "point": "Alchian & Allen list patents and copyrights among contrived restrictions on rivals, though not necessarily undesirable; 張五常 treats monopoly from talent and invention as wholly beneficial, sees patents as a hard case of protecting knowledge as property, and reserves condemnation for blocking competition.",
+        "kind": "emphasis",
+        "cheung": [
+          {
+            "vol": 3,
+            "page": 98
+          },
+          {
+            "vol": 3,
+            "page": 99
+          },
+          {
+            "vol": 3,
+            "page": 100
+          }
+        ],
+        "aa": [
+          "ch19.s13.p03"
+        ]
+      },
+      {
+        "point": "Alchian & Allen teach price searching with marginal revenue tables and diagrams (two customers, equalised marginal revenues); 張五常 argues through cases such as Teresa Teng, Hong Kong taxi licences, a neighbourhood snack shop and a harbour tunnel.",
+        "kind": "method",
+        "cheung": [
+          {
+            "vol": 3,
+            "page": 94
+          },
+          {
+            "vol": 3,
+            "page": 100
+          },
+          {
+            "vol": 3,
+            "page": 105
+          }
+        ],
+        "aa": [
+          "ch20.s01.p05",
+          "ch20.s02.p01"
+        ]
+      }
+    ],
+    "column_use": "Cite 張五常 vol. 3, pp. 89-108 for monopoly as price searching, the curse on blocking competition and natural monopoly as easements, and pp. 185-189 against the deadweight triangle; use Alchian & Allen ch. 19-20 for the marginal-revenue arithmetic and the open versus closed market distinction; 李俊慧 L16 is the step-by-step account of entry barriers and surplus extraction.",
+    "glossary_terms": [
+      "覓價",
+      "壟斷租值",
+      "自然壟斷",
+      "地役權",
+      "全部或零"
+    ],
+    "status": "ok",
+    "note": "Alchian & Allen's natural-monopoly passage is in ch. 24 (Protecting Your Dependencies), outside the chapters listed for this topic. 張五常's crowding theory (擠迫, vol. 3, pp. 192-197) was not compared."
+  }
+]

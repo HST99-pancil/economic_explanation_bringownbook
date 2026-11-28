@@ -1,0 +1,44 @@
+{
+ "counts": {
+  "reader entries": 825,
+  "ok": 629,
+  "fix": 161,
+  "drop": 35,
+  "added by checkers": 16,
+  "in bank": 801,
+  "single-reader": 13,
+  "chapters": 38,
+  "tags": 32,
+  "not-stated constraint": 108,
+  "not-stated conclusion": 6,
+  "with uncertain note": 124,
+  "dropped by audit": 5
+ },
+ "findings": {
+  "cites a flagged page (information only)": [
+   "2.3-10 卷2 p.69",
+   "2.3-11 卷2 p.69",
+   "2.5-06 卷2 p.121",
+   "2.5-11 卷2 p.128",
+   "2.7-01 卷2 p.175",
+   "2.7-02 卷2 p.175",
+   "2.8-16 卷2 p.212",
+   "3.7-29 卷3 p.231",
+   "3.8-45 卷3 p.284",
+   "3.8-46 卷3 p.284",
+   "3.8-47 卷3 p.284",
+   "4.2-08 卷4 p.55",
+   "4.3-16 卷4 p.94",
+   "4.7-24 卷4 p.219",
+   "4.7-28 卷4 p.219",
+   "4.7-29 卷4 p.219",
+   "5.1-50 卷5 p.73",
+   "5.2-27 卷5 p.104",
+   "5.2-39 卷5 p.116",
+   "5.6-04 卷5 p.240"
+  ],
+  "terms_zh count": [
+   "3.2-23 1"
+  ]
+ }
+}

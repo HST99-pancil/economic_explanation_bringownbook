@@ -1,0 +1,93 @@
+{
+  "entries": [
+    {
+      "index": 0,
+      "verdict": "fix",
+      "reason": "The pages name Coca-Cola only as a famous valuable trade secret: they do not mention a formula, and they give a duration only for the cymbal secret (centuries), not for Coca-Cola or Yunnan Baiyao. The constraint omits the reason given on p. 128 itself (a secret held in the head).",
+      "fixed": {
+        "phenomenon": "Trade secrets can be very valuable and some have been kept with great success and no help from the law. He names Coca-Cola in the United States and Yunnan Baiyao in China (whose share price has risen in recent years), a method of refining the metal for the best cymbals that stayed inside one family for several hundred years, and the oil the Italian maker Stradivari used to treat the wood of his violins, which went to the grave with him and is lost. Traditional Chinese cooking, art and medicine also developed by keeping secrets.",
+        "constraint": "The ability to keep the secret: a secret held in a person's head is a safe that even force cannot easily break open (p. 128), and products made through chemical change, with Coca-Cola and Yunnan Baiyao given as examples, are very hard to trace back by reverse engineering (倒推工程), so outsiders see the good without learning how it is made (p. 129)."
+      }
+    },
+    {
+      "index": 1,
+      "verdict": "fix",
+      "reason": "Constraint adds a link the page does not state (the seal as a guarantee of provenance); the page says only that forging a seal was not easy in the early period, when there was no digital technology.",
+      "fixed": {
+        "constraint": "Forging a seal was not easy, which he says of the early period when there was no digital technology; no other constraint is stated."
+      }
+    },
+    {"index": 2, "verdict": "ok", "reason": ""},
+    {"index": 3, "verdict": "ok", "reason": ""},
+    {
+      "index": 4,
+      "verdict": "fix",
+      "reason": "The page says the funder asked for an analysis of whether different kinds of invention should have different terms; the question of why the term was seventeen years is his own aside, not part of the request. The conclusion about defining an invention belongs to the neighbouring weed-killer and wheel passages, not to this study. The seventeen-year term is given as the general term in the West in the past, not as a United States figure.",
+      "fixed": {
+        "phenomenon": "A United States national research foundation funded him to study patents, hoping he could suggest improvements. Working with several assistants he went through countless legal documents and licence contracts and wrote a long report that scholar friends thought important, but on what the foundation wanted he handed in a blank paper. One thing the funder asked for, thirty-odd years before he wrote, was an analysis of whether different kinds of invention should have different terms of protection; the term in the West had generally been seventeen years.",
+        "conclusion": "He could not answer the funder's question, and remarks that why the term was seventeen years only heaven knows. He says his years of study yielded very little, though he knew more of the subject than most economists, and that his study stopped in the mid-1970s.",
+        "uncertain": "The foundation is named only as 美國的國家研究基金 on p. 113 and as 資助研究的基金 on p. 117; the text does not say outright that they are the same body. Dating is loose: p. 116 puts the end of his study in the mid-1970s, forty years before writing, while p. 117 says thirty-odd years ago."
+      }
+    },
+    {"index": 5, "verdict": "ok", "reason": ""},
+    {"index": 6, "verdict": "ok", "reason": ""},
+    {"index": 7, "verdict": "ok", "reason": "Edison himself appears only on p. 119; p. 118 carries the Taussig and Pigou view he is set against, so the range is acceptable."},
+    {"index": 8, "verdict": "ok", "reason": ""},
+    {"index": 9, "verdict": "ok", "reason": ""},
+    {
+      "index": 10,
+      "verdict": "fix",
+      "reason": "Conclusion overstates: the page says the zero-marginal-cost view is overturned only if charging can be arranged this way, and that Hotelling and Samuelson never said there should be no charge at all, only that the charge should not affect marginal use. 'Fell with output' is a reading of a phrase that says only that the per-unit charge declines.",
+      "fixed": {
+        "phenomenon": "The patent licence contracts he examined generally put a fairly large lump-sum fee up front, followed by a per-unit charge that declines, which he reads as showing that the patent holder wants the licensee to produce more.",
+        "conclusion": "In principle the best arrangement for the holder is one large lump sum, different for each user and re-set from time to time if transaction costs allow, with nothing charged per unit, so that his highest wealth comes with a zero charge at the margin. If charging can be arranged this way, the view Arrow took from Hotelling and Samuelson, that zero marginal cost means there should be no charge, is overturned; he adds that they did not say no charge at all, only that the charge should not affect marginal use. The holder's pursuit of wealth then does not conflict with Arrow's social aim. The contract terms he saw do not support Arrow, or at least raise an important question.",
+        "uncertain": "The page says the per-unit charge declines but does not say whether it declines with output or over time."
+      }
+    },
+    {"index": 11, "verdict": "ok", "reason": ""},
+    {"index": 12, "verdict": "ok", "reason": ""},
+    {"index": 13, "verdict": "ok", "reason": "Small softening only: the page says research bodies consider registering first after each finding, and that each step of improvement is often registered where secrecy is not an option."},
+    {"index": 14, "verdict": "ok", "reason": ""},
+    {
+      "index": 15,
+      "verdict": "fix",
+      "reason": "The page names the hard-to-trace goods specifically; 'soft drinks, medicine' generalises them. The sentence comparing patents with the old Chinese handicraft tradition is ambiguous and the entry settles on one reading without saying so.",
+      "fixed": {
+        "phenomenon": "Where reverse engineering lets outsiders reproduce a product they see, the law cannot protect the secret, and fair reverse engineering is lawful in the West. Goods made through chemical change are hard to trace back: he names Coca-Cola and Yunnan Baiyao, and says secret methods of making fine wine and cooking recipes are similar, with Chinese tradition full of such examples. Inventions based on design or machinery are far easier to reverse engineer.",
+        "uncertain": "The sentence on p. 129 comparing patents, industrial development and the old Chinese handicraft tradition can be read two ways: that patents matter more to industry than to that tradition, or that patents matter more to industrial development than that tradition does."
+      }
+    }
+  ],
+  "missed": [
+    {
+      "name_zh": "唐宋富庶沒有知識產權法律",
+      "name_en": "Tang and Song prosperity without intellectual property law",
+      "kind": "historical",
+      "place_time": "Italy, 1471 (Renaissance; the Ming period in China); China in the Tang and Song dynasties; Chinese patent law less than a hundred years old",
+      "phenomenon": "Patent law arrived late, first in Italy in 1471 during the Renaissance, which was the Ming period in China. China's wealth and cultural flowering in the Tang and Song dynasties came with no law protecting knowledge property. China has had patent law for less than a century, and he guesses it has been worth looking at for perhaps under twenty years.",
+      "constraint": "not stated",
+      "conclusion": "One should not assume that the West's patent law is something to learn from; he says he does not know, and that Western law on protecting knowledge has great difficulties.",
+      "problem_types": ["patents-knowledge", "institutional-change"],
+      "terms_zh": ["發明專利", "知識產權", "文藝復興"],
+      "pages": [{"vol": 3, "from": 113, "to": 113}],
+      "anchor_terms": ["唐、宋", "文藝復興", "一四七一年"],
+      "source": "own",
+      "uncertain": ""
+    },
+    {
+      "name_zh": "香港玉器市場的訊息費用調查",
+      "name_en": "His fieldwork on information costs in the Hong Kong jade market and collectibles",
+      "kind": "investigation",
+      "place_time": "Hong Kong, from 1975; later extended to many kinds of collectibles",
+      "phenomenon": "In 1975 he began studying information costs in the Hong Kong jade market by street-level fieldwork that started from small real observations, and later moved on to investigate many kinds of collectibles. Collectibles all carry very high information costs and every piece is different, and these costs give rise to all sorts of odd phenomena.",
+      "constraint": "Information costs (訊息費用), which are high for collectibles because no two items are alike.",
+      "conclusion": "Research on knowledge investment, which stressed statistical studies of the return to schooling, was dull; to be interesting it should turn towards information costs, and investment that lowers information costs is another way of seeing knowledge investment. The aim is to explain phenomena, not to judge them good or bad or ask whether government should regulate. Fuller treatment is put off to chapter 8.",
+      "problem_types": ["information-cost", "method-testing"],
+      "terms_zh": ["訊息費用", "知識投資", "實地調查"],
+      "pages": [{"vol": 3, "from": 115, "to": 115}],
+      "anchor_terms": ["玉器市場", "收藏品"],
+      "source": "own",
+      "uncertain": "Only a brief account on this page; no findings from the jade market are reported here."
+    }
+  ]
+}

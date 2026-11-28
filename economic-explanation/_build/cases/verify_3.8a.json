@@ -1,0 +1,62 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "ok", "reason": ""},
+    {"index": 1, "verdict": "ok", "reason": ""},
+    {"index": 2, "verdict": "ok", "reason": ""},
+    {"index": 3, "verdict": "ok", "reason": ""},
+    {"index": 4, "verdict": "ok", "reason": ""},
+    {"index": 5, "verdict": "ok", "reason": ""},
+    {"index": 6, "verdict": "ok", "reason": ""},
+    {"index": 7, "verdict": "ok", "reason": ""},
+    {"index": 8, "verdict": "ok", "reason": ""},
+    {"index": 9, "verdict": "ok", "reason": ""},
+    {"index": 10, "verdict": "ok", "reason": ""},
+    {"index": 11, "verdict": "ok", "reason": ""},
+    {"index": 12, "verdict": "ok", "reason": "All fields found on the cited pages. Only note: 'Kowloon' in place_time is printed on p. 261, outside the cited range; pp. 248 and 264 say Canton Road, Hong Kong."},
+    {"index": 13, "verdict": "ok", "reason": ""},
+    {"index": 14, "verdict": "ok", "reason": ""},
+    {"index": 15, "verdict": "ok", "reason": ""},
+    {"index": 16, "verdict": "ok", "reason": ""},
+    {"index": 17, "verdict": "fix", "reason": "Second half of the constraint (buyers specialise in different products and hide their knowledge from competitors) is the reason the page gives for the raw-stone auction on p. 265, entry 18, not for towel bargaining over finished jade pieces; p. 264 gives only the wish to keep the offered price from bystanders. Pages narrowed accordingly: p. 265 is the auction. Distinct from entry 18 (bilateral bargaining over jade pieces versus an auction of raw stones), so kept.",
+     "fixed": {
+       "constraint": "The buyer does not want outsiders standing nearby to learn the price he is offering. More generally, an expert's jade knowledge takes ten years or more to acquire and is valuable, so he withholds it wherever his own interest is involved.",
+       "pages": [{"vol": 3, "from": 264, "to": 264}, {"vol": 3, "from": 268, "to": 268}]
+     }},
+    {"index": 18, "verdict": "ok", "reason": ""},
+    {"index": 19, "verdict": "fix", "reason": "Pages one short: the statement that becoming an expert is a large investment, usually within family traditions, is printed at the foot of p. 262 and only continues on p. 263.",
+     "fixed": {
+       "pages": [{"vol": 3, "from": 262, "to": 263}, {"vol": 3, "from": 268, "to": 268}]
+     }},
+    {"index": 20, "verdict": "ok", "reason": ""},
+    {"index": 21, "verdict": "ok", "reason": ""},
+    {"index": 22, "verdict": "ok", "reason": ""},
+    {"index": 23, "verdict": "ok", "reason": ""},
+    {"index": 24, "verdict": "ok", "reason": ""},
+    {"index": 25, "verdict": "ok", "reason": ""},
+    {"index": 26, "verdict": "ok", "reason": ""},
+    {"index": 27, "verdict": "ok", "reason": ""},
+    {"index": 28, "verdict": "ok", "reason": ""},
+    {"index": 29, "verdict": "ok", "reason": ""},
+    {"index": 30, "verdict": "fix", "reason": "place_time says nineteenth-century Europe; p. 273 says only the Western art market in the nineteenth century, so 'Europe' is supplied from general knowledge.",
+     "fixed": {
+       "place_time": "Chinese art auctions over the last twenty-odd years; the Western art market in the nineteenth century (Van Gogh and Gauguin); a letter of Li Bai"
+     }}
+  ],
+  "missed": [
+    {
+      "name_zh": "訊號理論：大學畢業作為求職訊號",
+      "name_en": "Spence's signalling: the university degree as a job-market signal",
+      "kind": "others-work",
+      "place_time": "Labour market between employers and employees; Spence 1973",
+      "phenomenon": "Employer and job seeker know different things about the worker's ability. Applicants present their records, for example being a graduate of a certain university, as a signal. As the author summarises the theory, the signal may change how income is divided among workers but does not raise their total output, so the costly investment in a degree made for the sake of the signal, which may even mislead, is a waste to society.",
+      "constraint": "In the theory, the difference in information between employer and employee. The author adds two things the theory leaves out: signalling analysis considers only time-wage contracts although piece-rate, sharing, bonus and per-project contracts can be chosen; and competition eliminates those who misjudge.",
+      "conclusion": "If all production were done under piece-rate contracts (件工合約) the applicant's record would not matter, so the waste from signalling cannot exceed the difference in transaction costs between time wages and piece rates, and must also be weighed against the other contracts that reduce it. An employer repeatedly misled by signals, or a job seeker who invests wrongly in them, is eliminated by the market. He finds the person-based asymmetric-information theory of little use for explanation.",
+      "problem_types": ["information-cost", "labour-market", "contract-choice"],
+      "terms_zh": ["訊號", "訊息不對稱", "件工合約", "時間工資"],
+      "pages": [{"vol": 3, "from": 257, "to": 259}],
+      "anchor_terms": ["Spence", "履歷", "畢業生"],
+      "source": "M. Spence",
+      "uncertain": "The theory appears only in the author's brief summary. The two criticisms are the same ones entry 10 (name cards and the Rolls-Royce) carries, so the two entries overlap in constraint and conclusion."
+    }
+  ]
+}

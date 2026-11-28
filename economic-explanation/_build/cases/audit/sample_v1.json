@@ -1,0 +1,390 @@
+[
+ {
+  "id": "1.1-05",
+  "chapter": "1.1",
+  "checked": true,
+  "name_zh": "哈佛獲獎博士論文與阿爾欽的書評",
+  "name_en": "Harvard prize dissertation and Alchian's review",
+  "kind": "others-work",
+  "place_time": "Harvard University; more than forty years before the writing",
+  "phenomenon": "A Harvard economics PhD dissertation was chosen by the school as the most outstanding and given an award, then published as a book and widely promoted. Alchian's review pointed out that the whole work was tautology.",
+  "constraint": "not stated",
+  "conclusion": "The review greatly embarrassed Harvard. Tautology is often not obvious: even eminent professors failed to see it, so its apparent depth should not be underestimated.",
+  "source": "unnamed Harvard doctoral graduate (dissertation); review by 阿爾欽 (A. A. Alchian)",
+  "problem_types": [
+   "method-testing"
+  ],
+  "terms_zh": [
+   "套套邏輯",
+   "書評"
+  ],
+  "pages": [
+   {
+    "vol": 1,
+    "from": 53,
+    "to": 53
+   }
+  ],
+  "anchor_terms": [
+   "哈佛",
+   "書評"
+  ],
+  "uncertain": "The dissertation's author and title are not given."
+ },
+ {
+  "id": "1.1-08",
+  "chapter": "1.1",
+  "checked": true,
+  "name_zh": "天狗吃太陽與古代中國的日蝕推測",
+  "name_en": "The sky-dog legend and eclipse prediction in ancient China",
+  "kind": "historical",
+  "place_time": "Ancient China",
+  "phenomenon": "Ancient Chinese astronomy predicted the times of solar and lunar eclipses accurately; Chinese children know the legend that a heavenly dog eats the sun. He says he has not studied what the astronomy actually was.",
+  "constraint": "not stated",
+  "conclusion": "Explaining eclipses by a sky-dog is absurd, but if such a hypothesis predicted accurately and was not refuted it could be accepted. Modern eclipse theory replaced the old one not because it is right and the old wrong, but because it is more general and explains other celestial phenomena; saying there is no sky-dog and so it cannot predict eclipses is a fallacy.",
+  "source": "own",
+  "problem_types": [
+   "method-testing"
+  ],
+  "terms_zh": [
+   "被事實推翻",
+   "解釋力",
+   "一般性"
+  ],
+  "pages": [
+   {
+    "vol": 1,
+    "from": 58,
+    "to": 59
+   }
+  ],
+  "anchor_terms": [
+   "天狗",
+   "日蝕"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "1.4-01",
+  "chapter": "1.4",
+  "checked": false,
+  "name_zh": "福利經濟學仍然盛行：政府與經濟顧問",
+  "name_en": "Why welfare economics survives: governments and economist advisers",
+  "kind": "observed",
+  "place_time": "",
+  "phenomenon": "Samuelson, a leading welfare economist, showed in a 1950 paper that however much total national income rises, if even one person's income falls economics cannot establish that social welfare has improved. Yet welfare economics (福利經濟) still has many practitioners.",
+  "constraint": "Self-interest on both sides: economists believe they can improve society and earn more by serving as government advisers; officials who want a policy for their own benefit need economists to endorse it, and pay them with taxpayers' money.",
+  "conclusion": "He explains the survival of welfare economics by the interests of economists and officials, not by its analytical standing, which he says is in serious doubt because utility (功用) cannot be compared between persons.",
+  "source": "own",
+  "problem_types": [
+   "government-regulation",
+   "method-testing"
+  ],
+  "terms_zh": [
+   "福利經濟",
+   "功用",
+   "社會福利",
+   "經濟顧問"
+  ],
+  "pages": [
+   {
+    "vol": 1,
+    "from": 116,
+    "to": 117
+   }
+  ],
+  "anchor_terms": [
+   "福利經濟",
+   "納稅人",
+   "經濟顧問"
+  ],
+  "uncertain": "Borderline case: stated as a general observation with no named government, place or date; the only dated element is Samuelson's 1950 paper, which the page does not title."
+ },
+ {
+  "id": "1.5-08",
+  "chapter": "1.5",
+  "checked": true,
+  "name_zh": "六瓶啤酒一盒",
+  "name_en": "Six-pack of beer",
+  "kind": "observed",
+  "place_time": "",
+  "phenomenon": "Beer is sold in boxes of six bottles.",
+  "constraint": "Beer sellers face competition and single bottles are sold at the same time and place; buying in quantity saves transaction costs (交易費用).",
+  "conclusion": "The six-pack should not be confused with all-or-nothing (全部或零) extraction of consumer surplus; it is a discount for the transaction-cost saving of buying more.",
+  "source": "own",
+  "problem_types": [
+   "pricing-arrangement"
+  ],
+  "terms_zh": [
+   "全部或零",
+   "交易費用",
+   "消費者盈餘"
+  ],
+  "pages": [
+   {
+    "vol": 1,
+    "from": 159,
+    "to": 159
+   }
+  ],
+  "anchor_terms": [
+   "啤酒",
+   "六瓶"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "1.6-11",
+  "chapter": "1.6",
+  "checked": true,
+  "name_zh": "龍蝦與蔬菜反例",
+  "name_en": "Gould and Segall's counter-examples: Boston lobster and farm vegetables",
+  "kind": "others-work",
+  "place_time": "Boston; countryside versus cities; Gould and Segall 1969",
+  "phenomenon": "To refute Alchian, Gould and Segall offered two counter-examples: lobster is tastiest in Boston, its place of origin, and vegetables taste better in the farm villages where they are grown than in cities.",
+  "constraint": "Both goods are valued above all for freshness; he adds that a Boston lobster shipped to Hong Kong loses about a third of its meat.",
+  "conclusion": "He holds that the two counter-examples do not stand, because lobster and vegetables are goods judged by freshness; he says the fault of Gould and Segall lay in these examples, while their indifference-curve logic showed no visible error on its face.",
+  "source": "J. Gould與J. Segall",
+  "problem_types": [
+   "quality-fixed-charge",
+   "method-testing"
+  ],
+  "terms_zh": [
+   "等優曲線",
+   "反證"
+  ],
+  "pages": [
+   {
+    "vol": 1,
+    "from": 182,
+    "to": 182
+   }
+  ],
+  "anchor_terms": [
+   "龍蝦",
+   "波士頓"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "1.8-01",
+  "chapter": "1.8",
+  "checked": false,
+  "name_zh": "蘋果：私用品的需求",
+  "name_en": "Apples as the private-good benchmark",
+  "kind": "stylised",
+  "place_time": "",
+  "phenomenon": "At one yuan an apple, he would take two and the reader three, so together they demand five; the market demand adds quantities at each price. Later he returns to apples: one eater goes down to the core while another takes a few bites and throws the rest away, so their marginal use values (邊際用值) differ.",
+  "constraint": "One person eating a whole apple means no one else can eat that same apple (exclusive use).",
+  "conclusion": "For a private good (私用品) market demand is summed horizontally (向右橫加). Unequal marginal use values between people are not peculiar to public goods, and he asks rhetorically whether government should intervene over apples.",
+  "source": "own",
+  "problem_types": [
+   "public-goods",
+   "pricing-arrangement"
+  ],
+  "terms_zh": [
+   "私用品",
+   "向右橫加",
+   "邊際用值",
+   "需求量"
+  ],
+  "pages": [
+   {
+    "vol": 1,
+    "from": 209,
+    "to": 209
+   },
+   {
+    "vol": 1,
+    "from": 213,
+    "to": 213
+   }
+  ],
+  "anchor_terms": [
+   "蘋果",
+   "需求量",
+   "核心"
+  ],
+  "uncertain": "Two short uses of the same example, joined here; the apple's eating-versus-looking use on pp. 217-218 is already in the diamonds-and-apples entry."
+ },
+ {
+  "id": "1.8-05",
+  "chapter": "1.8",
+  "checked": true,
+  "name_zh": "戰後香港商店護衛與廣州保安",
+  "name_en": "Private guards for shops in postwar Hong Kong and security in Guangzhou",
+  "kind": "historical",
+  "place_time": "Hong Kong shortly after World War II; Guangzhou, 1947",
+  "phenomenon": "With public order poor and government policing inadequate in postwar Hong Kong, his father's shop and several neighbouring shops jointly hired guards; some shops did not pay, and when robberies happened the guards did not protect them. In Guangzhou in 1947 wealthy households commonly subsidised the government's security personnel, and poor households went unprotected.",
+  "constraint": "Protection could be withheld from those who did not pay, so nonpayers were excluded.",
+  "conclusion": "Public security, Lindahl's example of a public good, is not a good one: in these cases it became a private good of the rich.",
+  "source": "own",
+  "problem_types": [
+   "public-goods"
+  ],
+  "terms_zh": [
+   "公安服務",
+   "共用品",
+   "私用品"
+  ],
+  "pages": [
+   {
+    "vol": 1,
+    "from": 211,
+    "to": 211
+   }
+  ],
+  "anchor_terms": [
+   "護衛",
+   "廣州",
+   "保安人員"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "1.8-13",
+  "chapter": "1.8",
+  "checked": true,
+  "name_zh": "蜜蜂與果園",
+  "name_en": "Bees and orchards",
+  "kind": "others-work",
+  "place_time": "Economists before Cheung; no place or date given on the page",
+  "phenomenon": "Economists argued that since beekeepers pay nothing for nectar, government should tax beekeepers and subsidise orchard owners, and since beekeepers are paid nothing for pollination, it should tax orchard owners and subsidise beekeepers.",
+  "constraint": "The supposed absence of payment between beekeepers and orchard owners, which Cheung says was what earlier economists believed rather than fact.",
+  "conclusion": "He says he once showed the bee-and-orchard example to be a myth, but the logic is symmetric (one side taxed, the other subsidised), treating these as private-good effects; he uses it to contrast with the asymmetric beauty-versus-factory case.",
+  "source": "economists before Cheung (unnamed); his own verification",
+  "problem_types": [
+   "externality-social-cost",
+   "government-regulation"
+  ],
+  "terms_zh": [
+   "蜜蜂",
+   "果園",
+   "對稱",
+   "神話"
+  ],
+  "pages": [
+   {
+    "vol": 1,
+    "from": 218,
+    "to": 218
+   }
+  ],
+  "anchor_terms": [
+   "蜜蜂",
+   "果園",
+   "蜂主"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "1.8-17",
+  "chapter": "1.8",
+  "checked": false,
+  "name_zh": "鑽石幾量作價與西瓜論隻",
+  "name_en": "Choice of the unit priced: diamonds by several measures, watermelons by the piece",
+  "kind": "observed",
+  "place_time": "",
+  "phenomenon": "For private goods the measure chosen for pricing usually excludes nonpayers by its nature. Valuable diamonds are priced on several measures added together, while watermelons at a bumper harvest are not weighed but priced by the piece.",
+  "constraint": "Measuring has a cost and so does policing performance; the seller picks the measure with these in view.",
+  "conclusion": "From the buyer's side, cheating mostly arises in the qualities that are not measured and priced, which is why a seller's or shop's reputation matters. He attributes all this to transaction or information costs (交易或訊息費用) and defers the discussion.",
+  "source": "own",
+  "problem_types": [
+   "measurement-enforcement",
+   "pricing-arrangement",
+   "information-cost"
+  ],
+  "terms_zh": [
+   "選量作價",
+   "量度",
+   "監管",
+   "聲譽",
+   "訊息費用"
+  ],
+  "pages": [
+   {
+    "vol": 1,
+    "from": 220,
+    "to": 220
+   }
+  ],
+  "anchor_terms": [
+   "西瓜",
+   "豐收",
+   "聲譽"
+  ],
+  "uncertain": "Brief; he says it is taken up later."
+ },
+ {
+  "id": "1.9-01",
+  "chapter": "1.9",
+  "checked": false,
+  "name_zh": "街頭賣花生的人與工廠件工",
+  "name_en": "The lone street peanut seller who joins a factory on piece rates",
+  "kind": "stylised",
+  "place_time": "",
+  "phenomenon": "A man grows peanuts, processes them and sells them on the street by himself, exchanging his own factors of production for other people's goods through the market. He then supposes the same man, to earn more, joins a factory and works with others under a manager's direction, contributing only a small part of the product.",
+  "constraint": "Once production is brought in, the law of diminishing marginal product (邊際產量下降定律) is added to the seller's own demand for his factors in shaping his marginal cost. In the factory the method of pay does the work: piece rates (件工) versus wages by time, where time serves as a proxy measure of each worker's contribution.",
+  "conclusion": "With production the analysis is basically unchanged: in equilibrium the seller's marginal cost of production equals the consumers' marginal use value (邊際用值). Seen through piece rates, the factory worker in effect sells his output to the manager, who combines it with other workers' parts into another product, so this is still a product market. Only when pay is by time do the product market and the factor market separate into two kinds of market, though equilibrium and the implications of competition stay the same in principle. He adds that diminishing marginal product makes a Giffen good (吉芬物品) logically even less possible, since Marshall's example, bread, is a factor of production as well as a consumer good.",
+  "source": "own",
+  "problem_types": [
+   "piece-rate-wages",
+   "firm-organisation"
+  ],
+  "terms_zh": [
+   "件工",
+   "邊際產量下降定律",
+   "自甘為奴",
+   "時間工資",
+   "吉芬物品"
+  ],
+  "pages": [
+   {
+    "vol": 1,
+    "from": 229,
+    "to": 230
+   }
+  ],
+  "anchor_terms": [
+   "花生",
+   "件工",
+   "經理人"
+  ],
+  "uncertain": "A made-up extension of the 1971 two-person diagram, with no numbers. He defers the time-wage question to his later analysis of the firm."
+ },
+ {
+  "id": "1.9-03",
+  "chapter": "1.9",
+  "checked": false,
+  "name_zh": "實驗經濟學的人造實驗室",
+  "name_en": "Experimental economists building their own laboratory",
+  "kind": "observed",
+  "place_time": "In recent years; no place given",
+  "phenomenon": "Some economists have tried to build a laboratory of their own, under the name experimental economics (實驗經濟學). They contrive a situation, put outsiders who do not know what is going on into it, and watch how they behave. He says he knows two of the leading figures, without naming them.",
+  "constraint": "The real world is too complicated to be controlled as a natural-science laboratory is, and economics has no man-made laboratory. The axioms or laws of economics are arrived at by working back from human behaviour, which varies in many complicated ways.",
+  "conclusion": "He grants that it can be done in principle but says it is far from easy: artificially controlled simplification readily produces something laughable, and experiments on contrived situations can at most test behaviour that has little variation.",
+  "source": "own",
+  "problem_types": [
+   "method-testing"
+  ],
+  "terms_zh": [
+   "實驗經濟學",
+   "實驗室",
+   "炮製",
+   "科學方法"
+  ],
+  "pages": [
+   {
+    "vol": 1,
+    "from": 237,
+    "to": 237
+   }
+  ],
+  "anchor_terms": [
+   "實驗經濟學",
+   "炮製",
+   "被驗者"
+  ],
+  "uncertain": "A criticism of a research practice rather than a market situation; one paragraph. The two leading figures are not named."
+ }
+]

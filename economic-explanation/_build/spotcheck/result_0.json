@@ -1,0 +1,13 @@
+[
+{"pdf_page":33,"char_errors":4,"punct_errors":0,"errors":["二〇〇〇〇年 -> 二〇〇〇年","二〇〇〇二年 -> 二〇〇二年","一八九， -> 一八九〇，","二年算起 -> 二〇〇〇年算起"],"structure_issues":[],"notes":"Digit/circle-zero (〇) errors only; body text otherwise clean."},
+{"pdf_page":195,"char_errors":2,"punct_errors":3,"errors":["marginaluse -> marginal use","exchangevalue -> exchange value","盈利是三毫—後者 -> ——","負相關一負者 -> 負相關——負者","[missing] -> 蘋果數量：(colon)"],"structure_issues":["Data table (apple quantity 1-6, two rows of values) flattened into one run-on paragraph; row 1 label colon lost, columns not separated"],"notes":"Latin spacing lost in two English terms; em dashes degraded to single dash or 一."},
+{"pdf_page":308,"char_errors":1,"punct_errors":1,"errors":["少註意 -> 少注意","我是這樣看—其 -> ——"],"structure_issues":[],"notes":"Chapter heading correctly detected; one 註/注 substitution."},
+{"pdf_page":384,"char_errors":3,"punct_errors":1,"errors":["可干 -> 可幹","imputedrent -> imputed rent","就下註 -> 就下注"],"structure_issues":[],"notes":"Dash before imputed rent was single (— vs ——) counted in punct. 干/幹 counted as error (distinct trad. char); drop 1 if treated as normalisation."},
+{"pdf_page":516,"char_errors":0,"punct_errors":0,"errors":[],"structure_issues":[],"notes":"Clean page."},
+{"pdf_page":620,"char_errors":0,"punct_errors":0,"errors":[],"structure_issues":[],"notes":"Clean page; both subheadings detected correctly."},
+{"pdf_page":714,"char_errors":0,"punct_errors":3,"errors":["批發商—就是 -> ——","銀的—當年 -> ——","其他比率—以金 -> ——"],"structure_issues":[],"notes":"Three em dashes rendered as single dash; characters all correct."},
+{"pdf_page":842,"char_errors":1,"punct_errors":1,"errors":["一九六年 -> 一九六〇年","難受·. -> 難受……"],"structure_issues":[],"notes":"Missing 〇 in year; ellipsis garbled to middle dot + period."},
+{"pdf_page":981,"char_errors":0,"punct_errors":2,"errors":["運作—單是 -> ——","看不見的手- -> ——"],"structure_issues":["Spurious paragraph break after the dash 'hand-' mid-sentence; sentence continues in next paragraph (page-internal, not a column/page break)"],"notes":"Characters all correct."},
+{"pdf_page":1133,"char_errors":0,"punct_errors":0,"errors":[],"structure_issues":[],"notes":"Clean page including the long quoted passage."},
+{"pdf_page":1257,"char_errors":1,"punct_errors":0,"errors":["二年我從 -> 二〇〇〇年"],"structure_issues":[],"notes":"Missing 〇〇〇 in year; section heading detected correctly."}
+]

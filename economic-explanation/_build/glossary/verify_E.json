@@ -1,0 +1,284 @@
+[
+ {
+  "term": "交易費用",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "English is on vol 1 p.196; p.203 states the one-person-world criterion; cheung_more pages and L14.S4.P05 all checked."
+ },
+ {
+  "term": "制度費用",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_def": [
+    {
+     "vol": 2,
+     "page": 197
+    },
+    {
+     "vol": 2,
+     "page": 198
+    }
+   ],
+   "note": "Vol 2 p.197 states the one-person-world criterion; p.198 gives the name with the English and says he uses the two terms interchangeably. Vol 1 p.203 prints 社會費用 (institution costs) for the same idea. Vol 4 p.139 splits national income into institution costs and rent."
+  },
+  "reason": "The definition straddles two adjacent pages: the criterion is on p.197, the name and English on p.198. Everything else checked."
+ },
+ {
+  "term": "合約",
+  "verdict": "correct",
+  "fixed": {
+   "def_kind": "defined",
+   "cheung_def": [
+    {
+     "vol": 4,
+     "page": 131
+    }
+   ],
+   "anchor": "合約的存在",
+   "cheung_more": [
+    {
+     "vol": 4,
+     "page": 17
+    },
+    {
+     "vol": 4,
+     "page": 41
+    },
+    {
+     "vol": 4,
+     "page": 145
+    },
+    {
+     "vol": 4,
+     "page": 20
+    }
+   ],
+   "note": "Vol 4 p.17 first says that constraining competition gives rise to contracts and that a contract is an institution; p.131 is where he says why (constraint implies mutual agreement) and lists the four kinds and the constitution. Vol 4 p.21 notes that before him economists used 'contract' mainly for the contract curve; p.145 adds that a one-price, one-quantity sale has no contractual structure."
+  },
+  "reason": "The gloss (tacit or explicit, voluntary or imposed, the constitution, the four kinds) is what vol 4 p.131 says; p.17 only asserts the link, so p.131 is the definition page and p.17 moves to cheung_more (p.131 was already there)."
+ },
+ {
+  "term": "合約選擇",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "合約安排",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "約束競爭",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "局限競爭 does not occur; filing under 約束競爭 is right."
+ },
+ {
+  "term": "卸責",
+  "verdict": "correct",
+  "fixed": {
+   "related": [
+    "監管",
+    "機會主義",
+    "代辦理論",
+    "時間工資"
+   ]
+  },
+  "reason": "Related term 代辦 is filed as 代辦理論. Pages, English (vol 4 p.29), gloss and the li_differs claim checked: 李俊慧 does count 磨洋工 as a loss to be monitored and never raises the observability objection."
+ },
+ {
+  "term": "履行定律",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "件工",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "時間工資",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_more": [
+    {
+     "vol": 2,
+     "page": 75
+    },
+    {
+     "vol": 4,
+     "page": 179
+    },
+    {
+     "vol": 4,
+     "page": 199
+    },
+    {
+     "vol": 4,
+     "page": 213
+    }
+   ]
+  },
+  "reason": "Vol 2 p.75 says most directly what the term means (output is entrusted to measured time, and that price is the time wage); added to cheung_more. Rest confirmed."
+ },
+ {
+  "term": "分成合約",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "li_differs is a fair statement of emphasis (L13.S4.P04-P08)."
+ },
+ {
+  "term": "固定租金",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "定額租約 does not occur; he never defines the term, as the entry says. 李俊慧's 固定金额合约 is the broader idea and li_differs says so."
+ },
+ {
+  "term": "公司",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "Vol 4 p.197 prints the English beside 公司理論, as the note says; acceptable. li_differs checked against L20.S2.P07-P08 and vol 4 pp.196-197."
+ },
+ {
+  "term": "公司的合約性質",
+  "verdict": "correct",
+  "fixed": {
+   "english_printed": null,
+   "note": "Title of his 1983 paper and of vol 4 ch.7, printed both as 性質 and 本質. The English title is printed only in reference lists (for example vol 2 p.26), never beside the Chinese. Vol 2 p.196 lists his four departures from Coase."
+  },
+  "reason": "The English on vol 2 p.26 is a reference-list entry on a page where the Chinese title does not appear, so it is not printed beside the term; english_printed set to null and the source kept in the note."
+ },
+ {
+  "term": "代辦理論",
+  "verdict": "correct",
+  "fixed": {
+   "gloss": "The principal-agent literature, which he and others trace to his 1969 contract-choice paper; he only names it, noting that it soon drifted into game theory. The commission-paid bead-work middlemen are his concrete example of such agents.",
+   "note": "代辦 occurs only in 代辦理論 (three pages) and is never defined. Vol 2 p.22 uses 代理人 and the English 'principal-agent' for the bead example. 李俊慧 retells the bead example with 代理人 (L20.S2.P04) but has no 委托代理 and does not discuss the theory."
+  },
+  "reason": "English is fair: it is printed in brackets beside the term on vol 4 p.30 (also pp.145 and vol 5 p.44). 'Does not adopt it' is more than the pages say, and on vol 2 p.22 he traces the topic to his paper himself; gloss reworded. No 李俊慧 paragraph confirmed."
+ },
+ {
+  "term": "監管",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "帕累托條件",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "Vol 1 p.194 is flagged, but both OCR readings give the same English beside the term; the definition is on p.196."
+ },
+ {
+  "term": "帕累托至善點",
+  "verdict": "correct",
+  "fixed": {
+   "gloss": "The value-laden name for the Pareto condition; he prefers 'condition'. Counting every constraint, including transaction costs and self-interested harm, nothing can violate it, so he concludes that Pareto bliss and Pareto misery (帕累托至悲), even human extinction, coincide."
+  },
+  "reason": "He does not avoid the term (he uses it on many pages); vol 1 p.196 says only that 'condition' is the more scientific word. English on vol 2 p.212 (flagged page) agrees in both OCR readings."
+ },
+ {
+  "term": "道德風險",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "Single page; li_differs checked against L17.S7.P08."
+ },
+ {
+  "term": "機會主義",
+  "verdict": "correct",
+  "fixed": {
+   "gloss": "Williamson's label for self-seeking conduct in the neighbourhood of shirking. He calls it a relabelling of the maximisation postulate that cannot be observed and so yields no testable hypotheses, and groups it with blackmail and game-theoretic motives he declines to use.",
+   "cheung_more": [
+    {
+     "vol": 1,
+     "page": 204
+    },
+    {
+     "vol": 4,
+     "page": 146
+    }
+   ]
+  },
+  "reason": "'Guile' is Williamson's textbook definition, not on the page. Vol 1 p.204 and vol 4 p.146 restate the objection and belong in cheung_more. No 李俊慧 paragraph confirmed (机会主义: no hits)."
+ },
+ {
+  "term": "減責條款",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "No 李俊慧 paragraph confirmed (减责, 免责, 铁板租: no hits)."
+ },
+ {
+  "term": "訊號",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "李俊慧 has 信号 only for price signals; no signaling theory (also searched 学历, 文凭, 斯宾塞)."
+ },
+ {
+  "term": "訊息不對稱",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "li_differs checked against L17.S1.P03 and L17.S3.P01."
+ },
+ {
+  "term": "失業",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "非自願失業",
+  "verdict": "correct",
+  "fixed": {
+   "english": "involuntary (unemployment)"
+  },
+  "reason": "Vol 4 p.214 prints only 非自願（involuntary）; 'involuntary unemployment' is not printed there (the page prints 'voluntary unemployment'). English adjusted so the printed claim is true; the rest stands."
+ },
+ {
+  "term": "效率工資",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "四二均衡定律",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "No 李俊慧 paragraph confirmed."
+ },
+ {
+  "term": "公司無界",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "No 李俊慧 paragraph confirmed (无界, 边界, 外包: no hits)."
+ },
+ {
+  "term": "適者均衡",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "李俊慧 uses 适者生存 only in the everyday sense."
+ },
+ {
+  "term": "委託量",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "選擇定律",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_more": [
+    {
+     "vol": 4,
+     "page": 181
+    }
+   ],
+   "note": "Stated in the old 《制度的選擇》 and dropped from this edition. Besides p.220 it is named on vol 4 p.181 as the second, less important law of contracts after 履行定律."
+  },
+  "reason": "Not the only passage: vol 4 p.181 also names it. No 李俊慧 paragraph confirmed."
+ }
+]

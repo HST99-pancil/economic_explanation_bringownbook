@@ -1,0 +1,160 @@
+{
+ "entries": [
+  {
+   "index": 29,
+   "verdict": "ok",
+   "reason": "Checked against the scan of p. 104 (p1121.png): Barzel 2002, the two-part definition, the Guangxi villages and the post-war triads all read as in the entry."
+  },
+  {
+   "index": 30,
+   "verdict": "ok",
+   "reason": ""
+  },
+  {
+   "index": 31,
+   "verdict": "fix",
+   "reason": "Content matches p. 106. Only the date needs a note: the body text prints 1899 for Pollock and Maitland, while the chapter's own reference list (p. 143) prints 1895.",
+   "fixed": {
+    "uncertain": "The body text on p. 106 gives 1899 as the publication year; the chapter's reference list on p. 143 gives 1895."
+   }
+  },
+  {
+   "index": 32,
+   "verdict": "ok",
+   "reason": "Kept as a case: a historical pattern (rulers in old China and Europe keeping title while granting use rights, contrasted with America) that he explains, with Tang Taizong and Xuanzong as named instances. All details are on pp. 106-107."
+  },
+  {
+   "index": 33,
+   "verdict": "ok",
+   "reason": "Short (one sentence on p. 108) but used as evidence; nothing added beyond the page."
+  },
+  {
+   "index": 34,
+   "verdict": "ok",
+   "reason": "One sentence on p. 108; the entry gives no date or cause beyond what the page says."
+  },
+  {
+   "index": 35,
+   "verdict": "ok",
+   "reason": ""
+  },
+  {
+   "index": 36,
+   "verdict": "ok",
+   "reason": ""
+  },
+  {
+   "index": 37,
+   "verdict": "ok",
+   "reason": ""
+  },
+  {
+   "index": 38,
+   "verdict": "fix",
+   "reason": "The wording implies the Qianlong seal was also sold in London; the page says only that it sold in the same year and gives no place. The page also calls the Su Dongpo piece genuine and adds that it was later disputed, which bears on the 功甫帖 entry and should be recorded here.",
+   "fixed": {
+    "phenomenon": "Ten years of Cultural Revolution failed to remove Chinese culture. After China's deflation ended in 2000, auction prices of collectibles tied to Chinese culture rose about fiftyfold in ten years; China has about a tenth of world national income but about a third of the world's total collectible auction value. A vase probably taken from the Yuanmingyuan sold in London in 2010 for over 53 million pounds; in the same year (place not given) a Qianlong jade seal sold for over 27 million pounds. A small nine-character Su Dongpo work, which he calls genuine, sold in New York in September 2013 for over 8 million US dollars, about a hundredfold per character over the previous Su sale (New York, 1996, a small piece with more characters). He adds that its authenticity was later much disputed and that he still thinks it genuine."
+   }
+  },
+  {
+   "index": 39,
+   "verdict": "ok",
+   "reason": "Kept as a case: it rests on concrete observations (no Chinese typewriter thirty years earlier versus digital typing now; a painting that lost value over two simplified characters; the television expert on p. 142). Details match pp. 111 and 142."
+  },
+  {
+   "index": 40,
+   "verdict": "ok",
+   "reason": "Borderline but kept: he reports an observation (Chinese students abroad generally rated low on creativity; science behind the West while the poets excel) and explains it by the education system. All statements are on pp. 111 and 113-114."
+  },
+  {
+   "index": 41,
+   "verdict": "drop",
+   "reason": "Not a case under INSTRUCTIONS.md: pp. 112-113 are the section's closing thesis (shared culture as a set of accepted contracts lowering institutional costs) plus a criticism of colleagues' and Friedman's approach, with no concrete situation beyond 'China across its history'. The fields are accurate to the page, but it is a general claim, and the 分久必合 material it leans on is at the top of p. 103, covered elsewhere."
+  },
+  {
+   "index": 42,
+   "verdict": "ok",
+   "reason": "Names and the Yangzhou passage checked against the scan of p. 116 (p1133.png)."
+  },
+  {
+   "index": 43,
+   "verdict": "ok",
+   "reason": ""
+  },
+  {
+   "index": 44,
+   "verdict": "ok",
+   "reason": ""
+  },
+  {
+   "index": 45,
+   "verdict": "fix",
+   "reason": "place_time says the collectibles prediction was made in the 1981-82 book. P. 119 says the book predicted China's turn to the market, and that he then went on to predict a collectibles market from Japan's experience; it does not say this second prediction is in the book.",
+   "fixed": {
+    "place_time": "China; prediction made after his book written in 1981 and published in 1982 (the page does not say it is in the book); excavated relics from the mid-1980s"
+   }
+  },
+  {
+   "index": 46,
+   "verdict": "fix",
+   "reason": "Three faults. (1) place_time dates the auction to two years before the talk; p. 120 says only that the dispute was lively two years earlier and gives no auction date or place. (2) 'No one asked' about the paper overstates: he says he did not read anything on that point in the dispute. (3) The uncertain note says 'probably the same' piece; neither page says so. What the pages say: pp. 110-111 describe a nine-character Su piece sold in New York in September 2013 for over 8 million US dollars, call it genuine, and add that he still thinks it genuine after a later dispute; p. 120 names 功甫帖, says it has only a few characters and no signature, sold for over 8 million US dollars, and says explicitly that he does not claim it is genuine, only that it is acceptable.",
+   "fixed": {
+    "place_time": "Dispute lively about two years before the April 2016 talk; auction price over 8 million US dollars (auction date and place not given on this page)",
+    "conclusion": "His method is to search for evidence of fakery; finding none, a piece is acceptable though not proven genuine. He accepts the piece on that basis while stating explicitly that he does not claim it is Su's own hand, since that cannot be known. He finds it odd that in the dispute he read nothing on whether the characters were written on Song-period paper.",
+    "uncertain": "Pp. 110-111 describe a nine-character Su Dongpo piece sold in New York in September 2013 for over 8 million US dollars, call it genuine and say he still thinks so after a later dispute. P. 120 names 功甫帖 (a few characters, unsigned, same price level) and says he does not claim it genuine, only acceptable. Neither page says the two are the same piece, and the two pages differ in how strongly he vouches for genuineness."
+   }
+  },
+  {
+   "index": 47,
+   "verdict": "ok",
+   "reason": "Figures match p. 121 (no currency is given on the page, and the entry gives none)."
+  },
+  {
+   "index": 48,
+   "verdict": "ok",
+   "reason": ""
+  },
+  {
+   "index": 49,
+   "verdict": "ok",
+   "reason": ""
+  },
+  {
+   "index": 50,
+   "verdict": "fix",
+   "reason": "The 25 per cent figure is attached to the wrong step: p. 123 gives it as what the artist pays when the price-making does not succeed, not as the commission in every buy-back.",
+   "fixed": {
+    "phenomenon": "Because hammer prices are public and a high price raises an artist's standing, some living artists push up their own prices, whether or not a real sale takes place. In his example the house estimates a work at 50,000, the artist wants a reserve of 100,000 and guarantees it will fetch more, then buys it back himself and pays the commission of both buyer and seller. Auction houses cannot easily restrain this and earn their commission anyway. When price-making fails the artist bears both commissions, about 25 per cent of the estimate; some artists fail repeatedly, some buyers are taken in, and some artists succeed, making earlier buyers of their price-made works rich."
+   }
+  },
+  {
+   "index": 51,
+   "verdict": "ok",
+   "reason": ""
+  },
+  {
+   "index": 52,
+   "verdict": "ok",
+   "reason": ""
+  },
+  {
+   "index": 53,
+   "verdict": "ok",
+   "reason": ""
+  },
+  {
+   "index": 54,
+   "verdict": "fix",
+   "reason": "Overstated: p. 126 says the listed Chinese categories were held in concentration by a small group; only Chai ware is said to be almost entirely in a few hands. The Haihunhou point in place_time is not explained in the phenomenon.",
+   "fixed": {
+    "phenomenon": "Van Gogh sold one painting in his lifetime; at his funeral hardly anyone wanted his pictures, so his sister-in-law kept them together, and when later shown together they caused a sensation. His works are rarely signed, but because they were held together people learned to authenticate them. In China he knows of several categories held in concentration by a small group: a kind of Han jade, Yuan court blue-and-white and underglaze-red porcelain, Yang Yuxuan's Shoushan carvings and Lin Qingqing's deep carvings. Chai ware was almost entirely held by a few, so that some books deny it existed. He is almost certain the unopened Qianling tomb holds countless old paintings and calligraphy, very possibly the more than 3,000 Wang Xizhi pieces Tang Taizong is said to have bought, including Lanting; the small gold pieces from the recently excavated Haihunhou tomb at Nanchang, new to him, may be another instance."
+   }
+  },
+  {
+   "index": 69,
+   "verdict": "ok",
+   "reason": "Checked on pp. 119, 128 and 142: the 1981/1982 dates, the year and more of study, and the 'two sets of constraint changes' that the pages do not name."
+  }
+ ],
+ "missed": []
+}

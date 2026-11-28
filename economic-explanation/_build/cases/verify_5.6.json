@@ -1,0 +1,10 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "ok", "reason": "Checked against pp. 227-229 and 233-234: 1949 reform, early spring 1966 reading, the yearbook set, March 1966 derivation, May 1966 seminar, October 1968 publication, Alchian's demand about the Taiwan data, and tying as the key are all as printed. Leaving p. 221 out is right: that page says only 'Chinese agricultural data' for chapter 8 and does not name Taiwan."},
+    {"index": 1, "verdict": "ok", "reason": "All on p. 234: dinner at Barzel's home in Seattle some years later, Director's metering reading, same rent and card price for all, the warranty explanation with the card priced slightly above market, and the remark on elasticity theory. 'IBM' and 'punch' are translation glosses of the printed 萬國商業機器 and 紙卡, not on the page as such."},
+    {"index": 2, "verdict": "ok", "reason": "All on p. 236: one tenth of market value, nine tenths unowned, partly saved by subletting and rooftop building, two theorems in the 1974 paper, origin in the rooftop huts and not in Coase. The theorems' content is indeed not given."},
+    {"index": 3, "verdict": "ok", "reason": "Checked p. 240 against the scan image (pdf 1257): the OCR text matches the page line for line, so the flag raises no problem here. Slogans, queuing, connections, back door, hours a day, the 1979 article, resistance to private property, Coase's delimitation as new packaging, and autumn 1988 with the General Secretary (printed as 趙先生) are all as printed. The passage on pp. 239-240 is his own quotation from his 2008 book on China's economic system, which the entry does not need to say."},
+    {"index": 4, "verdict": "ok", "reason": "pp. 242-243: 1975 remark to Barzel in Seattle, jade then tianhuang stone, art and excavated antiquities from the mid-1980s, rejection of the price-variance and asymmetry approaches, and self-taught authentication after more than ten years. The part cited from p. 243 is body text (three paragraphs before the 參考文獻 heading). Kept as a case because he uses it to argue how information costs should be studied; the entry rightly says no finding is reported."}
+  ],
+  "missed": []
+}

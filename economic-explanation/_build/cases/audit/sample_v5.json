@@ -1,0 +1,538 @@
+[
+ {
+  "id": "5.1-33",
+  "chapter": "5.1",
+  "checked": true,
+  "name_zh": "廣州所見：幹部的等級排列",
+  "name_en": "Guangzhou 1979: the detailed ranking of cadres",
+  "kind": "observed",
+  "place_time": "Guangzhou, China, autumn 1979",
+  "phenomenon": "Cadres in every trade were ranked in fine grades, and each grade carried different entitlements to material goods.",
+  "constraint": "Where rights are not defined over assets, ranking people is a way of reducing the rent dissipation (租值消散) that would otherwise occur, an idea from his 1974 paper on price control.",
+  "conclusion": "The only good direction for reform was to move from rights defined by rank to rights defined over assets.",
+  "source": "own",
+  "problem_types": [
+   "rent-dissipation",
+   "competition-criteria",
+   "institutional-change"
+  ],
+  "terms_zh": [
+   "等級排列",
+   "租值消散",
+   "權利結構",
+   "價格管制理論"
+  ],
+  "pages": [
+   {
+    "vol": 5,
+    "from": 53,
+    "to": 53
+   }
+  ],
+  "anchor_terms": [
+   "等級排列",
+   "廣州"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "5.1-47",
+  "chapter": "5.1",
+  "checked": true,
+  "name_zh": "土地徵用：國有土地與西方法律程序",
+  "name_en": "Land requisition: state ownership versus Western eminent domain",
+  "kind": "observed",
+  "place_time": "China during reform, compared with Western practice",
+  "phenomenon": "Requisitioning land and enforcing easements needs the government to act. Under Western eminent domain procedure taking even a small plot takes several years, and a large project may show no result after more than ten.",
+  "constraint": "State ownership of land greatly lowers the cost of requisition.",
+  "conclusion": "This is the first of three ways in which development from a base of only land and labour would have been hard without government leadership.",
+  "source": "own",
+  "problem_types": [
+   "land",
+   "government-regulation"
+  ],
+  "terms_zh": [
+   "徵用",
+   "地役權",
+   "eminent domain"
+  ],
+  "pages": [
+   {
+    "vol": 5,
+    "from": 67,
+    "to": 68
+   }
+  ],
+  "anchor_terms": [
+   "徵用",
+   "地役權"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "5.1-48",
+  "chapter": "5.1",
+  "checked": true,
+  "name_zh": "拋磚引玉：以土地購買外部效應",
+  "name_en": "Giving away land to buy external benefits",
+  "kind": "observed",
+  "place_time": "Southern California (a university campus) and China during development",
+  "phenomenon": "A private landowner gave a large tract of good land for a University of California campus; once it was built, the land he still held nearby rose sharply in price. Such private cases are rare. In China governments commonly supplied land cheaply or free in the hope of drawing in external benefits, and much of that land became private property in the process.",
+  "constraint": "The land given away is the cost; the gain is the rise in value of labour and other land, which must exceed that cost.",
+  "conclusion": "Getting good value-added receipts in return is already a fair result, but whether surrounding land values are lifted is less certain. Taken as a whole, China's gains from the practice have been considerable, which means considerable wealth accumulation.",
+  "source": "own",
+  "problem_types": [
+   "externality-social-cost",
+   "land",
+   "growth-wealth-accumulation"
+  ],
+  "terms_zh": [
+   "拋磚引玉",
+   "外部效應",
+   "增值稅",
+   "財富累積"
+  ],
+  "pages": [
+   {
+    "vol": 5,
+    "from": 68,
+    "to": 68
+   }
+  ],
+  "anchor_terms": [
+   "拋磚引玉",
+   "加大分校",
+   "磚頭"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "5.2-14",
+  "chapter": "5.2",
+  "checked": true,
+  "name_zh": "醫師與藥劑師的牌照",
+  "name_en": "Licensing of doctors and pharmacists",
+  "kind": "observed",
+  "place_time": "United States; Hong Kong",
+  "phenomenon": "In the United States doctors and pharmacists need licences, ostensibly to protect patients. Yet top American doctors cannot practise in Hong Kong, and a pharmacist moving from one US state to another must re-sit a licensing exam that is especially hard for those from another state.",
+  "constraint": "Licensing requirements restricting who may work.",
+  "conclusion": "Licensing of work is a mix of property and personal rights with a flavour of ranking rights by persons; he likens it to Mill's 1848 notion of non-competing groups (不競爭團體).",
+  "source": "own",
+  "problem_types": [
+   "monopoly-licensing",
+   "labour-market"
+  ],
+  "terms_zh": [
+   "牌照",
+   "不競爭團體",
+   "人權排列"
+  ],
+  "pages": [
+   {
+    "vol": 5,
+    "from": 90,
+    "to": 90
+   }
+  ],
+  "anchor_terms": [
+   "牌照",
+   "藥劑師",
+   "不競爭團體"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "5.2-23",
+  "chapter": "5.2",
+  "checked": true,
+  "name_zh": "公行成立與鴉片戰爭",
+  "name_en": "The Canton cohong and the Opium War",
+  "kind": "historical",
+  "place_time": "Guangzhou, 1720 to 1842; aftermath to 1900",
+  "phenomenon": "In 1720 Kangxi set up the cohong (公行) in Guangzhou to handle foreign trade, first seven firms and later thirteen, each dealing with one or a few Western countries. The East India Company held Britain's China trade monopoly and dealt with a single cohong; by the early 19th century its taxes equalled a tenth of the British government's revenue, while other British merchants could only smuggle, mainly Indian opium, at higher cost. Envious, they got the monopoly abolished in 1834, but still had to trade through one cohong, whose merchants squeezed them; their anger shifted to the cohong, diplomacy failed, and James Matheson, a co-founder of Jardine's, petitioned the King for war (Cheung read the letter in 1961 at UCLA). The 1842 Treaty of Nanking began by abolishing the cohong and said nothing of opium; soaring opium imports then caused a large silver outflow and deflation.",
+  "constraint": "Exclusive trading rights: the East India Company's monopoly and the single-cohong channel for British trade.",
+  "conclusion": "The 1840 Opium War arose not from Lin Zexu burning opium but from the 1834 abolition of the East India Company's China monopoly and the merchants' conflict with the cohong; foreign armed aggression was one of the two causes of China's 19th-century decline.",
+  "source": "own",
+  "problem_types": [
+   "monopoly-licensing",
+   "specialisation-trade",
+   "institutional-change"
+  ],
+  "terms_zh": [
+   "公行",
+   "十三行",
+   "專利權",
+   "走私",
+   "鴉片戰爭"
+  ],
+  "pages": [
+   {
+    "vol": 5,
+    "from": 100,
+    "to": 101
+   }
+  ],
+  "anchor_terms": [
+   "公行",
+   "十三行",
+   "東印度公司"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "5.2-35",
+  "chapter": "5.2",
+  "checked": true,
+  "name_zh": "港台留學生投訴種族歧視",
+  "name_en": "Hong Kong and Taiwan students complaining of discrimination in America",
+  "kind": "observed",
+  "place_time": "United States, during his years teaching there",
+  "phenomenon": "Students from Hong Kong and Taiwan occasionally complained to him of racial discrimination; he usually replied that outstanding grades would make classmates see them differently.",
+  "constraint": "not stated",
+  "conclusion": "A person's non-market ranking (人權) can be adjusted by one's own effort.",
+  "source": "own",
+  "problem_types": [
+   "custom-norms"
+  ],
+  "terms_zh": [
+   "人權",
+   "種族歧視",
+   "人權不平等"
+  ],
+  "pages": [
+   {
+    "vol": 5,
+    "from": 109,
+    "to": 110
+   }
+  ],
+  "anchor_terms": [
+   "台灣",
+   "刮目相看"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "5.2-47",
+  "chapter": "5.2",
+  "checked": true,
+  "name_zh": "鑑證專家與拍賣行",
+  "name_en": "Authentication experts and auction houses",
+  "kind": "observed",
+  "place_time": "Art and antiques markets",
+  "phenomenon": "Prices of similar high-information-cost goods can differ more than a hundredfold across markets. Real experts need long study, keep their knowledge secret, and some non-experts pose as experts. Auction houses exist partly to reduce information cost, but reliable experts are hard to find and doubtful items still sell, so they also sell fakes. Two expert friends profit by buying at small auction houses full of doubtful items.",
+  "constraint": "Very high information costs of authentication.",
+  "conclusion": "High information cost produces huge price variance and confused information; auction houses that start out meaning to sell genuine goods often end up selling fakes, and expertise can earn money where others lack it, at a high cost in time.",
+  "source": "own",
+  "problem_types": [
+   "information-cost",
+   "middlemen-agents"
+  ],
+  "terms_zh": [
+   "訊息費用",
+   "拍賣行",
+   "鑑證專家"
+  ],
+  "pages": [
+   {
+    "vol": 5,
+    "from": 122,
+    "to": 122
+   }
+  ],
+  "anchor_terms": [
+   "秘技自珍",
+   "小拍賣行"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "5.2-55",
+  "chapter": "5.2",
+  "checked": true,
+  "name_zh": "禁止出土文物在內地出售",
+  "name_en": "Ban on selling excavated relics in mainland China",
+  "kind": "observed",
+  "place_time": "Mainland China, at the time of the 2017 talk",
+  "phenomenon": "The government forbids sale of excavated relics in the mainland, and fine Warring States metalwork keeps appearing at auction houses abroad.",
+  "constraint": "A legal ban on domestic trade in excavated relics.",
+  "conclusion": "He proposes letting the domestic market retain these relics; without collecting them oneself the relics are hard to learn to understand.",
+  "source": "own",
+  "problem_types": [
+   "government-regulation"
+  ],
+  "terms_zh": [
+   "出土文物",
+   "拍賣行",
+   "收藏"
+  ],
+  "pages": [
+   {
+    "vol": 5,
+    "from": 130,
+    "to": 130
+   }
+  ],
+  "anchor_terms": [
+   "禁止出土文物",
+   "戰國金屬器皿"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "5.2-64",
+  "chapter": "5.2",
+  "checked": true,
+  "name_zh": "人民幣推出國際",
+  "name_en": "Internationalising the renminbi",
+  "kind": "observed",
+  "place_time": "China, recent years; Japan in the 1970s-1980s",
+  "phenomenon": "Pushing the renminbi abroad would help economic diplomacy, and overseas Chinese might favour it. In the 1970s and 1980s Japan tried hard to push the yen abroad, did not succeed, and its whole economy also fell; a year or so earlier two Chinese free-trade zones tried and soon failed.",
+  "constraint": "A stable currency value is required; displacing another international currency, mainly the dollar, costs its issuer whatever is displaced, so competitors will resist.",
+  "conclusion": "Internationalising the renminbi does not need a strong currency but must have a stable value, and it will meet competitors who will try to defeat it; the losses so far were not serious and China can try again, with the anchor he has proposed.",
+  "source": "own",
+  "problem_types": [
+   "money-macro"
+  ],
+  "terms_zh": [
+   "人民幣",
+   "幣值穩定",
+   "錨"
+  ],
+  "pages": [
+   {
+    "vol": 5,
+    "from": 138,
+    "to": 139
+   }
+  ],
+  "anchor_terms": [
+   "人民幣",
+   "日圓",
+   "自貿區"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "5.2-67",
+  "chapter": "5.2",
+  "checked": false,
+  "name_zh": "郭伯偉論國民收入統計",
+  "name_en": "Cowperthwaite on national income statistics",
+  "kind": "observed",
+  "place_time": "Hong Kong; remark by former Financial Secretary 郭伯偉, date not given; cited in 2017",
+  "phenomenon": "Friends ask how he views America's wish to stay the largest economy. He answers that such figures are meaningless and recalls the former Hong Kong Financial Secretary telling him that national income statistics are pointless, and that a walk through Wan Chai at night shows at a glance how Hong Kong's economy is doing.",
+  "constraint": "not stated",
+  "conclusion": "National income figures are of little use as a measure of how an economy is doing; he would let America keep first place in them.",
+  "source": "own",
+  "problem_types": [
+   "method-testing",
+   "money-macro"
+  ],
+  "terms_zh": [
+   "國民收入",
+   "統計"
+  ],
+  "pages": [
+   {
+    "vol": 5,
+    "from": 141,
+    "to": 141
+   }
+  ],
+  "anchor_terms": [
+   "郭伯偉",
+   "灣仔"
+  ],
+  "uncertain": "A short anecdote of a few lines; borderline between a case and a passing remark."
+ },
+ {
+  "id": "5.3-18",
+  "chapter": "5.3",
+  "checked": true,
+  "name_zh": "朱鎔基的固定匯率與外匯管制",
+  "name_en": "Zhu Rongji's 1994 fixed exchange rate with exchange controls",
+  "kind": "historical",
+  "place_time": "China; 1993 to 2005 (rate fixed 1 January 1994, adjusted 21 July 2005)",
+  "phenomenon": "In 1993 the renminbi had an official rate of 5.4, a dual-track rate of 8.619 and black-market rates up to 11.7 per US dollar. Zhu Rongji fixed it at 8.27 from 1 January 1994 with exchange controls; the rate held until Wen Jiabao moved it slightly to 8.11 in 2005. Friedman and Cheung expected disaster; about three years later Cheung publicly admitted he was wrong. Inflation of over 20 per cent fell to zero in three years, the black-market rate converged on the official rate within about five years, and by 2003 there was upward pressure, which Cheung had predicted in 2002 and 2003 articles.",
+  "constraint": "Inflation had come from power-based lending by senior cadres' children, which Zhu stamped out after taking over the central bank in July 1993; money growth was controlled (for a time tied to foreign-exchange inflows at the fixed rate); and reforms (leaving the market free, a uniform value-added tax from 1994 fostering county competition, free movement of labour, sale of state firms with their land after land prices rose from 2000, WTO entry) all helped hold the rate. A very stable dollar under Greenspan also helped.",
+  "conclusion": "Without these adjustments a fixed rate with exchange controls would have been disastrous; Zhu reversed the usual order, adjusting the economy to defend the exchange rate rather than using monetary policy to steer the economy. China no longer has that room for adjustment.",
+  "source": "own",
+  "problem_types": [
+   "money-macro",
+   "institutional-change",
+   "government-regulation"
+  ],
+  "terms_zh": [
+   "固定匯率",
+   "外匯管制",
+   "權力借貸",
+   "縣際競爭"
+  ],
+  "pages": [
+   {
+    "vol": 5,
+    "from": 158,
+    "to": 160
+   },
+   {
+    "vol": 5,
+    "from": 166,
+    "to": 166
+   }
+  ],
+  "anchor_terms": [
+   "朱鎔基",
+   "八點二七",
+   "高幹子弟"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "5.3-22",
+  "chapter": "5.3",
+  "checked": true,
+  "name_zh": "金融風暴後的債券孳息率",
+  "name_en": "US bond yields and Fed policy after 2008",
+  "kind": "observed",
+  "place_time": "United States, 2008 to June 2016",
+  "phenomenon": "The Fed loosened money for six years. In 2014 the 30-year bond yield rose to 3.5 per cent and Cheung expected inflation to pick up, misleading some friends; by June 2016 it was back to 2.5 per cent, implying near-zero expected inflation over thirty years. In 2015, with implied expected inflation about 1 per cent, the Fed began raising rates, although by Friedman's rule of 2 to 5 per cent inflation it might have waited until yields reached about 5 per cent.",
+  "constraint": "No clear criterion for when monetary authorities should tighten.",
+  "conclusion": "Top experts differ so widely on monetary control that no principle can be seen, which he says economic science should not accept.",
+  "source": "own",
+  "problem_types": [
+   "money-macro",
+   "method-testing"
+  ],
+  "terms_zh": [
+   "孳息率",
+   "通脹預期",
+   "聯儲"
+  ],
+  "pages": [
+   {
+    "vol": 5,
+    "from": 161,
+    "to": 162
+   }
+  ],
+  "anchor_terms": [
+   "三十年債券",
+   "伯南克"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "5.3-26",
+  "chapter": "5.3",
+  "checked": true,
+  "name_zh": "以物價指數為錨",
+  "name_en": "Anchoring the currency to a tradable commodity price index",
+  "kind": "stylised",
+  "place_time": "Proposal for China; conceived 2003, preceded by a 1990 exchange with Friedman",
+  "phenomenon": "In 1990 Cheung asked Friedman whether a basket of goods could anchor money; Friedman thought it possible in principle but the cost of storing goods too high. Cheung later saw that the market itself is the warehouse. His design: about thirty non-manufactured goods traded on named futures or large wholesale markets, in fixed quantities weighted roughly to clothing, food, housing and transport; a round sum (e.g. 10,000 yuan) buying the basket set as index 100, computed daily; the central bank varies money quantity and buys or sells foreign currency to hold the index, tolerating a point or two of deviation, holding no stocks; the index raised about 2 to 3 points a year; exchange and interest rates float freely.",
+  "constraint": "The anchor must be a price at which people could actually buy the basket in markets, which an ordinary consumer price index is not; the country must give up using monetary policy to steer the economy.",
+  "conclusion": "If a country gives up monetary policy and issues money purely to assist trade, a near-perfect monetary system is easy to set up. He thinks it has not been adopted because advanced countries have woven monetary policy and central-bank power into their systems; China has not, so could adopt it, and would gain foreign-exchange inflows and wide use of the renminbi as a reserve.",
+  "source": "own",
+  "problem_types": [
+   "money-macro",
+   "institutional-change"
+  ],
+  "terms_zh": [
+   "物價指數",
+   "下錨",
+   "一籃子",
+   "期市"
+  ],
+  "pages": [
+   {
+    "vol": 5,
+    "from": 165,
+    "to": 168
+   }
+  ],
+  "anchor_terms": [
+   "一籃子",
+   "期市",
+   "物價指數"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "5.4-02",
+  "chapter": "5.4",
+  "checked": false,
+  "name_zh": "價格分歧與需求彈性的解釋",
+  "name_en": "Price discrimination and the elasticity explanation",
+  "kind": "observed",
+  "place_time": "",
+  "phenomenon": "Different prices are charged in different markets or shops, which he calls price discrimination (價格分歧). The traditional account says the sellers face different demand elasticities.",
+  "constraint": "Whether the seller has idle resources, and whether there are information costs (訊息費用): without either, he says, price discrimination does not appear. On p. 189 he adds that his inference on this brought in transaction or institution costs (制度費用).",
+  "conclusion": "The elasticity account is logically sound but explains nothing, and elasticity cannot be measured anyway. Bringing in the presence or change of these constraints predicts when price discrimination appears and when it does not; he offers it as the first example that one cannot explain a phenomenon without knowing what it is.",
+  "source": "own",
+  "problem_types": [
+   "price-discrimination",
+   "information-cost",
+   "method-testing"
+  ],
+  "terms_zh": [
+   "價格分歧",
+   "需求彈性係數",
+   "訊息費用",
+   "局限轉變"
+  ],
+  "pages": [
+   {
+    "vol": 5,
+    "from": 180,
+    "to": 180
+   },
+   {
+    "vol": 5,
+    "from": 189,
+    "to": 189
+   }
+  ],
+  "anchor_terms": [
+   "價格分歧",
+   "彈性係數"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "5.6-05",
+  "chapter": "5.6",
+  "checked": true,
+  "name_zh": "翡翠玉石與文物的訊息費用考查",
+  "name_en": "Information costs in jade, tianhuang stone and antiquities",
+  "kind": "investigation",
+  "place_time": "Hong Kong jade market from 1975; later Shoushan tianhuang stone, art collections, and Chinese excavated antiquities from the mid-1980s",
+  "phenomenon": "In 1975 he told Barzel he would study the Hong Kong jade market on a long holiday, examining information costs (訊息費用) through the physical features of the goods themselves. He then moved to tianhuang stone, art collections and excavated antiquities, all goods with very high information costs.",
+  "constraint": "The very high cost of information about the quality of these goods, studied through the goods' own physical characteristics.",
+  "conclusion": "He rejected the then-prevailing approaches that analyse information costs by price variance or by information asymmetry between parties, and chose to start from goods whose information costs are extremely high. The chapter reports no economic finding; it says that after more than ten years of this he became a self-taught authenticator of Chinese antiquities and art with his own methods.",
+  "source": "own",
+  "problem_types": [
+   "information-cost",
+   "method-testing"
+  ],
+  "terms_zh": [
+   "訊息費用",
+   "翡翠",
+   "田黃石",
+   "出土文物"
+  ],
+  "pages": [
+   {
+    "vol": 5,
+    "from": 242,
+    "to": 243
+   }
+  ],
+  "anchor_terms": [
+   "翡翠",
+   "田黃石",
+   "訊息費用"
+  ],
+  "uncertain": "p. 243 falls under the index's 參考文獻 heading but its first half is body text of section 21."
+ }
+]

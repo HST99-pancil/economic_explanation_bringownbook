@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "ok", "reason": ""},
+    {"index": 1, "verdict": "ok", "reason": ""},
+    {"index": 2, "verdict": "fix", "reason": "constraint adds a claim the page does not make (that departmental use is otherwise hard to monitor); the third explanation is given as possibly the most important, not flatly the most important",
+     "fixed": {
+       "constraint": "The rent on overhead cost is set by the market and the owner must accept it, but it gives less clear information than direct cost does, and clear costs help business decisions.",
+       "conclusion": "He offers three explanations, which he thinks work together: at year-end bonus time each department's contribution is judged against what it spent on materials, which restrains and polices waste; separate accounts add information on how each department should adjust when the organisation expands or cuts spending; and, possibly the most important, transfer pricing lets the owner see what he would do if overhead were direct cost, so it amounts to a hypothetical direct cost."
+     }},
+    {"index": 3, "verdict": "ok", "reason": ""},
+    {"index": 4, "verdict": "ok", "reason": ""},
+    {"index": 5, "verdict": "ok", "reason": ""},
+    {"index": 6, "verdict": "ok", "reason": ""},
+    {"index": 7, "verdict": "ok", "reason": ""},
+    {"index": 8, "verdict": "fix", "reason": "the page does not say most snacks sell above marginal cost; it says only that one is the marginal product and speaks of the others priced above marginal cost",
+     "fixed": {
+       "phenomenon": "A price-searching snack shop makes several different snacks; one of them, the 'marginal product' (邊際產品), sells at a price equal to marginal cost while the others sell above it."
+     }},
+    {"index": 9, "verdict": "ok", "reason": ""},
+    {"index": 10, "verdict": "ok", "reason": ""},
+    {"index": 11, "verdict": "ok", "reason": ""},
+    {"index": 12, "verdict": "ok", "reason": ""},
+    {"index": 13, "verdict": "ok", "reason": ""},
+    {"index": 14, "verdict": "ok", "reason": ""},
+    {"index": 15, "verdict": "ok", "reason": ""}
+  ],
+  "missed": []
+}

@@ -1,0 +1,11 @@
+{
+  "_note": "Only for Claude Science: the version id of each data file once you have saved your own built files as private artifacts of your project. Leave empty when the files are on the local disk.",
+  "cheung17_pages.parquet": "",
+  "cheung17_sections.parquet": "",
+  "cheung17_cases.json": "",
+  "cheung17_glossary.json": "",
+  "cheung17_crosswalk.json": "",
+  "cheung17_moves.json": "",
+  "li16_paragraphs.parquet": "",
+  "li16_sections.parquet": ""
+}

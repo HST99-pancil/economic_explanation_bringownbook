@@ -1,0 +1,1028 @@
+{
+ "grades": [
+  {
+   "code": "SELF",
+   "item": "position cheung",
+   "grade": "ok",
+   "finding": "Fair: arbitrary postulate, three readings (Smith, Dawkins, neoclassical), chosen because constraints and transaction costs enter easily (p.82-83), no exceptions (p.89-90)."
+  },
+  {
+   "code": "SELF",
+   "item": "position aa",
+   "grade": "ok",
+   "finding": "Fair: ch01.s03.p01 defines self-interest broadly and denies pure selfishness; ch03.s07 gives the three principles and the 'observations' taken as true."
+  },
+  {
+   "code": "SELF",
+   "item": "position li",
+   "grade": "ok",
+   "finding": "Fair: L03.S1.P01 equates selfishness, rationality and economic man; L03.S3.P06 attacks bounded rationality and behavioural economics as 'sometimes selfish' economics."
+  },
+  {
+   "code": "SELF",
+   "item": "agreement 1",
+   "grade": "minor",
+   "finding": "Both say it (A&A ch02.s15.p01, ch03.s06.s01.p01), but Cheung states the individual as the first postulate on p.85, with collective choice as an aggregate on p.86; add p.85."
+  },
+  {
+   "code": "SELF",
+   "item": "agreement 2",
+   "grade": "ok",
+   "finding": "Cheung quotes Smith's butcher, brewer and baker (p.78) and strips 自私 of value judgment (p.91); A&A quote the same passage (ch01.s03.p04) and deny pure selfishness (p01-02)."
+  },
+  {
+   "code": "SELF",
+   "item": "agreement 3",
+   "grade": "minor",
+   "finding": "Both derive giving from the self-interest premise (Cheung p.84, 89; A&A ch03.s07.s03.s03.p01), but 'same framework as market conduct' misleads because A&A say charity begins outside the market."
+  },
+  {
+   "code": "SELF",
+   "item": "agreement 4",
+   "grade": "minor",
+   "finding": "The behaviour-not-thought half holds (Cheung p.88; A&A ch05.s05.p01), but the survival half pairs two unrelated points (Alchian 1950 used for market phenomena vs. honesty as a market survival trait); trimmed."
+  },
+  {
+   "code": "SELF",
+   "item": "difference 1",
+   "grade": "ok",
+   "finding": "Cheung: truth of the postulate irrelevant, no exceptions (p.83, 88, 90); A&A take their 'observations' to be true (ch03.s07.s03.p03) and call preference regularities identified (ch03.s06.s01.p03); real contrast, method is a fair kind."
+  },
+  {
+   "code": "SELF",
+   "item": "difference 2",
+   "grade": "ok",
+   "finding": "A&A define self-interest to include wanting resources to help others (ch01.s03.p01, ch03.s07.s03.s03.p01); Cheung warns that calling all acts selfish is tautology and requires a cost/benefit change (p.88-89)."
+  },
+  {
+   "code": "SELF",
+   "item": "difference 3",
+   "grade": "ok",
+   "finding": "Cheung p.138 says the self-interest postulate is contained in the law of demand and the utility theorems are redundant; A&A build choice on three preference principles (ch03.s06.s01.p03, ch03.s07); real method contrast."
+  },
+  {
+   "code": "SELF",
+   "item": "difference 4",
+   "grade": "ok",
+   "finding": "Cheung develops Smith, Darwin, Dawkins and Hirshleifer and the problem of mass killing (p.77-82); A&A only quote Smith (ch01.s03.p03-04); acceptable as emphasis."
+  },
+  {
+   "code": "METHOD",
+   "item": "position cheung",
+   "grade": "ok",
+   "finding": "Fair: refutability (p.56), five untestable forms (p.56, 59-64), realistic test conditions (p.67-68), written against a Chinese tradition short on testing (p.69), 'cannot see, cannot test' (p.72-73)."
+  },
+  {
+   "code": "METHOD",
+   "item": "position aa",
+   "grade": "ok",
+   "finding": "Fair: method sits in short sections of ch.2 (s07 theory, s08 positive, s09 'may' statements, s13 usefulness over truth)."
+  },
+  {
+   "code": "METHOD",
+   "item": "position li",
+   "grade": "ok",
+   "finding": "Fair: L02.S1 restates Cheung's refutability and contrapositive test with own examples (Venus phases, P09); L05.S4.P01-02 argues welfare economics should be discarded."
+  },
+  {
+   "code": "METHOD",
+   "item": "agreement 1",
+   "grade": "ok",
+   "finding": "Cheung p.56 (theory judged by explanatory use, not right or wrong) and p.66-67 (abstraction and simplification acceptable); A&A ch02.s13.p01-02 (ask if useful, not true; maps) and ch05.s01.p03 (simplicity a virtue)."
+  },
+  {
+   "code": "METHOD",
+   "item": "agreement 2",
+   "grade": "ok",
+   "finding": "Cheung's idiots building petrol stations by the road (p.58) and A&A's rocks obeying physics without knowing it (ch05.s05.p01) make the same point."
+  },
+  {
+   "code": "METHOD",
+   "item": "agreement 3",
+   "grade": "minor",
+   "finding": "Both reject unrestricted or 'may' predictions (p.64; ch02.s09.p01), but the shared price-control example is not common ground: Cheung uses it to show the textbook's open list of non-price criteria is unrestricted, while A&A offer it as a model useful prediction; reworded."
+  },
+  {
+   "code": "METHOD",
+   "item": "agreement 4",
+   "grade": "ok",
+   "finding": "Cheung p.45-46 (economists are human and mix values into conclusions) and A&A ch02.s08.p01, ch02.s12.p01 (positive not normative; many economists eat the forbidden fruit)."
+  },
+  {
+   "code": "METHOD",
+   "item": "difference 1",
+   "grade": "ok",
+   "finding": "Cheung's full apparatus (p.52-64) against A&A's few paragraphs (ch02.s07, s09); emphasis is the right kind."
+  },
+  {
+   "code": "METHOD",
+   "item": "difference 2",
+   "grade": "minor",
+   "finding": "Citations hold (p.56, 72; ch02.s06.s02.p03 'proven'), but the contrast is overstated: Cheung himself calls an unrefuted implication confirmed (p.56) and A&A grant every theory is wrong in some respects (ch02.s13.p02); reworded as mainly wording."
+  },
+  {
+   "code": "METHOD",
+   "item": "difference 3",
+   "grade": "ok",
+   "finding": "A&A put useful statements as raised or lowered probabilities (ch02.s09.p02); Cheung frames implications as A implies B from a constraint change (p.57, 71); a real method contrast."
+  },
+  {
+   "code": "COST",
+   "item": "position cheung",
+   "grade": "ok",
+   "finding": "Fair: highest forgone option with 'opportunity' redundant (p.116), historical cost not cost (p.118-119), short/long run dropped and Alchian's rate/volume adopted (p.152, 157-160)."
+  },
+  {
+   "code": "COST",
+   "item": "position aa",
+   "grade": "ok",
+   "finding": "Fair: ch03.s01.p01 definition, ch03.s03 list of confusions incl. sunk cost and depreciation, ch07 marginal tables, ch14.s10 rate vs volume, ch16.s14-16 short/long run thresholds."
+  },
+  {
+   "code": "COST",
+   "item": "position li",
+   "grade": "minor",
+   "finding": "The two 'extensions' are elaborations: Cheung already adds forgone options together when one alone does not secure the choice (p.116) and blames lack of information for reliance on historical cost (p.119); reworded."
+  },
+  {
+   "code": "COST",
+   "item": "agreement 1",
+   "grade": "ok",
+   "finding": "Cheung p.116 (highest-valued option necessarily forsaken; 'opportunity' redundant) and A&A ch03.s01.p01, ch03.s03.s02.p02 say the same."
+  },
+  {
+   "code": "COST",
+   "item": "agreement 2",
+   "grade": "ok",
+   "finding": "Cheung p.118-119 (pool and computers: bygones, today's resale price matters) and A&A ch03.s03.s07.p02, ch16.s01.p01, ch17.s06.p02 (sunk cost irrelevant; taxi need not cover purchase price)."
+  },
+  {
+   "code": "COST",
+   "item": "agreement 3",
+   "grade": "ok",
+   "finding": "Cheung's badly cut hair lowers the value of the haircut, not its cost (p.117); A&A's sore arm and eyestrain are features of the act, not its cost (ch03.s03.s01.p01)."
+  },
+  {
+   "code": "COST",
+   "item": "agreement 4",
+   "grade": "ok",
+   "finding": "Cheung p.158-160 sets out Alchian's two propositions; A&A ch14.s10.p03-05 state the same rate/volume relations."
+  },
+  {
+   "code": "COST",
+   "item": "difference 1",
+   "grade": "ok",
+   "finding": "A&A give reserve equipment and diminishing returns (ch14.s17.p01); Cheung keeps diminishing returns and costlier methods and adds transaction costs and repeated set-up and trial runs (p.159-160)."
+  },
+  {
+   "code": "COST",
+   "item": "difference 2",
+   "grade": "ok",
+   "finding": "A&A teach marginal reasoning with chair and token tables (ch07.s02.p01, ch07.s06.s01.p05); Cheung's cost section argues by film, haircut, pool and lens cases (p.116-119)."
+  },
+  {
+   "code": "COST",
+   "item": "difference 3",
+   "grade": "minor",
+   "finding": "Both cited points are real, but they are not a contrast: Cheung's lens story (p.119) is an instance of the very error A&A warn against (ch03.s03.s06.p02); reframed as same view with different development."
+  },
+  {
+   "code": "COST",
+   "item": "difference 4",
+   "grade": "ok",
+   "finding": "Cheung drops short/long run with Alchian (p.152, 157); A&A keep the labels as shorthand grounded in the cost of faster adjustment (ch08.s05.s01.p02, ch16.s14.p01, ch16.s16.p01); terminology fits, though the overhead point belongs to p.161 ff. rather than p.157."
+  },
+  {
+   "code": "RENT",
+   "item": "position cheung",
+   "grade": "ok",
+   "finding": "Fair: rent as income seen from an unchanging supply behaviour (p.124-125), also a cost via sale of the business (p.125, 130-131), one word for all rents (p.125), profit as undiscountable windfall with no theory (p.132-136)."
+  },
+  {
+   "code": "RENT",
+   "item": "position aa",
+   "grade": "ok",
+   "finding": "Fair: rent over current maintenance cost (ch10.s11.p01), pure vs quasi-rent (ch10.s12.p01), profit capitalised into cost (ch16.s21), and profit given a role (ch18.s01)."
+  },
+  {
+   "code": "RENT",
+   "item": "position li",
+   "grade": "ok",
+   "finding": "Fair: L12.S1.P04 renames 'economic profit' as 租值 and keeps 盈利 for the unexpected; L12.S5.P03 gives the three formulas."
+  },
+  {
+   "code": "RENT",
+   "item": "agreement 1",
+   "grade": "ok",
+   "finding": "Cheung p.125 (rent: income whose change leaves supply unchanged) and p.129 (Elvis); A&A ch10.s12.p02 (Tiger Woods) and ch17.s07.p02 (engineer's $20,000 quasi-rent); though Cheung adds that from the individual's angle Elvis's income is all cost."
+  },
+  {
+   "code": "RENT",
+   "item": "agreement 2",
+   "grade": "ok",
+   "finding": "Cheung p.132 (profit is income unexpectedly above interest cost) and p.134 (windfall); A&A ch32.s03.p01 and p04 (wealth growth beyond savings plus interest is unforeseen); p03 would fit better than p04."
+  },
+  {
+   "code": "RENT",
+   "item": "agreement 3",
+   "grade": "ok",
+   "finding": "Cheung p.132-133 (patent income, business vision and good management earn rent, not profit); A&A ch16.s21.p03 and ch16.s22.p01 (competition for the patent, manager or vintner turns profit into cost)."
+  },
+  {
+   "code": "RENT",
+   "item": "agreement 4",
+   "grade": "ok",
+   "finding": "Cheung p.131-132 (monopoly rent, no profit from monopoly) and A&A ch16.s23.p04 (contrived-monopoly rents; a monopolist gets rich but not from profits)."
+  },
+  {
+   "code": "RENT",
+   "item": "difference 1",
+   "grade": "ok",
+   "finding": "A&A give profit a role (ch18.s01.p02, p04; ch16.s19.p04 survival; ch32.s03.p04 foresight) while Cheung says a windfall cannot be sought, superior judgement earns rent, and profit explains nothing (p.133-136); substance is right."
+  },
+  {
+   "code": "RENT",
+   "item": "difference 2",
+   "grade": "ok",
+   "finding": "A&A keep economic rent and quasi-rent apart by future supply (ch10.s12.p01, box p11-12); Cheung notes quasi-rent was later called economic rent and uses 租值 for all (p.125, 128)."
+  },
+  {
+   "code": "RENT",
+   "item": "difference 3",
+   "grade": "ok",
+   "finding": "A&A define rent as an excess over current cost (ch10.s11.p01) and show profit turned into cost by capitalisation (ch16.s21.p04); Cheung insists rent is itself a cost via the sale option (p.130-131); emphasis is a fair kind."
+  },
+  {
+   "code": "RENT",
+   "item": "difference 4",
+   "grade": "ok",
+   "finding": "Cheung's history of thought and anecdotes (p.126-127, 130) against A&A's $10,000/$15,000 machine table (ch16.s23.box01.s01.p03-04)."
+  },
+  {
+   "code": "COASE",
+   "item": "position cheung",
+   "grade": "ok",
+   "finding": "Fair: three versions (p.52-56) with the 1959 one renamed 科斯條件 (p.56), zero transaction cost a serious error and markets cut rent dissipation (p.58-59), externality theory as endless classification (p.78-82), bee myth (p.84-85)."
+  },
+  {
+   "code": "COASE",
+   "item": "position aa",
+   "grade": "ok",
+   "finding": "Fair: three-part private property (ch02.s02.p01), unattributed view-blocking invariance case (ch13.p03-05, s02.p01), pollution rights trade (ch13.s02.s02.p06), externality kept as a concept (ch03.s04.p01)."
+  },
+  {
+   "code": "COASE",
+   "item": "position li",
+   "grade": "ok",
+   "finding": "Fair: L23.S1.P03 makes Coase 1959 the first version (Cheung's third), L23.S3.P16-17 the zero-transaction-cost contradiction and constant-cost repair, L24.S3.P01 three contractual causes of apparent externalities."
+  },
+  {
+   "code": "COASE",
+   "item": "agreement 1",
+   "grade": "ok",
+   "finding": "Cheung vol.1 p.101-102 (property rights are the rules of the game of competition; credits Coase and Alchian) and A&A ch02.s01.p03-04 (rights are the rules; behaviour unintelligible without knowing them)."
+  },
+  {
+   "code": "COASE",
+   "item": "agreement 2",
+   "grade": "ok",
+   "finding": "Cheung p.53-54 (fence in the same place whoever is liable; assignment decides who is richer) and A&A ch13.p03, ch13.s02.p01 (coin toss decides who is richer, not whether the building goes up)."
+  },
+  {
+   "code": "COASE",
+   "item": "agreement 3",
+   "grade": "ok",
+   "finding": "Cheung p.77 (Coase showed technological externalities come from undelineated rights) and A&A ch13.p02 ('market failures' reflect absent private property), ch03.s04.s01.p01 (pollution as use of a nonowned resource)."
+  },
+  {
+   "code": "COASE",
+   "item": "agreement 4",
+   "grade": "ok",
+   "finding": "Cheung p.81-82 (custom, etiquette and gifts as substitutes for priced markets) and A&A ch03.s04.p05, ch13.s09.p03 (etiquette, custom and ostracism help internalize effects)."
+  },
+  {
+   "code": "COASE",
+   "item": "difference 1",
+   "grade": "ok",
+   "finding": "A&A use externality with physical/pecuniary classes (ch03.s04.p01, s03.p01) and note compulsory schooling (ch13.s09.p04), exactly the classification Cheung derides (p.77-78, 80) and denies as grounds for intervention (p.82); substance fits (a concept one rejects, the other uses)."
+  },
+  {
+   "code": "COASE",
+   "item": "difference 2",
+   "grade": "ok",
+   "finding": "A&A state invariance with no word on transaction costs at ch13.p03 and note that negotiating with a whole population is too costly, after which governments took over (ch13.s02.p02); Cheung makes zero transaction cost the central error (p.58-59); emphasis is fair since A&A never assume zero cost explicitly."
+  },
+  {
+   "code": "COASE",
+   "item": "difference 3",
+   "grade": "ok",
+   "finding": "A&A's constructed view and Clarkson/Martin cases (ch13.p04, s02.s02.p06) against Cheung's account of Coase's history (p.52) and his 1972 Washington fieldwork (p.85)."
+  },
+  {
+   "code": "INFO",
+   "item": "position cheung",
+   "grade": "ok",
+   "finding": "Fair: goods-centred rather than person-centred (p.252-253), jade concealment and experts (p.264-268), lemons as a new Gresham's law with the conclusion reversed (p.253-255), haggling from information cost plus idle staff (p.280-282)."
+  },
+  {
+   "code": "INFO",
+   "item": "position aa",
+   "grade": "ok",
+   "finding": "Fair: brand names, reputation, RPM hostage and De Beers sights (ch24.s10, ch25.s01-s15), adverse selection confined to insurance (ch34.s03.s04)."
+  },
+  {
+   "code": "INFO",
+   "item": "position li",
+   "grade": "ok",
+   "finding": "Fair: L17.S7.P05-06 rejects lemons with Beijing luxury used cars; L17.S5.P01 replaces risk by information cost; L17.S7.P02-04 uses adverse selection and moral hazard as categories."
+  },
+  {
+   "code": "INFO",
+   "item": "agreement 1",
+   "grade": "ok",
+   "finding": "Cheung p.284-285 (brand is a costly quality guarantee) and A&A ch25.s01.p01, ch25.s02.p01 (brand cuts buyers' evaluation costs; maintaining it is costly)."
+  },
+  {
+   "code": "INFO",
+   "item": "agreement 2",
+   "grade": "ok",
+   "finding": "Cheung p.255, 266 (experts, dealers' checks and warranties; competition lowers information costs) and A&A ch25.s06.p01-02 (advertising cuts search costs; information is costly to obtain and to provide)."
+  },
+  {
+   "code": "INFO",
+   "item": "agreement 3",
+   "grade": "minor",
+   "finding": "Both describe sorting arrangements (p.255; ch34.s03.s04.p02-03), but the framing hides that A&A accept the adverse-selection mechanism that Cheung's reversed lemons argument denies; reworded to keep the shared response and flag the split."
+  },
+  {
+   "code": "INFO",
+   "item": "difference 1",
+   "grade": "ok",
+   "finding": "A&A explain RPM by free riding on demonstrations plus a cheating penalty (ch24.s10.p05-09); Cheung rejects that (Telser's) account with Hong Kong watches and gives bargaining costs (p.282); substance and the caveat on Alchian's own view are right."
+  },
+  {
+   "code": "INFO",
+   "item": "difference 2",
+   "grade": "ok",
+   "finding": "A&A make one announced price a feature of competition and cheaper than itemizing clerk time (ch25.s14.p01-02); Cheung says the no-haggle shop goes first where staff idle and information is costly, one price holding when trade is brisk, the owner absent or a brand at stake (p.280-281, 285); a real contrast, fairly hedged."
+  },
+  {
+   "code": "INFO",
+   "item": "difference 3",
+   "grade": "minor",
+   "finding": "Citations hold (p.252-253, 256; ch34.s03.s04.p01-02), but the kind is substance, not method: A&A assert adverse selection in all exchanges while Cheung reverses the lemons conclusion (p.254-255)."
+  },
+  {
+   "code": "INFO",
+   "item": "difference 4",
+   "grade": "ok",
+   "finding": "A&A stress De Beers' take-the-whole-box sights to save inspection (ch25.s15.box01.p03-04); Cheung stresses concealment by jade sellers and buyers raising information costs and calling forth experts (p.264, 267-268); emphasis fits."
+  },
+  {
+   "code": "MONEY",
+   "item": "position cheung",
+   "grade": "ok",
+   "finding": "Fair: money exists to assist trade and needs stable value (p.154, 160, 164), four systems plus his commodity-index anchor (p.154-167), quantity theory failing because money cannot be counted (p.163-164)."
+  },
+  {
+   "code": "MONEY",
+   "item": "position aa",
+   "grade": "ok",
+   "finding": "Fair: stable standard of value lets prices signal (ch42.s01), monetary cause (ch42.s04), easy hidden tax via central banks (ch42.s05.p01); no alternative regimes discussed."
+  },
+  {
+   "code": "MONEY",
+   "item": "position li",
+   "grade": "ok",
+   "finding": "Fair: L19.S6.P15-16 defends a single central issuer on transaction-cost grounds; L19.S14.P02 restates Cheung's basket anchor as not price control."
+  },
+  {
+   "code": "MONEY",
+   "item": "agreement 1",
+   "grade": "ok",
+   "finding": "Cheung p.154, 160 (money assists trade, so its value must be stable) and A&A ch42.s01.p01, p05, ch42.s04.p07 (stable money lets prices signal; instability misallocates)."
+  },
+  {
+   "code": "MONEY",
+   "item": "agreement 2",
+   "grade": "ok",
+   "finding": "Cheung p.164 (governments know raising money quantity is an indirect tax) and A&A ch42.s02.p11, ch42.s05.p01 (an easy, undebated tax via central banks)."
+  },
+  {
+   "code": "MONEY",
+   "item": "agreement 3",
+   "grade": "minor",
+   "finding": "Both tie interest rates to expected inflation (vol.2 p.31; ch42.s04.p06), but the lender/borrower corollary is only A&A's (ch42.s11.p03); Cheung's p.31 does not discuss redistribution; reworded."
+  },
+  {
+   "code": "MONEY",
+   "item": "difference 1",
+   "grade": "ok",
+   "finding": "A&A: every persisting inflation comes from money outgrowing output (ch42.s04.p01, s11.p02); Cheung: quantity-theory forecasts now often fail because money can no longer be counted (p.163-164); a real disagreement on the theory's reliability."
+  },
+  {
+   "code": "MONEY",
+   "item": "difference 2",
+   "grade": "ok",
+   "finding": "A&A trace money growth to an easy tax levied through central banks (ch42.s05.p01-02); Cheung notes the tax (p.164) but stresses one instrument asked to do two jobs and proposes the index anchor (p.160, 164-166)."
+  },
+  {
+   "code": "MONEY",
+   "item": "difference 3",
+   "grade": "ok",
+   "finding": "A&A define inflation as a persisting rise in the money price of a basket (ch42.s02.p02, s11.p01); Cheung defines it as the market's expectation that money will lose value (vol.2 p.31)."
+  },
+  {
+   "code": "MONEY",
+   "item": "difference 4",
+   "grade": "ok",
+   "finding": "A&A's overnight doubling of money (ch42.s05.s01.p01-02) against Cheung's Kuomintang currencies and talks with Friedman (p.155, 163)."
+  },
+  {
+   "code": "FIRM",
+   "item": "position cheung",
+   "grade": "ok",
+   "finding": "Fair: contract substitution rather than firm for market (p.192-193), with Coase on unknown prices and against Alchian-Demsetz on shirking (p.190-192), Knight's residual rejected (p.188-189), 公司無界 (p.202-204)."
+  },
+  {
+   "code": "FIRM",
+   "item": "position aa",
+   "grade": "ok",
+   "finding": "Fair: inseparable team output, moral hazard and a risk-taking boss who guarantees pay (ch22.s04.p03, p05), ownership of firm-specific resources (ch23.s03.p01, p09), corporation chapters."
+  },
+  {
+   "code": "FIRM",
+   "item": "position li",
+   "grade": "ok",
+   "finding": "Fair: L14.S2.P04 rejects team production because market chains also organise cooperation; L14.S4.P04 restates Cheung's contract-for-contract substitution."
+  },
+  {
+   "code": "FIRM",
+   "item": "agreement 1",
+   "grade": "ok",
+   "finding": "Cheung p.202-203 (no definition separates one firm from another) and A&A ch23.s08.s09.p01 (a firm's boundary is its set of contractual relations, customers included), ch23.s03.p01 (the firm literally cannot be owned)."
+  },
+  {
+   "code": "FIRM",
+   "item": "agreement 2",
+   "grade": "ok",
+   "finding": "Cheung p.190-191 (time wages imply monitoring; he never denied shirking) and A&A ch22.s05.s08.p04 (day-paid crew relax), ch23.s07.p02 (monitoring deters shirking)."
+  },
+  {
+   "code": "FIRM",
+   "item": "agreement 3",
+   "grade": "ok",
+   "finding": "Cheung vol.4 p.166-167 (putting-out displaced when textile machines grew too large for households) and A&A ch22.s02.p02 (steam-powered equipment too large for workers to own)."
+  },
+  {
+   "code": "FIRM",
+   "item": "difference 1",
+   "grade": "ok",
+   "finding": "A&A ground the monitoring boss in shirking and moral hazard (ch22.s04.p03, p05; ch23.s05.p01); Cheung rejects the Alchian-Demsetz shirking basis as unobservable and says unknown prices cause shirking (vol.4 p.31, 190-192)."
+  },
+  {
+   "code": "FIRM",
+   "item": "difference 2",
+   "grade": "ok",
+   "finding": "A&A's boss guarantees others' pay and bears value changes, shareholders last in line (ch22.s04.p05, ch23.s03.p05, ch28.s01.p02), which is the Knightian residual account Cheung rejects because share and equity contracts leave no residual (p.188-189); hedged fairly."
+  },
+  {
+   "code": "FIRM",
+   "item": "difference 3",
+   "grade": "ok",
+   "finding": "A&A's refinery tied to one pipeline and owned firm-specific resources (ch22.s05.s07.p07-08, ch23.s03.p09); Cheung calls hold-up unobservable and says the 1978 oil examples were contrary to fact: tankers owned, pipelines rented, swapped or built to lease (vol.4 p.32-33); target correctly identified as the article."
+  },
+  {
+   "code": "FIRM",
+   "item": "difference 4",
+   "grade": "ok",
+   "finding": "A&A give chapters to the corporation and control (ch27-28); Cheung dismisses registration, tax and finance as irrelevant to the economic firm (p.203); emphasis fits."
+  }
+ ],
+ "fixes": [
+  {
+   "code": "SELF",
+   "fixed": {
+    "agreements": [
+     {
+      "point": "The individual is the unit of analysis: firms, unions and governments do not choose, the people in them do.",
+      "cheung": [
+       {
+        "vol": 1,
+        "page": 85
+       },
+       {
+        "vol": 1,
+        "page": 86
+       }
+      ],
+      "aa": [
+       "ch03.s06.s01.p01",
+       "ch02.s15.p01"
+      ]
+     },
+     {
+      "point": "Self-interest in economics is not a moral charge and is compatible with serving others; both cite Smith's butcher, brewer and baker to show exchange for one's own gain benefits others.",
+      "cheung": [
+       {
+        "vol": 1,
+        "page": 78
+       },
+       {
+        "vol": 1,
+        "page": 91
+       }
+      ],
+      "aa": [
+       "ch01.s03.p01",
+       "ch01.s03.p02",
+       "ch01.s03.p04"
+      ]
+     },
+     {
+      "point": "Charity is explained from the same self-interest premise as other conduct rather than treated as a breach of it (though Alchian and Allen add that the market is not where charity is to be expected).",
+      "cheung": [
+       {
+        "vol": 1,
+        "page": 84
+       },
+       {
+        "vol": 1,
+        "page": 89
+       }
+      ],
+      "aa": [
+       "ch03.s07.s03.s03.p01"
+      ]
+     },
+     {
+      "point": "The theory is about behaviour, not about what people think or truly are: Cheung says the truth about human nature does not matter, only what is assumed, and Alchian and Allen say demand theory assumes actions, not thought processes.",
+      "cheung": [
+       {
+        "vol": 1,
+        "page": 88
+       },
+       {
+        "vol": 1,
+        "page": 90
+       }
+      ],
+      "aa": [
+       "ch05.s05.p01"
+      ]
+     }
+    ]
+   },
+   "why": "Agreement 1: add p.85 where the individual is stated as the first postulate. Agreement 3: A&A place charity outside the market, so reword. Agreement 4: drop the fused survival half (Alchian 1950 on market phenomena vs. honesty as a survival trait are different points)."
+  },
+  {
+   "code": "METHOD",
+   "fixed": {
+    "agreements": [
+     {
+      "point": "A theory is not to be judged as true or false in itself but by whether its implications serve to explain or predict; abstraction and simplification do not by themselves weaken a theory.",
+      "cheung": [
+       {
+        "vol": 1,
+        "page": 56
+       },
+       {
+        "vol": 1,
+        "page": 66
+       },
+       {
+        "vol": 1,
+        "page": 67
+       }
+      ],
+      "aa": [
+       "ch02.s13.p01",
+       "ch02.s13.p02",
+       "ch05.s01.p03"
+      ]
+     },
+     {
+      "point": "Theory need not describe what goes on in people's heads: behaviour can conform to the theory's implications without the actors knowing it (Cheung's idiots who survive by building petrol stations beside roads; Alchian and Allen's rocks that obey physics).",
+      "cheung": [
+       {
+        "vol": 1,
+        "page": 58
+       }
+      ],
+      "aa": [
+       "ch05.s05.p01"
+      ]
+     },
+     {
+      "point": "A prediction that permits any outcome is empty and cannot be refuted (Cheung's 'unrestricted' implications, Alchian and Allen's 'may, might, could' statements). Both reach for price control to illustrate, but differently: Cheung to show that an open list of non-price criteria (queues, connections, force) is unrestricted, Alchian and Allen to show a useful statement that controls raise the probability of shortage and discrimination.",
+      "cheung": [
+       {
+        "vol": 1,
+        "page": 64
+       }
+      ],
+      "aa": [
+       "ch02.s09.p01",
+       "ch02.s09.p02"
+      ]
+     },
+     {
+      "point": "Analysis must be kept apart from the economist's own values; economists are human and often let preference pass as science.",
+      "cheung": [
+       {
+        "vol": 1,
+        "page": 45
+       },
+       {
+        "vol": 1,
+        "page": 46
+       }
+      ],
+      "aa": [
+       "ch02.s08.p01",
+       "ch02.s12.p01"
+      ]
+     }
+    ],
+    "differences": [
+     {
+      "point": "Cheung builds a full apparatus for refutability (tautology, four other untestable forms, modus tollens, the fallacy of denying the antecedent, test conditions that must be realistic), whereas Alchian and Allen give the subject a few paragraphs on deduction, reliability and empty 'may' statements.",
+      "kind": "emphasis",
+      "cheung": [
+       {
+        "vol": 1,
+        "page": 52
+       },
+       {
+        "vol": 1,
+        "page": 57
+       },
+       {
+        "vol": 1,
+        "page": 62
+       },
+       {
+        "vol": 1,
+        "page": 64
+       }
+      ],
+      "aa": [
+       "ch02.s07.p02",
+       "ch02.s09.p01"
+      ]
+     },
+     {
+      "point": "Cheung insists a theory is never established, only exposed to refutation and so far unrefuted, and may fall tomorrow; Alchian and Allen, answering the charge that theory is merely 'theoretical', call economic principles powerful, proven and reliable, though they also grant that every theory is wrong in some respects. The contrast is mainly one of wording and emphasis, since Cheung too calls an unrefuted implication 'confirmed'.",
+      "kind": "emphasis",
+      "cheung": [
+       {
+        "vol": 1,
+        "page": 56
+       },
+       {
+        "vol": 1,
+        "page": 72
+       }
+      ],
+      "aa": [
+       "ch02.s06.s02.p03",
+       "ch02.s13.p01",
+       "ch02.s13.p02"
+      ]
+     },
+     {
+      "point": "Alchian and Allen frame useful predictions as statements about raised or lowered probabilities; Cheung frames them as deterministic implications from a change in constraints (A implies B, tested by not-B implies not-A).",
+      "kind": "method",
+      "cheung": [
+       {
+        "vol": 1,
+        "page": 57
+       },
+       {
+        "vol": 1,
+        "page": 71
+       }
+      ],
+      "aa": [
+       "ch02.s09.p02"
+      ]
+     }
+    ]
+   },
+   "why": "Agreement 3: price control is used for opposite purposes, not shared. Difference 2: overstated; Cheung also calls surviving implications confirmed and A&A concede every theory is wrong somewhere; added ch02.s13.p02."
+  },
+  {
+   "code": "COST",
+   "fixed": {
+    "differences": [
+     {
+      "point": "On why cost rises with faster production, Alchian & Allen cite reserve equipment and diminishing marginal returns; 張五常 accepts those but stresses transaction costs and repeated set-up and trial-run costs as further causes.",
+      "kind": "emphasis",
+      "cheung": [
+       {
+        "vol": 2,
+        "page": 159
+       },
+       {
+        "vol": 2,
+        "page": 160
+       }
+      ],
+      "aa": [
+       "ch14.s17.p01"
+      ]
+     },
+     {
+      "point": "Alchian & Allen teach marginal reasoning through numbered tables of totals, marginals and averages and a token-allocation exercise; 張五常's cost chapter argues through everyday cases (a free film, a haircut, a backyard pool, a camera lens) with no tables.",
+      "kind": "method",
+      "cheung": [
+       {
+        "vol": 2,
+        "page": 116
+       },
+       {
+        "vol": 2,
+        "page": 117
+       },
+       {
+        "vol": 2,
+        "page": 118
+       },
+       {
+        "vol": 2,
+        "page": 119
+       }
+      ],
+      "aa": [
+       "ch07.s02.p01",
+       "ch07.s06.s01.p05"
+      ]
+     },
+     {
+      "point": "Both say a used asset is to be valued at what it could fetch now, not at its purchase price, but they develop the point differently: Alchian and Allen work out depreciation from current value with numbers (a car found to have belonged to a celebrity), while 張五常 tells how he himself underpriced a used camera lens by depreciating from what he paid, and draws the lesson that historical cost misleads only when information is lacking.",
+      "kind": "emphasis",
+      "cheung": [
+       {
+        "vol": 2,
+        "page": 119
+       }
+      ],
+      "aa": [
+       "ch03.s03.s06.p02"
+      ]
+     },
+     {
+      "point": "張五常 drops the labels short run and long run for cost, following Alchian: every input can be adjusted, what matters is the cost of adjusting faster, and after investment the distinction that counts is direct cost versus overhead. Alchian & Allen keep the two labels as a convenient shorthand, but ground them the same way (things are 'fixed' because faster change costs too much; the short run lasts until replacement investment) and use them for separate shutdown and entry thresholds. His target is the Marshallian one-input-variable construction, which Alchian & Allen do not teach.",
+      "kind": "terminology",
+      "cheung": [
+       {
+        "vol": 2,
+        "page": 152
+       },
+       {
+        "vol": 2,
+        "page": 157
+       }
+      ],
+      "aa": [
+       "ch08.s05.s01.p02",
+       "ch16.s14.p01",
+       "ch16.s16.p01"
+      ]
+     }
+    ],
+    "li": {
+     "coverage": "main",
+     "lectures": [
+      "L11"
+     ],
+     "position": "Lecture 11 restates 張五常's concept of cost as the highest forgone income, quoting his maxim that what has been spent is not cost, and works it through simple numbered choice tables. It elaborates two points he states only briefly: when forgone options are added (given up jointly) rather than compared (mutually exclusive), which he touches on p.116, and an information-cost account of why people still reckon with historical cost, which he draws from his camera-lens story (p.119).",
+     "key_claims": [
+      {
+       "claim": "Economic cost is the highest income forgone among the alternatives, unlike the accounting, historical or money-outlay sense used in daily life.",
+       "anchors": [
+        "L11.S1.P03",
+        "L11.S1.P07"
+       ]
+      },
+      {
+       "claim": "Options that are mutually exclusive are compared and only the highest counts, while options that must be given up together are summed, as with a student's tuition plus forgone wages.",
+       "anchors": [
+        "L11.S1.P11"
+       ]
+      },
+      {
+       "claim": "Historical cost is not cost because the past cannot be chosen again, and sunk cost is the same thing under another name; the 2003 SARS mask price rise shows sellers pricing by opportunity cost, not purchase cost.",
+       "anchors": [
+        "L11.S2.P03",
+        "L11.S2.P14"
+       ]
+      },
+      {
+       "claim": "People lean on historical cost because forgone income is costly to learn, so it serves as a rough estimate under high information costs.",
+       "anchors": [
+        "L11.S3.P01"
+       ]
+      }
+     ]
+    }
+   },
+   "why": "Difference 3 was not a contrast (Cheung's lens is an example of the error A&A warn against); reframed. Li's two 'extensions' are elaborations of points Cheung makes on p.116 and p.119."
+  },
+  {
+   "code": "INFO",
+   "fixed": {
+    "agreements": [
+     {
+      "point": "A brand name is a costly-to-maintain guarantee of quality whose value lies in lowering buyers' costs of judging what they buy.",
+      "cheung": [
+       {
+        "vol": 3,
+        "page": 284
+       },
+       {
+        "vol": 3,
+        "page": 285
+       }
+      ],
+      "aa": [
+       "ch25.s01.p01",
+       "ch25.s02.p01"
+      ]
+     },
+     {
+      "point": "Information is costly to get and to supply, and markets respond with arrangements that lower the cost: experts and dealers who inspect and guarantee in 張五常, advertising and brand names in Alchian and Allen.",
+      "cheung": [
+       {
+        "vol": 3,
+        "page": 255
+       },
+       {
+        "vol": 3,
+        "page": 266
+       }
+      ],
+      "aa": [
+       "ch25.s06.p01",
+       "ch25.s06.p02"
+      ]
+     },
+     {
+      "point": "Markets meet costly quality information with sorting arrangements rather than simply collapsing: dealers' checks and warranties keep used cars trading (張五常), and insurers classify risks by observable proxies (Alchian and Allen). The shared ground is the response, not the mechanism: Alchian and Allen accept that without classification adverse selection would undermine insurance, while 張五常 denies that hidden quality drives good used cars out.",
+      "cheung": [
+       {
+        "vol": 3,
+        "page": 255
+       }
+      ],
+      "aa": [
+       "ch34.s03.s04.p02",
+       "ch34.s03.s04.p03"
+      ]
+     }
+    ],
+    "differences": [
+     {
+      "point": "Alchian and Allen explain a manufacturer's minimum retail price as protection against discounters who free ride on full-service retailers' presale demonstration and fitting, with the guaranteed margin also serving as a penalty for cheating. This is the account 張五常 attributes to Telser (the textbook does not name him) and rejects: Hong Kong watch distributors fixed retail prices though watches need no demonstration, and he explains the practice as saving bargaining costs. He adds that Alchian shared his disagreement with Telser, so the contrast is with the textbook as written, not with Alchian's view as 張五常 reports it.",
+      "kind": "substance",
+      "cheung": [
+       {
+        "vol": 3,
+        "page": 282
+       }
+      ],
+      "aa": [
+       "ch24.s10.p05",
+       "ch24.s10.p06",
+       "ch24.s10.p08",
+       "ch24.s10.p09"
+      ]
+     },
+     {
+      "point": "Both hold that a single announced price saves transaction costs. Alchian and Allen, in a short passage on not charging separately for each customer's use of a clerk's time, treat one price for all as what rivalry among several sellers produces; 張五常 argues that among competing shops with idle staff and costly information the shop that refuses to haggle is eliminated first, so that one price holds where trade is brisk, where the owner is absent, or where a brand guards its quality image.",
+      "kind": "substance",
+      "cheung": [
+       {
+        "vol": 3,
+        "page": 280
+       },
+       {
+        "vol": 3,
+        "page": 281
+       },
+       {
+        "vol": 3,
+        "page": 282
+       },
+       {
+        "vol": 3,
+        "page": 285
+       }
+      ],
+      "aa": [
+       "ch25.s14.p01",
+       "ch25.s14.p02"
+      ]
+     },
+     {
+      "point": "Alchian and Allen apply asymmetric information and adverse selection to insurance and add in one sentence that the problem is present in every kind of exchange; 張五常 holds that starting from what each person knows yields little, analyses information costs through the features of goods instead, and reaches the opposite of the lemons conclusion (the goods whose quality is costliest to judge relative to price go first, so good used cars drive out bad), while expressly leaving adverse selection in insurance aside.",
+      "kind": "substance",
+      "cheung": [
+       {
+        "vol": 3,
+        "page": 252
+       },
+       {
+        "vol": 3,
+        "page": 253
+       },
+       {
+        "vol": 3,
+        "page": 256
+       }
+      ],
+      "aa": [
+       "ch34.s03.s04.p01",
+       "ch34.s03.s04.p02"
+      ]
+     },
+     {
+      "point": "For heterogeneous gems, Alchian and Allen stress selling arrangements that economize on inspection (De Beers' take-it-or-leave-it boxes); 張五常 stresses deliberate concealment by jade sellers and buyers, which raises information costs and is one reason a body of paid experts exists.",
+      "kind": "emphasis",
+      "cheung": [
+       {
+        "vol": 3,
+        "page": 264
+       },
+       {
+        "vol": 3,
+        "page": 267
+       },
+       {
+        "vol": 3,
+        "page": 268
+       }
+      ],
+      "aa": [
+       "ch25.s15.box01.p03",
+       "ch25.s15.box01.p04"
+      ]
+     }
+    ]
+   },
+   "why": "Agreement 3 hid that A&A accept the adverse-selection mechanism Cheung denies for used cars; difference 3 is a clash of conclusions (A&A: problem in all exchanges; Cheung: lemons reversed), so substance rather than method."
+  },
+  {
+   "code": "MONEY",
+   "fixed": {
+    "agreements": [
+     {
+      "point": "Money is there to serve trade as a measure of value, so what matters most is that its value stays stable. Alchian and Allen spell out the cost of instability as false price and interest-rate signals; 張五常 puts it as money existing to assist exchange.",
+      "cheung": [
+       {
+        "vol": 5,
+        "page": 154
+       },
+       {
+        "vol": 5,
+        "page": 160
+       }
+      ],
+      "aa": [
+       "ch42.s01.p01",
+       "ch42.s01.p05",
+       "ch42.s04.p07"
+      ]
+     },
+     {
+      "point": "Creating money to raise prices is a disguised tax that governments find convenient.",
+      "cheung": [
+       {
+        "vol": 5,
+        "page": 164
+       }
+      ],
+      "aa": [
+       "ch42.s02.p11",
+       "ch42.s05.p01"
+      ]
+     },
+     {
+      "point": "Interest rates rise with expected inflation, so the real rate is the money rate less expected (not realised) inflation; Alchian and Allen draw the corollary that inflation shifts wealth between creditors and debtors only to the extent that it was not anticipated.",
+      "cheung": [
+       {
+        "vol": 2,
+        "page": 31
+       }
+      ],
+      "aa": [
+       "ch42.s04.p06",
+       "ch42.s11.p03"
+      ]
+     }
+    ]
+   },
+   "why": "Agreement 3: Cheung vol.2 p.31 says only that rates embody expected inflation; the creditor/debtor corollary is A&A's alone, so attribute it to them."
+  }
+ ]
+}

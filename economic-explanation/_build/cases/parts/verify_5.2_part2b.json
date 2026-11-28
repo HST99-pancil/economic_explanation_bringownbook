@@ -1,0 +1,38 @@
+{
+  "entries": [
+    {"index": 26, "verdict": "ok", "reason": ""},
+    {"index": 27, "verdict": "ok", "reason": ""},
+    {"index": 28, "verdict": "ok", "reason": ""},
+    {"index": 29, "verdict": "fix", "reason": "constraint misplaces the frictions: the page says labour moves between countries with difficulty, and separately that labour laws, minimum wages and unions weaken the working of comparative advantage through trade; it does not say they hamper labour mobility",
+     "fixed": {"constraint": "Of the three kinds of resource, land cannot move and labour does not move easily between countries, while knowledge flows freely across borders; frictions (沙石) such as labour laws, minimum wages and unions greatly weaken the working of the law of comparative advantage (比較優勢定律) through trade."}},
+    {"index": 30, "verdict": "ok", "reason": ""},
+    {"index": 31, "verdict": "ok", "reason": "kept as a case: a concrete situation with wages, lengths and shares stated on the page and used to argue about investment returns"},
+    {"index": 32, "verdict": "ok", "reason": ""},
+    {"index": 33, "verdict": "ok", "reason": ""},
+    {"index": 34, "verdict": "fix", "reason": "kept as a case (two countries' practice, the Philippines example, a stated prediction); p. 135 carries only the section heading and half a lead-in sentence, the case itself starts on p. 136",
+     "fixed": {"pages": [{"vol": 5, "from": 136, "to": 136}, {"vol": 5, "from": 139, "to": 140}]}},
+    {"index": 35, "verdict": "ok", "reason": ""},
+    {"index": 36, "verdict": "fix", "reason": "the promotion of South American trade is attributed on the page to Xi himself, not to the period before him",
+     "fixed": {"phenomenon": "Before Xi, China already traded economic benefits for friendship: hundreds of thousands of Africans have long lived and traded in Guangzhou, and many foreign merchants live in Yiwu; Xi himself pushed trade with South America by economic means. The practice became clear soon after 2000, when Chinese land prices began rising fast from 2001. A Malaysian project that looks sound harms Singapore."}},
+    {"index": 37, "verdict": "ok", "reason": ""},
+    {"index": 38, "verdict": "ok", "reason": ""},
+    {"index": 39, "verdict": "ok", "reason": ""}
+  ],
+  "missed": [
+    {
+      "name_zh": "郭伯偉論國民收入統計",
+      "name_en": "Cowperthwaite on national income statistics",
+      "kind": "observed",
+      "place_time": "Hong Kong; remark by former Financial Secretary 郭伯偉, date not given; cited in 2017",
+      "phenomenon": "Friends ask how he views America's wish to stay the largest economy. He answers that such figures are meaningless and recalls the former Hong Kong Financial Secretary telling him that national income statistics are pointless, and that a walk through Wan Chai at night shows at a glance how Hong Kong's economy is doing.",
+      "constraint": "not stated",
+      "conclusion": "National income figures are of little use as a measure of how an economy is doing; he would let America keep first place in them.",
+      "problem_types": ["method-testing", "money-macro"],
+      "terms_zh": ["國民收入", "統計"],
+      "pages": [{"vol": 5, "from": 141, "to": 141}],
+      "anchor_terms": ["郭伯偉", "灣仔"],
+      "source": "own",
+      "uncertain": "A short anecdote of a few lines; borderline between a case and a passing remark."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: rent-versus-tax-lookup
+expected_outcome: |
+  A short answer in Chinese that explains how the book distinguishes rent from tax in the reader's own words, cites 卷四 第四章 第二節 (printed pp. 115-118) with volume and page, and does not paste passages from the book.

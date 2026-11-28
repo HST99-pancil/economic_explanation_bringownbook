@@ -1,0 +1,27 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "ok", "reason": ""},
+    {"index": 1, "verdict": "ok", "reason": ""},
+    {"index": 2, "verdict": "ok", "reason": ""},
+    {"index": 3, "verdict": "ok", "reason": ""},
+    {
+      "index": 4,
+      "verdict": "fix",
+      "reason": "p. 15 is the unnumbered frontispiece, whose caption only repeats text printed on pp. 22-23; only numbered body pages are cited. The case is told on p. 21 and returned to on p. 23. All other fields agree with the pages.",
+      "fixed": {
+        "pages": [{"vol": 2, "from": 21, "to": 21}, {"vol": 2, "from": 23, "to": 23}],
+        "uncertain": "Kind is a judgment call: a hypothetical question, put at a real 1982 meeting."
+      }
+    },
+    {
+      "index": 5,
+      "verdict": "fix",
+      "reason": "p. 15 is the unnumbered frontispiece, whose caption only repeats the conclusion printed on pp. 22-23; only numbered body pages are cited. All other fields agree with the pages.",
+      "fixed": {
+        "pages": [{"vol": 2, "from": 22, "to": 23}],
+        "uncertain": ""
+      }
+    }
+  ],
+  "missed": []
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "name_zh": "價格分歧與資源空置",
+    "name_en": "Price discrimination explained by idle resources, not demand elasticities",
+    "kind": "investigation",
+    "place_time": "Not stated; his own observation over many years",
+    "phenomenon": "The standard theory, taught to every student, explains price discrimination (價格分歧) by differences in demand elasticity. After years of watching, he found that the indirect implications of that theory generally did not fit what happens in the real world.",
+    "constraint": "Elasticity coefficients can hardly be observed, so the textbook theory has never had a convincing test. The cause he puts forward instead is idle resources (資源空置).",
+    "conclusion": "He concludes that idle resources are the cause of price discrimination, and says his later tests of this explanation all came out right. He says the same street-level observation gave him explanations of bundling (捆綁銷售) and full-line forcing (全線逼銷) far from the textbook ones, and he draws the point that real-world detail matters, so economists have to go out and observe it.",
+    "problem_types": ["price-discrimination", "method-testing"],
+    "terms_zh": ["價格分歧", "資源空置", "需求彈性", "捆綁銷售", "全線逼銷"],
+    "pages": [{"vol": 1, "from": 237, "to": 238}],
+    "anchor_terms": ["價格分歧", "資源空置", "全線逼銷"],
+    "source": "own",
+    "uncertain": "The chapter only names the idle-resources explanation and the bundling and full-line-forcing cases. The details are not given here."
+  },
+  {
+    "name_zh": "香港跑工廠跑市場看需求定律",
+    "name_en": "Checking the law of demand against Hong Kong factories and markets",
+    "kind": "investigation",
+    "place_time": "Hong Kong; date not stated",
+    "phenomenon": "He took the textbook demand curve, which three of his graduate-school teachers had each taught well in different ways, into Hong Kong factories and markets. He found that the law sat somewhat awkwardly with the behaviour he observed there.",
+    "constraint": "not stated. The difficulty he names is that the demand curve does not exist in the real world and quantity demanded is not a real thing, so the law needs observed detail before it can explain anything.",
+    "conclusion": "Over a long period he added a great deal to how price and quantity are interpreted, using details he had observed, while keeping the law's basic principle. After that he found its explanatory power very large. He describes this as giving the law variations drawn from competitive behaviour in markets and outside them, shaped by survival of the fittest. It is one of his two examples that economic axioms must be refined by working back from observed behaviour.",
+    "problem_types": ["method-testing"],
+    "terms_zh": ["需求定律", "需求量", "適者生存", "空中樓閣"],
+    "pages": [{"vol": 1, "from": 240, "to": 241}],
+    "anchor_terms": ["香港", "跑工廠", "需求曲線"],
+    "source": "own",
+    "uncertain": "The text does not say which specific observations conflicted with the law."
+  },
+  {
+    "name_zh": "長頸鹿與自然淘汰",
+    "name_en": "The giraffe's long neck and natural selection",
+    "kind": "stylised",
+    "place_time": "Example taught in an undergraduate elective course he took; date not stated",
+    "phenomenon": "A teacher explained that giraffes once carried genes for both long and short necks. Short-necked ones could not reach the leaves on trees and died early, so over the generations only long-necked giraffes remained. The example was used to argue that Darwin was wrong, because he proposed natural selection without knowing about genes.",
+    "constraint": "Giraffes live on tree leaves, which short-necked animals cannot reach.",
+    "conclusion": "He argues that Darwin was not wrong: to explain why short-necked giraffes died out and why long-necked ones survive by eating leaves, natural selection alone is enough and genes are not needed. From this he holds that natural selection is still important in economic explanation. The question is which behaviour it applies to, and he says he will use it often to explain competitive behaviour and its results.",
+    "problem_types": ["method-testing"],
+    "terms_zh": ["自然淘汰", "基因", "適者生存"],
+    "pages": [{"vol": 1, "from": 239, "to": 240}],
+    "anchor_terms": ["長頸鹿", "短頸", "達爾文"],
+    "source": "an undergraduate course teacher, not named",
+    "uncertain": "This is a biology example rather than an economic situation. It is included because he uses it to argue for applying natural selection in economics. The teacher is not named."
+  }
+]

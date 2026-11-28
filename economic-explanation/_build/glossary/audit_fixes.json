@@ -1,0 +1,185 @@
+[
+ {
+  "term": "以市價為準則",
+  "fixed": {
+   "li": {
+    "term": "准则：价格",
+    "anchor": "L04.S2.P03",
+    "def_kind": "defined",
+    "more": [
+     "L04.S2.P06",
+     "L04.S2.P07",
+     "L04.S3.P08"
+    ]
+   }
+  },
+  "why": "li.term as printed in the cited paragraph"
+ },
+ {
+  "term": "市場需求",
+  "fixed": {
+   "li": {
+    "term": "市场的需求曲线",
+    "anchor": "L10.S7.P01",
+    "def_kind": "defined",
+    "more": [
+     "L10.S7.P04"
+    ]
+   }
+  },
+  "why": "li.term as printed in the cited paragraph"
+ },
+ {
+  "term": "租與稅",
+  "fixed": {
+   "li": {
+    "term": "“租”与“税”",
+    "anchor": "L23.S1.P11",
+    "def_kind": "explained",
+    "more": [
+     "L23.S1.P12",
+     "L23.S1.P13"
+    ]
+   }
+  },
+  "why": "li.term as printed in the cited paragraph"
+ },
+ {
+  "term": "不變定律",
+  "fixed": {
+   "english": "Invariance (theorem)"
+  },
+  "why": "English as printed on the cited page"
+ },
+ {
+  "term": "折現",
+  "fixed": {
+   "english": "discounted; discounting"
+  },
+  "why": "English as printed on the cited page"
+ },
+ {
+  "term": "幣量理論",
+  "fixed": {
+   "english": "Quantity Theory (of money)"
+  },
+  "why": "English as printed on the cited page"
+ },
+ {
+  "term": "調控銀根",
+  "fixed": {
+   "english": "base money; control of base money"
+  },
+  "why": "English as printed on the cited page"
+ },
+ {
+  "term": "否決前事的謬誤",
+  "fixed": {
+   "li": {
+    "term": "非A推出非B",
+    "anchor": "L02.S1.P08",
+    "def_kind": "explained",
+    "more": [
+     "L03.S2.P02"
+    ]
+   }
+  },
+  "why": "逆否命题 is the valid contrapositive; 李俊慧 names the fallacy only as the 非A推出非B test, and L03.S2.P02 applies it as Cheung does.",
+  "source": "audit 2026-11-24"
+ },
+ {
+  "term": "經濟物品",
+  "fixed": {
+   "li_differs": "李俊慧 splits goods into more-is-better goods and bads (恶品) and has no free-goods class; 張五常 splits goods into economic goods and free goods.",
+   "note": ""
+  },
+  "why": "The difference belongs in li_differs, not note.",
+  "source": "audit 2026-11-24"
+ },
+ {
+  "term": "虛無悖論",
+  "fixed": {
+   "li": {
+    "term": "收藏品",
+    "anchor": "L21.S2.P15",
+    "def_kind": "explained",
+    "more": []
+   },
+   "li_differs": "李俊慧 treats collectibles as a store of wealth comparable to money but does not use the name or make 張五常's point that, having no income to discount, they set no ceiling on accumulated wealth."
+  },
+  "why": "The second book does treat the idea, in part, so li should not be null.",
+  "source": "audit 2026-11-24"
+ },
+ {
+  "term": "帕累托至善點",
+  "fixed": {
+   "gloss": "The Pareto condition: resources are used so that no one can gain without someone else losing. He rejects 'optimality' as value-laden and says 'condition'; once transaction costs and self-interest count it cannot be violated, so Pareto bliss and 帕累托至悲 coincide."
+  },
+  "why": "The original gloss never stated what the condition is.",
+  "source": "audit 2026-11-24"
+ },
+ {
+  "term": "發明專利",
+  "fixed": {
+   "li": {
+    "term": "专利法",
+    "anchor": "L16.S3.P03",
+    "def_kind": "explained",
+    "more": [
+     "L16.S3.P02",
+     "L17.S1.P08"
+    ]
+   }
+  },
+  "why": "L16.S3.P03 is where 李俊慧 discusses patents as a deserved, R&D-rewarding barrier, the view li_differs describes; P02 is mainly about technology barriers and trade secrets.",
+  "source": "audit 2026-11-24"
+ },
+ {
+  "term": "國家理論",
+  "fixed": {
+   "variants": [
+    "政制理論"
+   ],
+   "cheung_def": [
+    {
+     "vol": 5,
+     "page": 104
+    },
+    {
+     "vol": 5,
+     "page": 105
+    }
+   ],
+   "cheung_more": [
+    {
+     "vol": 5,
+     "page": 103
+    },
+    {
+     "vol": 1,
+     "page": 111
+    }
+   ],
+   "note": "English printed at 5:103 and 1:111. 5:103 separates it from 國政理論 (state policy), which is not a synonym; 5:104 rejects Barzel's definition and 5:105 gives his three features."
+  },
+  "why": "His own answer, the core of the gloss, is on 5:105; 國政理論 is a contrasted term, not a variant.",
+  "source": "audit 2026-11-24"
+ },
+ {
+  "term": "內凸定理",
+  "fixed": {
+   "li": {
+    "term": "凸向原点",
+    "anchor": "L10.S3.P07",
+    "def_kind": "explained",
+    "more": [
+     "L10.S3.P10"
+    ]
+   },
+   "li_differs": "李俊慧 lists convexity as the fourth feature of 等优曲线 and grounds it in a taste for variety, not as a named postulate of diminishing marginal substitution.",
+   "note": "Third of the three postulates of utility analysis (vol. 1 p. 128); p. 138 says the law of demand constrains behaviour more strongly."
+  },
+  "why": "The difference belongs in li_differs; L10.S3.P10 adds the substitutes-and-complements reason for convexity.",
+  "source": "audit 2026-11-24"
+ }
+]

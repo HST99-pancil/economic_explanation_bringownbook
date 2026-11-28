@@ -1,0 +1,301 @@
+[
+ {
+  "term": "共用品",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "私用品",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "隔離",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "vol 1 p. 151 is a one-sentence announcement; the working-out is on pp. 211 and 220, both in cheung_more. Acceptable as earliest statement."
+ },
+ {
+  "term": "產權",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "私有產權",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "使用權",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "收入權",
+  "verdict": "correct",
+  "fixed": {
+   "variants": [
+    "收入權利",
+    "收入的權利",
+    "收入享受權"
+   ],
+   "cheung_more": [
+    {
+     "vol": 4,
+     "page": 113
+    },
+    {
+     "vol": 4,
+     "page": 125
+    },
+    {
+     "vol": 4,
+     "page": 143
+    },
+    {
+     "vol": 5,
+     "page": 52
+    }
+   ],
+   "related": [
+    "使用權",
+    "轉讓權",
+    "租值消散",
+    "價格管制"
+   ],
+   "li": {
+    "term": "收入权",
+    "anchor": "L23.S1.P10",
+    "def_kind": "defined",
+    "more": [
+     "L09.S3.P03",
+     "L09.S3.P14"
+    ]
+   },
+   "note": "He writes 收入權 and 收入權利 interchangeably (both on vol 4 p. 142; the chapter title of vol 4 ch. 4 uses 收入權利). 收入享受權 is printed once (vol 5 p. 52, on his 1969 definition of private property). vol 4 p. 113 is the earliest full statement of the thesis, drawn from Taiwan's share-rate control: income left without a delineated owner dissipates like an undelineated use right. vol 4 p. 125 applies it in the price-control propositions."
+  },
+  "reason": "Merged with the separate entry 收入權利: same right, two wordings used side by side on the definition page. 收入權利 and 收入的權利 added as variants, vol 4 pp. 113 and 125 taken over into cheung_more, related list and note adjusted. Definition page, English and gloss confirmed."
+ },
+ {
+  "term": "轉讓權",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "所有權",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "權利界定",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_more": [
+    {
+     "vol": 1,
+     "page": 101
+    },
+    {
+     "vol": 4,
+     "page": 56
+    },
+    {
+     "vol": 4,
+     "page": 62
+    },
+    {
+     "vol": 5,
+     "page": 87
+    }
+   ],
+   "note": "The English is Coase's sentence quoted across vol 4 pp. 50-51. vol 1 p. 101 is the earliest statement: delineating rights among people by law, discipline or custom is the property-rights system. vol 5 p. 87 says he promoted the phrase in China as an acceptable wrapping for private property."
+  },
+  "reason": "vol 1 p. 101 states the idea earlier (rights delineation equals the property-rights system) and was missing; added to cheung_more and note. Other fields check out."
+ },
+ {
+  "term": "科斯定律",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "社會成本",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_more": [
+    {
+     "vol": 2,
+     "page": 201
+    },
+    {
+     "vol": 4,
+     "page": 77
+    }
+   ]
+  },
+  "reason": "vol 2 p. 202 does not print the term; it only finishes a sentence carried over from p. 201. Removed. Other fields check out (English at vol 2 p. 120 confirmed)."
+ },
+ {
+  "term": "外部效應",
+  "verdict": "correct",
+  "fixed": {
+   "gloss": "Effects of one party's production or investment on outsiders, the 1950s framing used to justify taxes and subsidies. Cheung holds such effects are everywhere, usually mixed good and bad, and are handled by contracts, custom and rights rather than calling for intervention."
+  },
+  "reason": "Draft said 'outside any priced exchange', which the page does not say of external effects in general (the pecuniary kind works through prices). Reworded; pages and 李俊慧 anchor confirmed."
+ },
+ {
+  "term": "技術外部效應",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "租值消散",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "vol 4 p. 71 is right as cheung_def: it is the only place he defines the term in so many words. vol 2 pp. 201-206 name and derive it earlier without a definition sentence; the note and cheung_more already point there."
+ },
+ {
+  "term": "無主資源",
+  "verdict": "correct",
+  "fixed": {
+   "li": {
+    "term": "公共品",
+    "anchor": "L25.S1.P02",
+    "def_kind": "explained",
+    "more": [
+     "L25.S1.P07",
+     "L25.S0.P01"
+    ]
+   },
+   "related": [
+    "公海",
+    "租值消散",
+    "收入權"
+   ],
+   "note": "No hits for 無主資源, 公有資源, 公共資源 or 共有資源. Closest forms: 非私產 (common in vol 4 ch. 3, e.g. p. 97, p. 104), 公共財產資源 (only in the title of Gordon's paper, vol 4 p. 97), 無主的收入 (vol 4 p. 91), 無主租值 (vol 5 p. 236), 無主孤魂 (of profit, vol 2 p. 132; of unowned income, vol 4 p. 114)."
+  },
+  "reason": "Absence confirmed after searching other wordings. li.term 无主收入 is not printed in L25.S4.P01 (it reads 无主的收入) and concerns income, not resources; 李俊慧's word for an unowned resource is 公共品, explained at L25.S1.P02. Note extended."
+ },
+ {
+  "term": "等級排列",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "價格管制",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "價格上限",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "Absence confirmed: no hits for 價格上限, 限價, 價格下限 or ceiling; 上限 occurs only in unrelated senses."
+ },
+ {
+  "term": "排隊",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "vol 1 p. 105 (in cheung_more) is an earlier, shorter statement of queuing as waste; vol 2 pp. 205-206 remain the fullest."
+ },
+ {
+  "term": "黑市",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "Kept. Brief, but vol 3 p. 239 does say what a black market is in his analysis (arises only under price control, cuts the dissipation queuing would cause, illegal). 李俊慧 null confirmed: 黑市 only in a GDP paragraph, scalpers treated under voluntary underpricing."
+ },
+ {
+  "term": "地役權",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_more": [
+    {
+     "vol": 3,
+     "page": 107
+    },
+    {
+     "vol": 3,
+     "page": 160
+    }
+   ]
+  },
+  "reason": "vol 5 p. 67 only uses the word in passing. vol 3 p. 160 applies it to the telephone-network access dispute in an antitrust case, and reprints the English. Other fields confirmed."
+ },
+ {
+  "term": "侵權",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "Kept. Single occurrence on a flagged page, but the passage reads coherently and the bracketed English is intact; the gloss states that he gives no definition. Not checked against the scan image."
+ },
+ {
+  "term": "收入權利",
+  "verdict": "drop",
+  "fixed": {},
+  "reason": "Duplicate of 收入權: he uses the two forms interchangeably on vol 4 p. 142, where the right is defined and its English printed. Its pages (vol 4 pp. 113, 125) and 李俊慧 anchor L09.S3.P14 are folded into 收入權, which now lists 收入權利 as a variant."
+ },
+ {
+  "term": "徵用權",
+  "verdict": "correct",
+  "fixed": {
+   "term": "土地徵用權",
+   "variants": [
+    "徵用權",
+    "土地的徵用"
+   ]
+  },
+  "reason": "He prints only 土地徵用權 (vol 2 p. 86, once, with the English); 徵用權 never stands alone. Headword changed to the printed form, old headword kept as a variant. A passing mention, not a definition, but it carries his printed English and a substantive claim (the power lowers transaction costs), and the gloss says he gives no definition, so it stays."
+ },
+ {
+  "term": "公海",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "污染",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "金錢外部效應",
+  "verdict": "correct",
+  "fixed": {
+   "li": {
+    "term": "货币的外部性",
+    "anchor": "L24.S1.P02",
+    "def_kind": "explained",
+    "more": []
+   }
+  },
+  "reason": "李俊慧's word for this class in the paragraph is 货币的外部性; 外部经济 is what he says belongs to that class. Pages, English and gloss confirmed."
+ },
+ {
+  "term": "產權分派的生產定理",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "科斯條件",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "不變定律",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ }
+]

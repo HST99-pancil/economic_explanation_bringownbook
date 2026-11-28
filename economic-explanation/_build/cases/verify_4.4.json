@@ -1,0 +1,38 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "ok", "reason": ""},
+    {"index": 1, "verdict": "ok", "reason": ""},
+    {"index": 2, "verdict": "ok", "reason": ""},
+    {
+      "index": 3,
+      "verdict": "fix",
+      "reason": "constraint presents all three marks of rent as stated of the value-added tax; on p. 116 he applies only the first (asset designation) to it expressly, adds that non-users of state assets do not pay, and on p. 118 classes the arrangement with example one. The third mark is never applied to the tax in so many words, and he sets aside the share-versus-fixed-sum question.",
+      "fixed": {
+        "constraint": "Land is state-owned and local governments hand it to competing users against value-added tax; whoever does not use state assets does not pay. Of his three marks of rent as against tax (tied to a designated asset whose use is handed over; the user may decline; due whenever the asset is used, whatever the profit or loss) he applies the first to the value-added tax expressly and classes the arrangement with his example one. He sets aside the difference between a share and a fixed sum, and does not apply the third mark to the tax in so many words."
+      }
+    },
+    {"index": 4, "verdict": "ok", "reason": ""},
+    {"index": 5, "verdict": "ok", "reason": ""},
+    {"index": 6, "verdict": "ok", "reason": ""},
+    {"index": 7, "verdict": "ok", "reason": ""},
+    {
+      "index": 8,
+      "verdict": "fix",
+      "reason": "place_time and phenomenon say the controls were ended or cut away by Reagan; p. 126 says only that Reagan acted decisively in the early 1980s and that otherwise the outcome would have been dire. It does not say what he cut or when the 1971 controls ended.",
+      "fixed": {
+        "place_time": "United States, controls introduced 1971; slump of more than ten years; Reagan's action in the early 1980s",
+        "phenomenon": "The controls mobilised fifty thousand people, and the statutes with their interpretations ran to a stack of small print three feet thick. He says they put the country into a slump lasting more than ten years, and that the outcome would have been unthinkable had President Reagan not acted decisively in the early 1980s.",
+        "uncertain": "The text asserts the decade-long slump as a consequence without giving figures, and does not say what Reagan cut or when the 1971 controls themselves ended."
+      }
+    },
+    {
+      "index": 9,
+      "verdict": "fix",
+      "reason": "constraint says the law restricts the terms of employment contracts in larger enterprises; the pages give no content of the law at all, only that it is a complicated price control and that small factories and household production lie outside its reach. Also the text says Dongguan 'once' enforced it tightly, and that the miracle would be dated to 2008 if enforcement is persisted in.",
+      "fixed": {
+        "constraint": "He classes the law as a complicated price control but does not set out its provisions in this chapter. The one feature he names is that small factories and household production are beyond its reach, and that enforcement varied by locality, with the Dongguan area at one time enforcing it tightly."
+      }
+    }
+  ],
+  "missed": []
+}

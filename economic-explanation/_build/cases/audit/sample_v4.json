@@ -1,0 +1,508 @@
+[
+ {
+  "id": "4.2-05",
+  "chapter": "4.2",
+  "checked": true,
+  "name_zh": "泊車損害種植",
+  "name_en": "Parking versus planting on the same land",
+  "kind": "others-work",
+  "place_time": "Not stated; example in Coase's 1959 FCC paper",
+  "phenomenon": "One person grows crops on a piece of land and another parks cars on it. Parking damages the crops, but banning parking to protect the crops harms the parker. Director, as editor, asked Coase to cut this passage because the Chicago faculty rejected the idea that the planter harms the parker; Coase refused.",
+  "constraint": "Whether the right to use the land is clearly delineated.",
+  "conclusion": "Once land-use rights are clearly defined, the market decides whether planting or parking is the higher-valued use. Coase's line that delineating rights is a prerequisite of market exchange is, for the author, the Coase theorem already stated in 1959; in its third reading he would rename it the Coase condition (科斯條件): markets trade rights, and goods cannot change hands where rights are undefined.",
+  "source": "科斯 (R. H. Coase)",
+  "problem_types": [
+   "externality-social-cost",
+   "land"
+  ],
+  "terms_zh": [
+   "權利界定",
+   "科斯定律",
+   "科斯條件",
+   "交易定理"
+  ],
+  "pages": [
+   {
+    "vol": 4,
+    "from": 50,
+    "to": 51
+   },
+   {
+    "vol": 4,
+    "from": 56,
+    "to": 56
+   }
+  ],
+  "anchor_terms": [
+   "泊車",
+   "種植",
+   "先決條件"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "4.3-01",
+  "chapter": "4.3",
+  "checked": true,
+  "name_zh": "工廠污染鄰居",
+  "name_en": "The factory that pollutes its neighbours",
+  "kind": "stylised",
+  "place_time": "",
+  "phenomenon": "The standard example of a 'technological' external effect is a factory polluting its neighbours, said to have no market and no price. He notes that, like an airport, a factory also brings the neighbours jobs and business, and that a factory could not afford to bid for land in a first-rate residential district.",
+  "constraint": "Delineated rights, which is Coase's point: with rights defined, land prices sort the uses. The Pareto requirement, taking bundled benefit and harm together, is that the total land value of a district reaches its maximum.",
+  "conclusion": "Politics and interest groups aside, market arrangements will put a polluting factory in a suitable place without direction by government or environmental groups. Calls for government planning and control are largely the work of interest groups, officials included.",
+  "source": "own",
+  "problem_types": [
+   "externality-social-cost",
+   "land",
+   "government-regulation"
+  ],
+  "terms_zh": [
+   "污染",
+   "外部效應",
+   "權利界定",
+   "利益團體"
+  ],
+  "pages": [
+   {
+    "vol": 4,
+    "from": 77,
+    "to": 77
+   },
+   {
+    "vol": 4,
+    "from": 88,
+    "to": 89
+   }
+  ],
+  "anchor_terms": [
+   "污染",
+   "工廠",
+   "總地價"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "4.4-01",
+  "chapter": "4.4",
+  "checked": true,
+  "name_zh": "台灣土地改革的分成率管制",
+  "name_en": "Taiwan land reform: cap on the landlord's crop share",
+  "kind": "investigation",
+  "place_time": "Taiwan, first phase of land reform, 1949; studied by the author in 1966",
+  "phenomenon": "The government forced the landlord's share of the crop down from an average of 56.8 per cent to 37.5 per cent, and farm output rose noticeably. He spent months checking the crop data and found nothing wrong with them. He reasons it through with round numbers: if competition gives the landlord 60 per cent and the cap is 35 per cent, a quarter of output is paid to the tenant above what his labour earns elsewhere, and tenants must raise their inputs to keep the lease until that surplus is used up.",
+  "constraint": "A legal ceiling on the share rate leaves part of the land's income with no defined owner: the land is not the tenant's, and the law forbids the landlord to collect it. The landlord keeps the right to choose tenants and to bargain over labour input, so competition among tenants works through extra input.",
+  "conclusion": "Output rises but rent dissipation (租值消散) occurs, as in the open-sea fishery: added labour cost partly replaces land rent, the marginal product of labour on tenanted land falls below that elsewhere and the marginal product of tenanted land rises above that elsewhere. Income rights left undefined have the same effect as use rights left undefined. Because a share rate is not a fixed price, the adjustment needs no other criterion to replace price, which makes this control far easier to analyse than a fixed-price control.",
+  "source": "own",
+  "problem_types": [
+   "sharecropping-tenancy",
+   "price-control",
+   "rent-dissipation"
+  ],
+  "terms_zh": [
+   "佃農分成",
+   "分成率",
+   "租值消散",
+   "收入權利",
+   "產權分派的生產定理"
+  ],
+  "pages": [
+   {
+    "vol": 4,
+    "from": 113,
+    "to": 115
+   },
+   {
+    "vol": 4,
+    "from": 122,
+    "to": 123
+   }
+  ],
+  "anchor_terms": [
+   "台灣",
+   "土地改革",
+   "農戶"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "4.4-03",
+  "chapter": "4.4",
+  "checked": true,
+  "name_zh": "古時中國與中世紀歐洲「租」「稅」同義",
+  "name_en": "Rent and tax as one word in ancient China and medieval Europe",
+  "kind": "historical",
+  "place_time": "Ancient China and medieval Europe",
+  "phenomenon": "Rent and tax were once the same word. Landlords or lords collected rent; as they came to supply services such as public order and notarising, the payment came to be called tax.",
+  "constraint": "not stated",
+  "conclusion": "He finds this way of telling the two apart unreliable, since in the modern history of both China and the West what counts as rent and what as tax is still often confused. He goes on to offer his own three-point distinction.",
+  "source": "own",
+  "problem_types": [
+   "tax-vs-rent",
+   "institutional-change"
+  ],
+  "terms_zh": [
+   "租",
+   "稅",
+   "收入權利"
+  ],
+  "pages": [
+   {
+    "vol": 4,
+    "from": 115,
+    "to": 115
+   }
+  ],
+  "anchor_terms": [
+   "中世紀",
+   "郡主",
+   "同義"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "4.4-04",
+  "chapter": "4.4",
+  "checked": true,
+  "name_zh": "中國的包產到戶與增值稅：是租不是稅",
+  "name_en": "China's household contracting and value-added tax as rent on state land",
+  "kind": "investigation",
+  "place_time": "China, from the household responsibility system (about thirty years before writing) to the county-competition period; trouble noted from 2007",
+  "phenomenon": "He followed household contracting (包產到戶) from its appearance and sees the later value-added tax as its direct descendant. While he was studying the county-competition system, those who did not use state assets paid no value-added tax. In the most efficient period of the reforms, land was state-owned and local governments released it to competing users in return for value-added tax.",
+  "constraint": "Land is state-owned and local governments hand it to competing users against value-added tax; whoever does not use state assets does not pay. Of his three marks of rent as against tax (tied to a designated asset whose use is handed over; the user may decline; due whenever the asset is used, whatever the profit or loss) he applies the first to the value-added tax expressly and classes the arrangement with his example one. He sets aside the difference between a share and a fixed sum, and does not apply the third mark to the tax in so many words.",
+  "conclusion": "The whole levy is rent, not tax, so income rights are clearly defined and rent tends to be maximised rather than dissipated. He calls it the most efficient tax arrangement he knows of in the real world. Such an efficient system cannot, however, be used to redistribute income without blurring income rights.",
+  "source": "own",
+  "problem_types": [
+   "tax-vs-rent",
+   "land",
+   "institutional-change"
+  ],
+  "terms_zh": [
+   "包產到戶",
+   "增值稅",
+   "縣際競爭",
+   "租與稅"
+  ],
+  "pages": [
+   {
+    "vol": 4,
+    "from": 116,
+    "to": 116
+   },
+   {
+    "vol": 4,
+    "from": 118,
+    "to": 119
+   }
+  ],
+  "anchor_terms": [
+   "包產到戶",
+   "增值稅",
+   "地方政府"
+  ],
+  "uncertain": "The same sentence about household contracting is also printed as the chapter epigraph on the unnumbered opening page (cited as p. 111)."
+ },
+ {
+  "id": "4.5-04",
+  "chapter": "4.5",
+  "checked": false,
+  "name_zh": "巴澤爾對《中國的經濟制度》初稿的質疑",
+  "name_en": "Barzel's query on the draft of The Economic System of China",
+  "kind": "observed",
+  "place_time": "2008; draft sent to Seattle",
+  "phenomenon": "In 2008 he finished the first draft of his long essay on China's economic system and sent it to his former colleague Barzel in Seattle. Barzel replied that it was interesting and important, but asked why he had changed and no longer asked how his own theory could be refuted. He did not answer; the essay was long, he was old and worn out after months of work.",
+  "constraint": "not stated",
+  "conclusion": "Science does not accept tiredness or age as an excuse: an explanation offered after the fact must still be exposed to tests that could refute it.",
+  "source": "own",
+  "problem_types": [
+   "method-testing"
+  ],
+  "terms_zh": [
+   "巴澤爾",
+   "中國的經濟制度",
+   "事後解釋",
+   "推翻"
+  ],
+  "pages": [
+   {
+    "vol": 4,
+    "from": 135,
+    "to": 135
+   }
+  ],
+  "anchor_terms": [
+   "巴澤爾",
+   "西雅圖",
+   "初稿"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "4.5-05",
+  "chapter": "4.5",
+  "checked": true,
+  "name_zh": "佃農合約的結構與考查",
+  "name_en": "Structure of share-tenancy contracts",
+  "kind": "investigation",
+  "place_time": "His doctoral thesis on share tenancy (written 1967, published 1969)",
+  "phenomenon": "Against Alchian's advice he approached share tenancy from property rights, which pleased Alchian. Afterwards he realised that without investigating how tenancy contracts were structured and monitored, one could not infer or test how share contracts and fixed-rent contracts differ in resource use.",
+  "constraint": "The structure and monitoring terms of the contracts, which must be observed in the real world.",
+  "conclusion": "Economists must investigate real-world contracts in depth; terms such as shirking, hold-up and opportunism merely restate maximisation and cannot be observed. Once a few kinds of contract are studied closely, later investigations become easy.",
+  "source": "own",
+  "problem_types": [
+   "sharecropping-tenancy",
+   "contract-choice",
+   "method-testing"
+  ],
+  "terms_zh": [
+   "佃農分成",
+   "固定租金",
+   "合約結構",
+   "卸責"
+  ],
+  "pages": [
+   {
+    "vol": 4,
+    "from": 136,
+    "to": 137
+   },
+   {
+    "vol": 4,
+    "from": 146,
+    "to": 146
+   }
+  ],
+  "anchor_terms": [
+   "佃農",
+   "固定租金"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "4.5-09",
+  "chapter": "4.5",
+  "checked": true,
+  "name_zh": "人民公社轉為包產到戶",
+  "name_en": "From people's communes to the household responsibility system",
+  "kind": "historical",
+  "place_time": "China, reform from 1979; household responsibility system rising from 1983",
+  "phenomenon": "Under China's economic reform the commune's collective 'big pot' system gave way to contracting output to households, a plain change of contract.",
+  "constraint": "The definition of rights to use resources, and the switch to market price as the criterion deciding who wins in competition.",
+  "conclusion": "Seeing the reform as a change in contractual arrangements makes it clear: transaction costs fell, so people's incomes or land rent rose. Not every constraint on competition needs to be viewed as a contract, but here the contract view clarifies the problem.",
+  "source": "own",
+  "problem_types": [
+   "institutional-change",
+   "contract-choice",
+   "land"
+  ],
+  "terms_zh": [
+   "人民公社",
+   "包產到戶",
+   "合約安排",
+   "交易費用"
+  ],
+  "pages": [
+   {
+    "vol": 4,
+    "from": 138,
+    "to": 138
+   }
+  ],
+  "anchor_terms": [
+   "人民公社",
+   "包產到戶"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "4.6-14",
+  "chapter": "4.6",
+  "checked": true,
+  "name_zh": "東京計程車議價手勢",
+  "name_en": "Tokyo taxis: the thumb-down sign to negotiate off the meter",
+  "kind": "observed",
+  "place_time": "Tokyo, 1970s",
+  "phenomenon": "Tokyo taxis were also in short supply and empty cabs would not stop. The gesture there was a downward-waving thumb, meaning ignore the meter and negotiate the fare. It was said that foreign visitors generally ended up paying a higher negotiated price than locals.",
+  "constraint": "The legally set metered fare was too low, or could not be raised in time, with taxis in short supply.",
+  "conclusion": "The Tokyo method was more flexible than Hong Kong's fixed ten-dollar signal; like it, this is bidding, the highest bidder winning because the legal price is too low.",
+  "source": "own",
+  "problem_types": [
+   "price-control",
+   "competition-criteria"
+  ],
+  "terms_zh": [
+   "小賬",
+   "競投",
+   "價高者得"
+  ],
+  "pages": [
+   {
+    "vol": 4,
+    "from": 169,
+    "to": 169
+   }
+  ],
+  "anchor_terms": [
+   "東京",
+   "拇指",
+   "計程錶"
+  ],
+  "uncertain": "The price difference between foreigners and locals is given as hearsay."
+ },
+ {
+  "id": "4.6-26",
+  "chapter": "4.6",
+  "checked": true,
+  "name_zh": "香港西灣河穿珠子",
+  "name_en": "Bead-stringing in the Sai Wan Ho squatter huts",
+  "kind": "observed",
+  "place_time": "Hillside squatter huts at Sai Wan Ho, Hong Kong, after the Second World War",
+  "phenomenon": "Poor families from the mainland strung beads from morning to night for very little. A few agents, themselves seemingly penniless, went round the hillside looking for people who could use needle and thread, supplying coloured glass beads, thread and patterns for ornaments such as headbands and belts. Pay was always by the finished piece. The agents lived on a small margin between the workers and the exporters, or on a small commission from the exporters.",
+  "constraint": "Information or transaction costs: the agent exists to pass on patterns and price information and to check the quality of the finished pieces. Besides bargaining, monitoring quality is the main transaction cost. Neither the workers nor the agents had any rent, so government and interest groups took no interest in them.",
+  "conclusion": "As in the village, the product market is the factor market; regulating the bead-stringers' wage would be price control of the product, and neither such control nor a union could arise. Two things change from the village: a visible hand (看得見的手) appears, the agent guiding alongside price, though his guidance is worth little; and markets begin to separate into layers (worker to agent, agent to exporter, exporter to importer, importer to retailer), all of them product markets. By the law of contractual performance (履行定律) the agent need not worry about the number of pieces but must monitor quality.",
+  "source": "own",
+  "problem_types": [
+   "middlemen-agents",
+   "piece-rate-wages",
+   "information-cost"
+  ],
+  "terms_zh": [
+   "穿珠子",
+   "看得見的手",
+   "市場分離",
+   "件工",
+   "訊息費用"
+  ],
+  "pages": [
+   {
+    "vol": 4,
+    "from": 175,
+    "to": 176
+   },
+   {
+    "vol": 4,
+    "from": 178,
+    "to": 180
+   }
+  ],
+  "anchor_terms": [
+   "穿珠子",
+   "西灣河",
+   "經理人"
+  ],
+  "uncertain": "p. 178 refers to the law as proposed in 'section 5 of this chapter', though in this edition it is in section 1; probably a leftover cross-reference."
+ },
+ {
+  "id": "4.7-10",
+  "chapter": "4.7",
+  "checked": true,
+  "name_zh": "上海拍賣行的估價",
+  "name_en": "A Shanghai auction house's estimate against the hammer price",
+  "kind": "observed",
+  "place_time": "Shanghai, 2012",
+  "phenomenon": "Auction houses earn their living under the banner of expert valuation, yet in 2012 a Shanghai house estimated an unremarkable small old painting on xuan paper at 100 yuan and it sold for more than five million. He calls this an extreme example but says estimates far below the sale price, or too high so that the lot fails to sell, are countless.",
+  "constraint": "not stated",
+  "conclusion": "No explicit conclusion beyond the section heading's point that auction experts often guess wrong; he says he does not understand why no economist has studied auction estimates against sale prices in depth. It sits in his argument that prices are costly to know.",
+  "source": "own",
+  "problem_types": [
+   "information-cost"
+  ],
+  "terms_zh": [
+   "拍賣行",
+   "估價",
+   "成交價",
+   "知價"
+  ],
+  "pages": [
+   {
+    "vol": 4,
+    "from": 199,
+    "to": 199
+   }
+  ],
+  "anchor_terms": [
+   "拍賣行",
+   "宣紙",
+   "估價"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "4.7-19",
+  "chapter": "4.7",
+  "checked": false,
+  "name_zh": "兩兄弟街頭賣小食",
+  "name_en": "Two brothers selling snacks on the street: a firm that does have a boundary",
+  "kind": "stylised",
+  "place_time": "",
+  "phenomenon": "He grants that a firm can have a boundary: two brothers selling snacks on the street, who neither work for any other firm nor hire anyone, form a firm whose limit is plain. The real world is usually otherwise: hiring and renting contracts spread outward and work is put out again and again, joined like melon and vine, until in the limit the whole economy, even the whole globe, is strung together by contracts.",
+  "constraint": "No cost is named. What separates the two situations is whether contracts reach beyond the group: the brothers serve no other firm and employ no one.",
+  "conclusion": "In general firms have no boundary (公司無界), and this unbounded chaining of contracts enlarges the gain in output from the division of labour: a firm without a boundary is more productive than one with a boundary.",
+  "source": "own",
+  "problem_types": [
+   "firm-organisation",
+   "contract-choice"
+  ],
+  "terms_zh": [
+   "公司無界",
+   "公司有界",
+   "外判"
+  ],
+  "pages": [
+   {
+    "vol": 4,
+    "from": 205,
+    "to": 205
+   }
+  ],
+  "anchor_terms": [
+   "兩兄弟",
+   "小食",
+   "街頭"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "4.7-25",
+  "chapter": "4.7",
+  "checked": true,
+  "name_zh": "金融風暴後美歐失業率頑固高企",
+  "name_en": "Stubbornly high unemployment in the US and Europe after 2008",
+  "kind": "observed",
+  "place_time": "United States and some European countries, from the 2008 financial crisis",
+  "phenomenon": "The same high unemployment rate sometimes lasts a year or two and sometimes stays high. After the 2008 crisis the US rate began to fall only about six years later, reportedly in part because of statistical criteria, while in some European countries it rose to twenty-five per cent and stayed there.",
+  "constraint": "Labour laws and welfare cannot easily explain it alone, since they were there all along, and 'information costs' is nearly definitional. His most likely candidate is the combination of the welfare system with the minimum wage, under which government keeps paying those who stay out of work; he then adds, tentatively, lowered income expectations after a credit collapse and investors turning defensive.",
+  "conclusion": "He says he dare not claim to have the explanation, but is sure that without minimum wages, labour laws and welfare interfering with free choice of contracts the West's high unemployment would not be so stubborn. Ordinary unemployment, by contrast, is not hard to explain: dismissal under time-wage contracts, followed by a search the person chooses under information costs.",
+  "source": "own",
+  "problem_types": [
+   "labour-market",
+   "government-regulation",
+   "money-macro"
+  ],
+  "terms_zh": [
+   "失業率",
+   "訊息費用",
+   "最低工資",
+   "福利制度",
+   "選擇定律"
+  ],
+  "pages": [
+   {
+    "vol": 4,
+    "from": 215,
+    "to": 215
+   },
+   {
+    "vol": 4,
+    "from": 218,
+    "to": 220
+   }
+  ],
+  "anchor_terms": [
+   "金融風暴",
+   "百分之二十五",
+   "頑固"
+  ],
+  "uncertain": ""
+ }
+]

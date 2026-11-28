@@ -1,0 +1,25 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "ok", "reason": ""},
+    {"index": 1, "verdict": "fix", "reason": "the cited page (147) gives only the reductio and the statement that the law has never been overturned; the 'empirical law with observable variables' remark is on p. 146, outside the cited range, and is not drawn from this example",
+     "fixed": {"conclusion": "Because the implied observation has plainly never occurred, the law of diminishing marginal productivity (邊際產量下降定律) has never been refuted; he offers the thought experiment to show the law must hold.", "terms_zh": ["邊際產量下降定律", "生產要素"]}},
+    {"index": 2, "verdict": "ok", "reason": ""},
+    {"index": 3, "verdict": "ok", "reason": ""},
+    {"index": 4, "verdict": "drop", "reason": "a criticism of the traditional long-run cost curve with no concrete situation: no place, good or people, only the general remarks that mass production lowers average cost and that real instances of natural monopoly are hard to find (p. 156). The entry also misstates the argument: under the four traditional assumptions the page says the long-run curve would be flat, not continuously falling; and 'many producers of the same good compete' is put on the page as a condition, not as an observation. The concrete version of this conflict is the publishing entry (index 12)."},
+    {"index": 5, "verdict": "drop", "reason": "one sentence on p. 155 reporting a classroom illustration by Hirshleifer; the author states no constraint, draws no conclusion from it and does not use it in the argument that follows, so it fails the definition of a case (same footing as the Viner and Y. K. Wong story, which was rightly left out). If kept it would also need kind 'others-work', not 'stylised'."},
+    {"index": 6, "verdict": "ok", "reason": ""},
+    {"index": 7, "verdict": "ok", "reason": ""},
+    {"index": 8, "verdict": "fix", "reason": "content matches p. 160, but the tag is wrong: the passage is about cost when output is rushed and nothing on pricing is said",
+     "fixed": {"problem_types": ["firm-organisation", "labour-market"]}},
+    {"index": 9, "verdict": "ok", "reason": ""},
+    {"index": 10, "verdict": "ok", "reason": ""},
+    {"index": 11, "verdict": "fix", "reason": "content matches pp. 164-165, but the tag 'rent-dissipation' is wrong: the passage is about rent being set and protected by the market, and no dissipation is described",
+     "fixed": {"problem_types": ["pricing-arrangement", "competition-criteria"]}},
+    {"index": 12, "verdict": "ok", "reason": ""},
+    {"index": 13, "verdict": "fix", "reason": "slightly overstated: the page says prices to regular customers often do not move with the season, not that they are kept steady",
+     "fixed": {"phenomenon": "Where production swings seasonally between full capacity and idle capacity, a firm that has long-term contracts with its customers, or a tacit long relationship with regulars, often does not move its prices with the season, earning a bit more when idle and a bit less at full capacity; a customer who is not a regular pays a price that moves with the season.",
+               "conclusion": "Contractual constraints shape how prices are set under seasonal fluctuation, giving broadly two ways of pricing: prices that often stay put for regular customers and fluctuating prices for occasional ones."}},
+    {"index": 14, "verdict": "ok", "reason": ""}
+  ],
+  "missed": []
+}

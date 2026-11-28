@@ -1,0 +1,34 @@
+{
+  "entries": [
+    {
+      "index": 0,
+      "verdict": "ok",
+      "reason": "Checked against pp. 129-130: Giffen (a knight, Sir Robert Giffen) put the bread example to Marshall, who printed it in the third edition (1895) of his book; bread, meat, purchasing power, the two grounds of rejection, the Robinson Crusoe one-person world, and the charge against Alchian, Stigler and Coase are all as the page gives them. Two small points, neither worth a fix: the page says 'Alchian, Stigler, Coase and others'; and the non-market allocations it lists are four specific ones (back door, private transfer, political exchange, seniority), which the entry generalises to 'any non-market rule'. All three anchor terms occur on both cited pages. The heading that introduces the paradox is at the foot of p. 128 but the bread case itself starts on p. 129, so the range stands."
+    },
+    {
+      "index": 1,
+      "verdict": "fix",
+      "reason": "Pages one short at the front. The conclusion reports Alchian's reason for keeping utility (friendship and reputation cannot be traded or measured in money, so only utility can measure them); that is printed at the foot of p. 130, not on p. 131, where only the tail of the sentence and the author's reply appear. Everything else matches p. 131, and the anchors 子女們 and 割愛 occur there (非金錢物品 on both 130 and 131).",
+      "fixed": {
+        "pages": [{"vol": 1, "from": 130, "to": 131}]
+      }
+    }
+  ],
+  "missed": [
+    {
+      "name_zh": "福利經濟學仍然盛行：政府與經濟顧問",
+      "name_en": "Why welfare economics survives: governments and economist advisers",
+      "kind": "observed",
+      "place_time": "",
+      "phenomenon": "Samuelson, a leading welfare economist, showed in a 1950 paper that however much total national income rises, if even one person's income falls economics cannot establish that social welfare has improved. Yet welfare economics (福利經濟) still has many practitioners.",
+      "constraint": "Self-interest on both sides: economists believe they can improve society and earn more by serving as government advisers; officials who want a policy for their own benefit need economists to endorse it, and pay them with taxpayers' money.",
+      "conclusion": "He explains the survival of welfare economics by the interests of economists and officials, not by its analytical standing, which he says is in serious doubt because utility (功用) cannot be compared between persons.",
+      "problem_types": ["government-regulation", "method-testing"],
+      "terms_zh": ["福利經濟", "功用", "社會福利", "經濟顧問"],
+      "pages": [{"vol": 1, "from": 116, "to": 117}],
+      "anchor_terms": ["福利經濟", "納稅人", "經濟顧問"],
+      "source": "own",
+      "uncertain": "Borderline case: stated as a general observation with no named government, place or date; the only dated element is Samuelson's 1950 paper, which the page does not title."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "ok", "reason": ""},
+    {"index": 1, "verdict": "ok", "reason": ""},
+    {"index": 2, "verdict": "ok", "reason": ""},
+    {"index": 3, "verdict": "ok", "reason": ""},
+    {"index": 4, "verdict": "ok", "reason": ""},
+    {"index": 5, "verdict": "fix", "reason": "p. 150 says the growth had run only twenty-nine years, short of thirty (a statement that the run was over), not a forecast that it 'would last' 29 years; the page also gives a reason for the Lin-Li forecast (no regular ups and downs seen in thirty-odd years of reform), which was left out; the page does not say 'labour market' in naming the constraint.",
+     "fixed": {
+       "phenomenon": "Over thirty-odd years of reform China showed no regular ups and downs, which he suggests may be why Lin Yifu and Li Yining said in 2013 that holding 8 per cent growth for another twenty or thirty years was no problem. Earlier, when he saw Beijing really enforcing the new Labour Contract Law two months after its introduction in early 2008, he wrote at once that China's remarkable growth had run for only twenty-nine years, short of thirty.",
+       "constraint": "A change in constraints (局限) brought by the new law; he also cites frequent policy errors and doubtful statistics as reasons to doubt the optimistic forecast."
+     }},
+    {"index": 6, "verdict": "fix", "reason": "the sunspot explanation and the observed match with crop failures are Jevons's, so source must name him; the rest is as printed.",
+     "fixed": {
+       "source": "Stanley Jevons (sunspot theory); the agricultural reading is his own guess"
+     }},
+    {"index": 7, "verdict": "ok", "reason": ""},
+    {"index": 8, "verdict": "ok", "reason": "Co-author correctly left unnamed (p. 151 says only a woman)."},
+    {"index": 9, "verdict": "ok", "reason": ""},
+    {"index": 10, "verdict": "ok", "reason": "1975 and the 1,700 to 120 fall are as printed on p. 153."},
+    {"index": 11, "verdict": "fix", "reason": "kept as a case because p. 153 names three instances and pp. 153-154 report his search of the legislative records; but the conclusion softens the page: he says he has no explanation, not 'no full explanation'. The post-war / pre-WWII discrepancy is recorded as printed and left unresolved, which is right.",
+     "fixed": {
+       "conclusion": "Economic declines caused by government policy errors are common in history and hard to recover from. On why such controls are not withdrawn he says he has no explanation, and only quotes the closing comment of his 1975 article: the guess that the legislative process admits mistakes more effectively than the market gets a negative answer."
+     }},
+    {"index": 12, "verdict": "fix", "reason": "'even in chaos' is the reader's gloss; p. 154 says only that money is always important and indispensable, placing the remark after the Nationalist depreciations.",
+     "fixed": {
+       "conclusion": "He tells it to show that money is always important and cannot be done without, even after the rapid depreciations just described."
+     }},
+    {"index": 13, "verdict": "fix", "reason": "the last clause of the conclusion (stability is hard when the issuer cannot be trusted) is the reader's inference; the pages say the government broke its word, the currencies were all frauds, and (p. 160) that claiming an anchor while having none was open deception.",
+     "fixed": {
+       "conclusion": "Although said to rest on gold or silver, these currencies were all frauds because the government did not keep its word; he later cites the Nationalists as the example of claiming an anchor while having none, which he calls open deception. He uses the episode among his examples that stabilising a currency's value is not easy."
+     }},
+    {"index": 14, "verdict": "ok", "reason": ""},
+    {"index": 15, "verdict": "fix", "reason": "constraint overstates: p. 157 says the choice of peg rate has considerable latitude because of the board's adjusting function, not that almost any reasonable rate can be held. Also p. 156 says Bremridge was considering re-adopting the board, and that Cheung came to understand why after the talks.",
+     "fixed": {
+       "constraint": "The currency board's adjusting mechanism (automatic changes in the money quantity), which he says leaves considerable latitude in choosing the rate to peg at."
+     }},
+    {"index": 16, "verdict": "ok", "reason": ""}
+  ],
+  "missed": []
+}

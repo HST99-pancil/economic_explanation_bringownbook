@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: smallholders-sell-through-dealers
+expected_outcome: |
+  An analysis in Chinese that follows the book's method: the phenomenon stated as a fact, the closest case or chapter in the book with pages, a constraint (an observable cost such as information, measurement, transport or enforcement cost) that accounts for the use of dealers, an implication that could be observed, an observation that would refute it, and a clear line between the book's statements and the writer's inference. It treats exploitation as a claim to be tested, not as an explanation.

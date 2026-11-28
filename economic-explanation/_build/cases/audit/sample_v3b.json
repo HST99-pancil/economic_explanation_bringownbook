@@ -1,0 +1,430 @@
+[
+ {
+  "id": "3.6-06",
+  "chapter": "3.6",
+  "checked": true,
+  "name_zh": "八個蘋果的全部或零訂價",
+  "name_en": "All-or-nothing pricing of eight apples",
+  "kind": "stylised",
+  "place_time": "",
+  "phenomenon": "A consumer's highest average value for eight apples is five dollars each, but at a price of five dollars a unit he would buy only three, since five dollars is his marginal value at three. A monopoly seller who knows this charges five dollars each but insists the buyer take all eight or get none.",
+  "constraint": "The seller's ability to tie price to a required quantity, so that the consumer moves along his all-or-nothing demand curve (全部或零需求曲線), i.e. his average value curve; alternatively, charging a different price for each small unit down the demand curve.",
+  "conclusion": "Selling this way extracts all the consumer's surplus (消費者盈餘); the consumer's ordinary demand curve becomes the seller's marginal revenue curve, and the seller's best output is where marginal cost equals the consumer's marginal value, so the deadweight triangle (死三角) disappears.",
+  "source": "own",
+  "problem_types": [
+   "pricing-arrangement",
+   "competition-criteria"
+  ],
+  "terms_zh": [
+   "全部或零",
+   "消費者盈餘",
+   "死三角",
+   "邊際用值",
+   "平均用值"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 188,
+    "to": 189
+   }
+  ],
+  "anchor_terms": [
+   "八個蘋果",
+   "全部或零"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "3.7-06",
+  "chapter": "3.7",
+  "checked": false,
+  "name_zh": "商場攤檔的名牌假貨討價還價",
+  "name_en": "Bargaining for identical fake branded goods at mall stalls",
+  "kind": "observed",
+  "place_time": "",
+  "phenomenon": "In one shopping mall different stalls sell the same fake branded goods, and sometimes a single stall sells the same item; after bargaining, different customers end up paying very different prices.",
+  "constraint": "not stated",
+  "conclusion": "Bargaining cannot occur without price discrimination, and without price discrimination there would be no bargaining; he defers the analysis to chapter 8.",
+  "source": "own",
+  "problem_types": [
+   "price-discrimination",
+   "pricing-arrangement"
+  ],
+  "terms_zh": [
+   "討價還價",
+   "價格分歧",
+   "名牌假貨"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 208,
+    "to": 208
+   }
+  ],
+  "anchor_terms": [
+   "攤檔",
+   "名牌假貨"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "3.7-13",
+  "chapter": "3.7",
+  "checked": true,
+  "name_zh": "昔日美國迪士尼樂園的入場費",
+  "name_en": "Old US Disneyland entry fees and ride-ticket books",
+  "kind": "observed",
+  "place_time": "Disneyland, United States, in earlier years",
+  "phenomenon": "Disneyland charged different groups of visitors different entry fees. It also offered a choice of buying a whole booklet of twenty-odd tickets for different rides, after which entry was free.",
+  "constraint": "not stated",
+  "conclusion": "The group-specific entry fees are price discrimination and the nearest real case to first-degree (perfect) discrimination, since different groups lose different amounts of consumer surplus. The ticket booklet is an all-or-nothing arrangement equivalent to an entry fee, and probably the closest thing to Burstein's idea, though an entry fee sells only a permit, not an enjoyable good.",
+  "source": "own",
+  "problem_types": [
+   "price-discrimination",
+   "pricing-arrangement"
+  ],
+  "terms_zh": [
+   "無瑕價格分歧",
+   "消費者盈餘",
+   "全部或零"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 212,
+    "to": 212
+   },
+   {
+    "vol": 3,
+    "from": 229,
+    "to": 229
+   }
+  ],
+  "anchor_terms": [
+   "迪士尼樂園",
+   "入場費"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "3.7-36",
+  "chapter": "3.7",
+  "checked": true,
+  "name_zh": "打假貨",
+  "name_en": "Cracking down on counterfeits",
+  "kind": "observed",
+  "place_time": "Not stated; from his earlier article 《打假貨是蠢行為嗎？》",
+  "phenomenon": "Some fakes harm the genuine product, but widespread fakes of branded watches and handbags advertise the genuine goods.",
+  "constraint": "not stated",
+  "conclusion": "A law eliminating such fakes would hurt the genuine brand owners, the hundreds of thousands of workers who make fakes, and consumers; the same phenomenon can carry different economic meanings, so uniform government policy can do harm.",
+  "source": "own",
+  "problem_types": [
+   "government-regulation"
+  ],
+  "terms_zh": [
+   "假貨",
+   "打假"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 238,
+    "to": 239
+   }
+  ],
+  "anchor_terms": [
+   "假貨",
+   "手袋"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "3.7-39",
+  "chapter": "3.7",
+  "checked": true,
+  "name_zh": "神州黃牛炒上炒落",
+  "name_en": "Ticket touts in mainland China, pushing prices up and down",
+  "kind": "observed",
+  "place_time": "Mainland China, recent years before 2009; a world table-tennis final in Shanghai; a piano recital in Guangzhou about two years before the article",
+  "phenomenon": "Tickets are small and expire at show time, so touts must act fast and work in groups linked by mobile phones. Underpriced public tickets, such as Spring Festival train tickets, are heavily touted. For concerts and sports, prices are high, free tickets go to officials who do not attend, and buyers who cannot attend sell through touts, so tout prices often fall below face value. In Shanghai a tout first promised a best seat at about 50% above face value, then, once the final was all-Chinese, said prices would fall, and Cheung got a ticket at half price; in Guangzhou he found two-thirds of the hall empty and touts undercutting the box office, whose prices were fixed.",
+  "constraint": "Time-limited tickets; underpriced public tickets; complimentary tickets to officials; fixed box-office prices that cannot be adjusted",
+  "conclusion": "Touting is not only marking prices up but sometimes down; underpriced public tickets benefit those with power to issue them; he cites this as evidence that China's markets are freer and livelier than the West's.",
+  "source": "own",
+  "problem_types": [
+   "middlemen-agents",
+   "price-control",
+   "pricing-arrangement"
+  ],
+  "terms_zh": [
+   "炒黃牛",
+   "黃牛黨",
+   "炒落",
+   "贈票"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 239,
+    "to": 242
+   }
+  ],
+  "anchor_terms": [
+   "乒乓球",
+   "鋼琴演奏",
+   "贈票"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "3.8-11",
+  "chapter": "3.8",
+  "checked": true,
+  "name_zh": "醫療保險的不利選擇與道德風險",
+  "name_en": "Adverse selection and moral hazard in medical insurance",
+  "kind": "others-work",
+  "place_time": "United States; Arrow's 1963 article",
+  "phenomenon": "Arrow pointed out that buyers of health insurance know their own health better than the insurer, so insurers meet customers who lean towards poor health, and that the insured become less careful, for example taking less care against fire or seeing doctors more readily. He noted that American medical costs rose sharply as government pushed medical insurance.",
+  "constraint": "In Arrow's account, the difference in information between insured and insurer. The author adds what Arrow did not say: the data show the rise in medical costs came mainly from sharply higher lawyers' fees for litigating insurance claims, which were passed into medical charges.",
+  "conclusion": "The author declines to analyse how the market responds to adverse selection, calling it too large a subject. He judges that Arrow's article circled around the Pareto condition and did not derive and test hypotheses about the market changes that medical insurance brings.",
+  "source": "阿羅",
+  "problem_types": [
+   "information-cost",
+   "contract-choice"
+  ],
+  "terms_zh": [
+   "道德風險",
+   "不利的選擇",
+   "醫療保險",
+   "帕累托"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 256,
+    "to": 257
+   }
+  ],
+  "anchor_terms": [
+   "道德風險",
+   "醫療保險",
+   "律師"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "3.8-12",
+  "chapter": "3.8",
+  "checked": false,
+  "name_zh": "訊號理論：大學畢業作為求職訊號",
+  "name_en": "Spence's signalling: the university degree as a job-market signal",
+  "kind": "others-work",
+  "place_time": "Labour market between employers and employees; Spence 1973",
+  "phenomenon": "Employer and job seeker know different things about the worker's ability. Applicants present their records, for example being a graduate of a certain university, as a signal. As the author summarises the theory, the signal may change how income is divided among workers but does not raise their total output, so the costly investment in a degree made for the sake of the signal, which may even mislead, is a waste to society.",
+  "constraint": "In the theory, the difference in information between employer and employee. The author adds two things the theory leaves out: signalling analysis considers only time-wage contracts although piece-rate, sharing, bonus and per-project contracts can be chosen; and competition eliminates those who misjudge.",
+  "conclusion": "If all production were done under piece-rate contracts (件工合約) the applicant's record would not matter, so the waste from signalling cannot exceed the difference in transaction costs between time wages and piece rates, and must also be weighed against the other contracts that reduce it. An employer repeatedly misled by signals, or a job seeker who invests wrongly in them, is eliminated by the market. He finds the person-based asymmetric-information theory of little use for explanation.",
+  "source": "M. Spence",
+  "problem_types": [
+   "information-cost",
+   "labour-market",
+   "contract-choice"
+  ],
+  "terms_zh": [
+   "訊號",
+   "訊息不對稱",
+   "件工合約",
+   "時間工資"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 257,
+    "to": 259
+   }
+  ],
+  "anchor_terms": [
+   "Spence",
+   "履歷",
+   "畢業生"
+  ],
+  "uncertain": "The theory appears only in the author's brief summary. The two criticisms are the same ones entry 10 (name cards and the Rolls-Royce) carries, so the two entries overlap in constraint and conclusion."
+ },
+ {
+  "id": "3.8-25",
+  "chapter": "3.8",
+  "checked": true,
+  "name_zh": "傅抱石十六幅畫作",
+  "name_en": "A set of sixteen Fu Baoshi paintings withdrawn from auction",
+  "kind": "observed",
+  "place_time": "A Hong Kong auction house, more than twenty years before writing",
+  "phenomenon": "A set of sixteen paintings by Fu Baoshi was put up for auction. One expert published that they were genuine works of national-treasure standing and then published again that they were absurd fakes; two of the author's friends who know the painter's work well split, one for genuine and one for fake. The auction house withdrew the lot.",
+  "constraint": "not stated",
+  "conclusion": "Reasoning from logic alone, he thinks the chance they were genuine is not small: if as many as sixteen could be faked well enough to fool some experts, Fu Baoshi's paintings would not be so valuable today.",
+  "source": "own",
+  "problem_types": [
+   "information-cost",
+   "measurement-enforcement"
+  ],
+  "terms_zh": [
+   "鑑證",
+   "拍賣行",
+   "真品",
+   "專家"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 269,
+    "to": 270
+   }
+  ],
+  "anchor_terms": [
+   "傅抱石",
+   "十六幅",
+   "拍賣行"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "3.8-40",
+  "chapter": "3.8",
+  "checked": true,
+  "name_zh": "餐館不議價與婚禮酒席",
+  "name_en": "No haggling in restaurants; wedding banquets",
+  "kind": "observed",
+  "place_time": "",
+  "phenomenon": "Diners order from the menu at the listed prices without bargaining. Booking a wedding banquet does involve bargaining, but the outcome differs little from the price the restaurant quoted.",
+  "constraint": "The food has not yet been produced when the price is agreed, so pressing the price down can bring smaller portions or otherwise harm what is later served.",
+  "conclusion": "Substantial information cost and idle staff do not always produce haggling.",
+  "source": "own",
+  "problem_types": [
+   "pricing-arrangement",
+   "measurement-enforcement"
+  ],
+  "terms_zh": [
+   "討價還價",
+   "議價",
+   "訊息費用"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 281,
+    "to": 281
+   }
+  ],
+  "anchor_terms": [
+   "餐館",
+   "餐牌",
+   "酒席"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "3.8-46",
+  "chapter": "3.8",
+  "checked": true,
+  "name_zh": "大拍賣、小拍賣與小鎮拍賣",
+  "name_en": "Major sales, minor sales and small-town art auctions",
+  "kind": "observed",
+  "place_time": "Chinese art auctions; the author's own purchase, date not stated",
+  "phenomenon": "A famous auction house's lots are not all genuine, but its fakes must be good enough that only experts can tell. Some hold two major sales a year of selected, more reliable lots and many minor sales that are more casual with a higher share of fakes. At a minor sale the author bought two small genuine calligraphy pieces by 納蘭容若 for three thousand renminbi because he and his expert friends judged better than the house's experts, but flying there with his wife cost several times the price. Auctions in obscure small towns sell almost only fakes; an occasional genuine piece goes cheaply because local experts mistake it, and two of his expert friends earn from this, with hard study.",
+  "constraint": "The substantial information cost of authentication; and the house's reputation, which would fall quickly, lowering all its prices, if laymen could see many fakes among its lots.",
+  "conclusion": "Quality clusters by venue. The rare genuine item in a low-grade sale, and the hard work needed to profit from it, confirm the clustering law.",
+  "source": "own",
+  "problem_types": [
+   "information-cost",
+   "middlemen-agents"
+  ],
+  "terms_zh": [
+   "類聚定律",
+   "質以類聚",
+   "拍賣行",
+   "鑑證"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 284,
+    "to": 284
+   }
+  ],
+  "anchor_terms": [
+   "納蘭容若",
+   "小拍賣",
+   "大拍賣"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "3.8-51",
+  "chapter": "3.8",
+  "checked": true,
+  "name_zh": "菜販在蔬菜上加水",
+  "name_en": "Vegetable sellers watering their vegetables",
+  "kind": "observed",
+  "place_time": "",
+  "phenomenon": "Market vegetable sellers sprinkle water on their vegetables, which makes them look fresher, but the purpose of adding water again and again is to add weight. Customers may not know this.",
+  "constraint": "Competition: every seller adds water.",
+  "conclusion": "Nobody gains, and the return is the same as if no one added water and the price were higher; a seller who abstains while competitors add water at the same price is eliminated. Cheating pays only when you cheat, competitors do not, and you escape detection, as with selling cheaper fake crab, and then usually only for a while.",
+  "source": "own",
+  "problem_types": [
+   "measurement-enforcement",
+   "competition-criteria"
+  ],
+  "terms_zh": [
+   "欺騙定律",
+   "競爭",
+   "淘汰"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 287,
+    "to": 287
+   }
+  ],
+  "anchor_terms": [
+   "蔬菜",
+   "菜販",
+   "加水"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "3.8-59",
+  "chapter": "3.8",
+  "checked": true,
+  "name_zh": "影碟、膠卷與香口膠的假貨",
+  "name_en": "Where fakes do harm: discs, film and chewing gum",
+  "kind": "observed",
+  "place_time": "Mainland China; photographic film 'some years ago'",
+  "phenomenon": "For video discs, records and books, fakes undoubtedly harm the genuine product. Products valued for function, such as cameras, are hard to fake and no fakes are seen. Photographic film, however, had many fakes in China, slightly poorer but decent, made by importing bulk rolls from a certain country and repackaging them; he has heard that brand-name chewing gum is faked as well.",
+  "constraint": "Whether the genuine and the fake can be told apart, and how high the price is.",
+  "conclusion": "Not all fakes benefit the genuine product. Low-priced goods in which real and fake are hard to tell apart are difficult to deal with.",
+  "source": "own",
+  "problem_types": [
+   "information-cost",
+   "patents-knowledge"
+  ],
+  "terms_zh": [
+   "假貨",
+   "真假難分",
+   "盜版"
+  ],
+  "pages": [
+   {
+    "vol": 3,
+    "from": 291,
+    "to": 291
+   }
+  ],
+  "anchor_terms": [
+   "膠卷",
+   "香口膠",
+   "照相機"
+  ],
+  "uncertain": ""
+ }
+]

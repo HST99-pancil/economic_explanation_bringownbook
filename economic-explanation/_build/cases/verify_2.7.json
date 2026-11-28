@@ -1,0 +1,22 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "fix", "reason": "All figures are stated in the prose on pp. 174-175 and the arithmetic holds; anchors occur on p. 174. The tag rent-dissipation is wrong: the case is about a title's rent contribution to overhead, and nothing on the pages concerns dissipation.",
+     "fixed": {"problem_types": ["firm-organisation", "competition-criteria"]}},
+    {"index": 1, "verdict": "ok", "reason": "Every figure reported (15.89, 9.52, 4.93, 4.52 at 70,000, the wastage rates, the 1,400 minimum up to 6,000) is stated in the prose on pp. 176-177. The p. 175 table was compared with the scan (pdf 426): the OCR figures, the title and the July 2001 date all match. Anchors occur on pp. 175 and 177."},
+    {"index": 2, "verdict": "ok", "reason": "All on p. 176; anchors occur there."},
+    {"index": 3, "verdict": "ok", "reason": "Figures (4.93, about two weeks, 6.57 for four printers, 5.39 for two) are in the prose on p. 177; the text says only two of the Chapter 6 reasons are shared, which the entry's wording covers. Anchors occur on p. 177."},
+    {"index": 4, "verdict": "ok", "reason": "All on p. 178; anchors occur there. The second table was compared with the scan (pdf 429) and the OCR figures match, though the entry rightly keeps them out of the phenomenon."},
+    {"index": 5, "verdict": "fix", "reason": "Constraint states as fact that average cost per title rises; p. 180 says only that it can very easily rise. Rest and anchors are right.",
+     "fixed": {"constraint": "The relevant unit of quantity for the printer and the publisher is the title (書號), each run being one 'project' (工程); for a printer handling many titles, average cost measured per title can very easily rise."}},
+    {"index": 6, "verdict": "ok", "reason": "Matches pp. 180-181; anchors occur there."},
+    {"index": 7, "verdict": "ok", "reason": "Matches pp. 179 and 182; anchors occur on those pages."},
+    {"index": 8, "verdict": "ok", "reason": "Matches pp. 183-184. The Ming figure is given as 'reportedly' in the phenomenon and flagged as hearsay in uncertain, as the page has it. Anchors occur on p. 183."},
+    {"index": 9, "verdict": "fix", "reason": "place_time dates the invention to sixty-odd years earlier; p. 184 only compares today's pen with the pen of sixty-odd years ago and gives no date for the invention. Rest and anchors are right.",
+     "fixed": {"place_time": "Hong Kong today (price and tutoring wage); today's pen is compared with that of sixty-odd years earlier; date of the invention not stated"}},
+    {"index": 10, "verdict": "ok", "reason": "Matches p. 185; numbers and anchors check."},
+    {"index": 11, "verdict": "ok", "reason": "Matches p. 185; anchors occur there."},
+    {"index": 12, "verdict": "ok", "reason": "Matches pp. 186-187; anchors occur on p. 186."},
+    {"index": 13, "verdict": "ok", "reason": "Matches p. 187; anchors occur there."}
+  ],
+  "missed": []
+}

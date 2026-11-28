@@ -1,0 +1,3348 @@
+[
+{
+"pdf_page": 48,
+"wrong": "律的一雖然",
+"right": "律的——雖然"
+},
+{
+"pdf_page": 50,
+"wrong": "規律但雨",
+"right": "規律——但雨"
+},
+{
+"pdf_page": 50,
+"wrong": "生長",
+"right": "生長——"
+},
+{
+"pdf_page": 51,
+"wrong": "refutableby",
+"right": "refutable by"
+},
+{
+"pdf_page": 52,
+"wrong": "adhoctheory",
+"right": "ad hoc theory"
+},
+{
+"pdf_page": 53,
+"wrong": "邏輯(tautology）",
+"right": "邏輯（tautology）"
+},
+{
+"pdf_page": 54,
+"wrong": "的問題",
+"right": "的問題——",
+"join_para": 2
+},
+{
+"pdf_page": 55,
+"wrong": "為MV=PQ了",
+"right": "為MV≡PQ了"
+},
+{
+"pdf_page": 55,
+"wrong": "格(P）乘",
+"right": "格（P）乘"
+},
+{
+"pdf_page": 56,
+"wrong": "律(Coase",
+"right": "律（Coase"
+},
+{
+"pdf_page": 58,
+"wrong": "bleimplica",
+"right": "ble implica"
+},
+{
+"pdf_page": 58,
+"wrong": "（A一B）",
+"right": "（A→B）"
+},
+{
+"pdf_page": 58,
+"wrong": "B一Not A",
+"right": "B→Not A"
+},
+{
+"pdf_page": 58,
+"wrong": "雲（NotB）",
+"right": "雲（Not B）"
+},
+{
+"pdf_page": 58,
+"wrong": "證A一B）",
+"right": "證A→B）"
+},
+{
+"pdf_page": 58,
+"wrong": "雨（NotB",
+"right": "雨（Not B"
+},
+{
+"pdf_page": 58,
+"wrong": "NotA）的事",
+"right": "Not A）的事"
+},
+{
+"pdf_page": 58,
+"wrong": "雲（NotA",
+"right": "雲（Not A"
+},
+{
+"pdf_page": 58,
+"wrong": "A一Not",
+"right": "A→Not"
+},
+{
+"pdf_page": 58,
+"wrong": "NotB）來",
+"right": "Not B）來"
+},
+{
+"pdf_page": 58,
+"wrong": "益（NotA）",
+"right": "益（Not A）"
+},
+{
+"pdf_page": 58,
+"wrong": "(NotB）",
+"right": "（Not B）"
+},
+{
+"pdf_page": 58,
+"wrong": "作(",
+"right": "作（"
+},
+{
+"pdf_page": 59,
+"wrong": "“A一B，所",
+"right": "“A→B，所"
+},
+{
+"pdf_page": 59,
+"wrong": "所以NotA",
+"right": "所以Not A"
+},
+{
+"pdf_page": 59,
+"wrong": "A一Not",
+"right": "A→Not"
+},
+{
+"pdf_page": 59,
+"wrong": "NotB”這",
+"right": "Not B”這"
+},
+{
+"pdf_page": 62,
+"wrong": "義(meaning",
+"right": "義（meaning"
+},
+{
+"pdf_page": 63,
+"wrong": "沒有限製。",
+"right": "沒有限制。"
+},
+{
+"pdf_page": 65,
+"wrong": "條件(test",
+"right": "條件（test"
+},
+{
+"pdf_page": 65,
+"wrong": "出現·…。",
+"right": "出現……。"
+},
+{
+"pdf_page": 65,
+"wrong": "戊….等等",
+"right": "戊……等等"
+},
+{
+"pdf_page": 65,
+"wrong": "均衡(diseq",
+"right": "均衡（diseq"
+},
+{
+"pdf_page": 69,
+"wrong": "條件(constr",
+"right": "條件（constr"
+},
+{
+"pdf_page": 73,
+"wrong": "假說(hypo",
+"right": "假說（hypo"
+},
+{
+"pdf_page": 73,
+"wrong": "勒索恐嚇",
+"right": "勒索、恐嚇"
+},
+{
+"pdf_page": 73,
+"wrong": "隱瞞偷懶",
+"right": "隱瞞、偷懶"
+},
+{
+"pdf_page": 73,
+"wrong": "偷懶機會",
+"right": "偷懶、機會"
+},
+{
+"pdf_page": 74,
+"wrong": "Theory,\"Journal",
+"right": "Theory,\" Journal"
+},
+{
+"pdf_page": 78,
+"wrong": "Wealthof Nations",
+"right": "Wealth of Nations"
+},
+{
+"pdf_page": 78,
+"wrong": "Sentiments)",
+"right": "Sentiments）"
+},
+{
+"pdf_page": 80,
+"wrong": "的廣闆度決",
+"right": "的廣闊度決"
+},
+{
+"pdf_page": 82,
+"wrong": "後果一——斯密",
+"right": "後果——斯密"
+},
+{
+"pdf_page": 82,
+"wrong": "DarkSideofthe",
+"right": "Dark Side of the"
+},
+{
+"pdf_page": 82,
+"wrong": "》(The Dark",
+"right": "》（The Dark"
+},
+{
+"pdf_page": 83,
+"wrong": "（A．Marsha",
+"right": "（A. Marsha"
+},
+{
+"pdf_page": 85,
+"wrong": "refutableimplic",
+"right": "refutable implic"
+},
+{
+"pdf_page": 85,
+"wrong": "作三….”聽",
+"right": "作三……”聽"
+},
+{
+"pdf_page": 86,
+"wrong": "是：個人”(ind",
+"right": "是：“個人”（ind"
+},
+{
+"pdf_page": 86,
+"wrong": "”(individual",
+"right": "”（individual"
+},
+{
+"pdf_page": 87,
+"wrong": "自由一——被",
+"right": "自由——被"
+},
+{
+"pdf_page": 87,
+"wrong": "體的取舍，",
+"right": "體的取捨，"
+},
+{
+"pdf_page": 87,
+"wrong": "”(convention",
+"right": "”（convention"
+},
+{
+"pdf_page": 88,
+"wrong": "theory)被稱",
+"right": "theory）被稱"
+},
+{
+"pdf_page": 89,
+"wrong": "捐錢·.都是",
+"right": "捐錢……都是"
+},
+{
+"pdf_page": 90,
+"wrong": "“側隱之心",
+"right": "“惻隱之心"
+},
+{
+"pdf_page": 90,
+"wrong": "的側隱之心",
+"right": "的惻隱之心"
+},
+{
+"pdf_page": 92,
+"wrong": "“私”，private”",
+"right": "“私”，“private”"
+},
+{
+"pdf_page": 92,
+"wrong": "Theory,\"Journal",
+"right": "Theory,” Journal"
+},
+{
+"pdf_page": 92,
+"wrong": "\"Uncertainty",
+"right": "“Uncertainty"
+},
+{
+"pdf_page": 96,
+"wrong": "競爭(competit",
+"right": "競爭（competit"
+},
+{
+"pdf_page": 96,
+"wrong": "商品(commodi",
+"right": "商品（commodi"
+},
+{
+"pdf_page": 97,
+"wrong": "物品“有勝於無",
+"right": "物品——“有勝於無"
+},
+{
+"pdf_page": 98,
+"wrong": "rcity)的定義",
+"right": "rcity）的定義"
+},
+{
+"pdf_page": 98,
+"wrong": "缺乏物品一種",
+"right": "缺乏物品——一種"
+},
+{
+"pdf_page": 99,
+"wrong": "缺乏的一既然",
+"right": "缺乏的——既然"
+},
+{
+"pdf_page": 99,
+"wrong": "ition)是指",
+"right": "ition）是指"
+},
+{
+"pdf_page": 99,
+"wrong": "競爭一——所有",
+"right": "競爭——所有"
+},
+{
+"pdf_page": 102,
+"wrong": "perty）競爭",
+"right": "perty）、競爭"
+},
+{
+"pdf_page": 102,
+"wrong": "tition）缺乏",
+"right": "tition）、缺乏"
+},
+{
+"pdf_page": 107,
+"wrong": "題(multiple",
+"right": "題（multiple"
+},
+{
+"pdf_page": 108,
+"wrong": "(value judg",
+"right": "（value judg"
+},
+{
+"pdf_page": 110,
+"wrong": "使用(resourc",
+"right": "使用（resourc"
+},
+{
+"pdf_page": 112,
+"wrong": "（adhoc the",
+"right": "（ad hoc the"
+},
+{
+"pdf_page": 112,
+"wrong": "謬論(nonsen",
+"right": "謬論（nonsen"
+},
+{
+"pdf_page": 112,
+"wrong": "nonsense) O",
+"right": "nonsense）。"
+},
+{
+"pdf_page": 113,
+"wrong": "Law &Econo",
+"right": "Law & Econo"
+},
+{
+"pdf_page": 114,
+"wrong": "utility功用",
+"right": "utility——功用"
+},
+{
+"pdf_page": 116,
+"wrong": "邊沁（I.",
+"right": "邊沁（J."
+},
+{
+"pdf_page": 117,
+"wrong": "森(P. Samu",
+"right": "森（P. Samu"
+},
+{
+"pdf_page": 120,
+"wrong": "sharpened sh",
+"right": "sharpened—— sh"
+},
+{
+"pdf_page": 121,
+"wrong": "R. H．Coase",
+"right": "R. H. Coase"
+},
+{
+"pdf_page": 121,
+"wrong": "丁…用盡",
+"right": "丁……用盡"
+},
+{
+"pdf_page": 122,
+"wrong": "utility—功用",
+"right": "utility——功用"
+},
+{
+"pdf_page": 123,
+"wrong": "物品(complem",
+"right": "物品（complem"
+},
+{
+"pdf_page": 123,
+"wrong": "J.von Neu",
+"right": "J. von Neu"
+},
+{
+"pdf_page": 123,
+"wrong": "Neumann，1903",
+"right": "Neumann, 1903"
+},
+{
+"pdf_page": 123,
+"wrong": "Morgenstern，19",
+"right": "Morgenstern, 19"
+},
+{
+"pdf_page": 124,
+"wrong": "Fisher，1867",
+"right": "Fisher, 1867"
+},
+{
+"pdf_page": 124,
+"wrong": "Jevons，1835",
+"right": "Jevons, 1835"
+},
+{
+"pdf_page": 126,
+"wrong": "不多這是愛",
+"right": "不多——這是愛"
+},
+{
+"pdf_page": 126,
+"wrong": "願意舍甲而",
+"right": "願意捨甲而"
+},
+{
+"pdf_page": 127,
+"wrong": "下降定理' (po",
+"right": "下降定理”（po"
+},
+{
+"pdf_page": 127,
+"wrong": "(postulate",
+"right": "（postulate"
+},
+{
+"pdf_page": 127,
+"wrong": "tution)。",
+"right": "tution）。"
+},
+{
+"pdf_page": 130,
+"wrong": "A. Marshal1）",
+"right": "A. Marshall）"
+},
+{
+"pdf_page": 130,
+"wrong": "（SirRobert",
+"right": "（Sir Robert"
+},
+{
+"pdf_page": 130,
+"wrong": "Giffen，1827",
+"right": "Giffen, 1827"
+},
+{
+"pdf_page": 132,
+"wrong": "貝克爾(Gary",
+"right": "貝克爾（Gary"
+},
+{
+"pdf_page": 139,
+"wrong": "假設一個人在",
+"right": "假設——個人在"
+},
+{
+"pdf_page": 143,
+"wrong": "定律一即是",
+"right": "定律——即是"
+},
+{
+"pdf_page": 143,
+"wrong": "收入—real",
+"right": "收入——real"
+},
+{
+"pdf_page": 143,
+"wrong": "income不變",
+"right": "income——不變"
+},
+{
+"pdf_page": 144,
+"wrong": "》(Pric",
+"right": "》（Pric"
+},
+{
+"pdf_page": 152,
+"wrong": "（stock)",
+"right": "（stock）"
+},
+{
+"pdf_page": 155,
+"wrong": "到捲四",
+"right": "到卷四"
+},
+{
+"pdf_page": 156,
+"wrong": "把樹乾橫",
+"right": "把樹幹橫"
+},
+{
+"pdf_page": 158,
+"wrong": "A. Dixector",
+"right": "A. Director"
+},
+{
+"pdf_page": 158,
+"wrong": "Pigou，1877",
+"right": "Pigou, 1877"
+},
+{
+"pdf_page": 158,
+"wrong": "Dixector，19",
+"right": "Director, 19"
+},
+{
+"pdf_page": 160,
+"wrong": "何謂價？》",
+"right": "何謂價?》"
+},
+{
+"pdf_page": 163,
+"wrong": "discrimination）",
+"right": "discrimination）。"
+},
+{
+"pdf_page": 163,
+"wrong": "是重要的。)",
+"right": "是重要的。）"
+},
+{
+"pdf_page": 175,
+"wrong": "期(expecta",
+"right": "期（expecta"
+},
+{
+"pdf_page": 175,
+"wrong": "了。)",
+"right": "了。）"
+},
+{
+"pdf_page": 175,
+"wrong": "”(ceteris",
+"right": "”（ceteris"
+},
+{
+"pdf_page": 175,
+"wrong": "ceterisparibus",
+"right": "ceteris paribus"
+},
+{
+"pdf_page": 175,
+"wrong": "析(regress",
+"right": "析（regress"
+},
+{
+"pdf_page": 176,
+"wrong": "素(other th",
+"right": "素（other th"
+},
+{
+"pdf_page": 176,
+"wrong": "件(test con",
+"right": "件（test con"
+},
+{
+"pdf_page": 176,
+"wrong": "意(implicat",
+"right": "意（implicat"
+},
+{
+"pdf_page": 180,
+"wrong": "質量—quality",
+"right": "質量——quality"
+},
+{
+"pdf_page": 182,
+"wrong": "生(J. Umbeck)",
+"right": "生（J. Umbeck）"
+},
+{
+"pdf_page": 186,
+"wrong": "(basement）",
+"right": "(basement)"
+},
+{
+"pdf_page": 189,
+"wrong": "Law &Economics",
+"right": "Law & Economics"
+},
+{
+"pdf_page": 189,
+"wrong": "Segall, \"The",
+"right": "Segall, “The"
+},
+{
+"pdf_page": 189,
+"wrong": "Costs,\" Jou",
+"right": "Costs,” Jou"
+},
+{
+"pdf_page": 189,
+"wrong": "Cheung, \"A",
+"right": "Cheung, “A"
+},
+{
+"pdf_page": 189,
+"wrong": "Control,\" J",
+"right": "Control,” J"
+},
+{
+"pdf_page": 195,
+"wrong": "負相關一負者",
+"right": "負相關——負者"
+},
+{
+"pdf_page": 196,
+"wrong": "四個—1，2",
+"right": "四個——1，2"
+},
+{
+"pdf_page": 197,
+"wrong": "Pareto，1848",
+"right": "Pareto, 1848"
+},
+{
+"pdf_page": 198,
+"wrong": "佔為已有，",
+"right": "佔為己有，"
+},
+{
+"pdf_page": 202,
+"wrong": "缺乏(scar",
+"right": "缺乏（scar"
+},
+{
+"pdf_page": 202,
+"wrong": "city)不同",
+"right": "city）不同"
+},
+{
+"pdf_page": 202,
+"wrong": "過剩(surplus",
+"right": "過剩（surplus"
+},
+{
+"pdf_page": 203,
+"wrong": "價格管製，單",
+"right": "價格管制，單"
+},
+{
+"pdf_page": 203,
+"wrong": "被管製在市",
+"right": "被管制在市"
+},
+{
+"pdf_page": 205,
+"wrong": "卸責恐嚇",
+"right": "卸責、恐嚇"
+},
+{
+"pdf_page": 205,
+"wrong": "商人…這些",
+"right": "商人……這些"
+},
+{
+"pdf_page": 205,
+"wrong": "使用(resou",
+"right": "使用（resou"
+},
+{
+"pdf_page": 205,
+"wrong": "ution)這兩",
+"right": "ution）這兩"
+},
+{
+"pdf_page": 210,
+"wrong": "品(private",
+"right": "品（private"
+},
+{
+"pdf_page": 211,
+"wrong": "同用(concur",
+"right": "同用（concur"
+},
+{
+"pdf_page": 212,
+"wrong": "Mil1）",
+"right": "Mill）"
+},
+{
+"pdf_page": 212,
+"wrong": "Lindahl，1919",
+"right": "Lindahl, 1919"
+},
+{
+"pdf_page": 212,
+"wrong": "Pigou，1938",
+"right": "Pigou, 1938"
+},
+{
+"pdf_page": 212,
+"wrong": "Samuelson，1953",
+"right": "Samuelson, 1953"
+},
+{
+"pdf_page": 217,
+"wrong": "很快一——火",
+"right": "很快——火"
+},
+{
+"pdf_page": 220,
+"wrong": "市場一——就",
+"right": "市場——就"
+},
+{
+"pdf_page": 222,
+"wrong": ",\"(1919)",
+"right": ",\" (1919)"
+},
+{
+"pdf_page": 222,
+"wrong": "Resource,' J",
+"right": "Resource,\" J"
+},
+{
+"pdf_page": 222,
+"wrong": "tion,\"Journal",
+"right": "tion,\" Journal"
+},
+{
+"pdf_page": 228,
+"wrong": "而Ρ是交易",
+"right": "而P是交易"
+},
+{
+"pdf_page": 229,
+"wrong": "之處（E)就",
+"right": "之處（E）就"
+},
+{
+"pdf_page": 229,
+"wrong": "即sB°這B",
+"right": "即sB。這B"
+},
+{
+"pdf_page": 234,
+"wrong": "需求定律成本概念",
+"right": "需求定律、成本概念"
+},
+{
+"pdf_page": 235,
+"wrong": "大前提一那剛",
+"right": "大前提——那剛"
+},
+{
+"pdf_page": 236,
+"wrong": "自然科學(natural",
+"right": "自然科學（natural"
+},
+{
+"pdf_page": 241,
+"wrong": "核心話題一即是",
+"right": "核心話題——即是"
+},
+{
+"pdf_page": 269,
+"wrong": "略說一這定",
+"right": "略說——這定"
+},
+{
+"pdf_page": 270,
+"wrong": "Theoremof Ex",
+"right": "Theorem of Ex"
+},
+{
+"pdf_page": 277,
+"wrong": "Law &Econ",
+"right": "Law & Econ"
+},
+{
+"pdf_page": 277,
+"wrong": "Law& Econ",
+"right": "Law & Econ"
+},
+{
+"pdf_page": 280,
+"wrong": "theory”包括",
+"right": "theory，包括"
+},
+{
+"pdf_page": 282,
+"wrong": "利率(real rate",
+"right": "利率（real rate"
+},
+{
+"pdf_page": 282,
+"wrong": "結構(terms str",
+"right": "結構（terms str"
+},
+{
+"pdf_page": 285,
+"wrong": "(Incomeis a",
+"right": "(Income is a"
+},
+{
+"pdf_page": 285,
+"wrong": "得到的一果樹",
+"right": "得到的——果樹"
+},
+{
+"pdf_page": 285,
+"wrong": "事件(Income",
+"right": "事件（Income"
+},
+{
+"pdf_page": 288,
+"wrong": "收入轉變",
+"right": "收入轉變——",
+"join_para": 3
+},
+{
+"pdf_page": 289,
+"wrong": "部 . (Inter",
+"right": "部。(Inter"
+},
+{
+"pdf_page": 291,
+"wrong": "Investmentisthe",
+"right": "Investment is the"
+},
+{
+"pdf_page": 291,
+"wrong": "Incomeispotential",
+"right": "Income is potential"
+},
+{
+"pdf_page": 291,
+"wrong": "投資(investment",
+"right": "投資（investment"
+},
+{
+"pdf_page": 291,
+"wrong": "消費也）一這樣",
+"right": "消費也）——這樣"
+},
+{
+"pdf_page": 292,
+"wrong": "收藏·消費",
+"right": "收藏、消費"
+},
+{
+"pdf_page": 292,
+"wrong": "消費·職業",
+"right": "消費、職業"
+},
+{
+"pdf_page": 292,
+"wrong": "是好投資",
+"right": "是好投資——"
+},
+{
+"pdf_page": 293,
+"wrong": "的二一年所值",
+"right": "的二〇〇一年所值"
+},
+{
+"pdf_page": 295,
+"wrong": "職業一一如果",
+"right": "職業——如果"
+},
+{
+"pdf_page": 297,
+"wrong": "(rate",
+"right": "（rate"
+},
+{
+"pdf_page": 299,
+"wrong": "(conser",
+"right": "（conser"
+},
+{
+"pdf_page": 299,
+"wrong": "”(inter",
+"right": "”（inter"
+},
+{
+"pdf_page": 300,
+"wrong": "森(P．Sam",
+"right": "森（P. Sam"
+},
+{
+"pdf_page": 301,
+"wrong": "案(Boulding",
+"right": "案（Boulding"
+},
+{
+"pdf_page": 303,
+"wrong": "提過的",
+"right": "提過的——"
+},
+{
+"pdf_page": 303,
+"wrong": "的(necessa",
+"right": "的（necessa"
+},
+{
+"pdf_page": 304,
+"wrong": "ofInterest",
+"right": "of Interest"
+},
+{
+"pdf_page": 304,
+"wrong": "》(The",
+"right": "》（The"
+},
+{
+"pdf_page": 304,
+"wrong": "rest)裡",
+"right": "rest）裡"
+},
+{
+"pdf_page": 306,
+"wrong": "施蒂格勒阿爾",
+"right": "施蒂格勒、阿爾"
+},
+{
+"pdf_page": 309,
+"wrong": "學問—-讀者",
+"right": "學問——讀者"
+},
+{
+"pdf_page": 311,
+"wrong": "藏(hoarding）",
+"right": "藏（hoarding）"
+},
+{
+"pdf_page": 312,
+"wrong": "是對一——意",
+"right": "是對——意"
+},
+{
+"pdf_page": 313,
+"wrong": "與投資",
+"right": "與投資——"
+},
+{
+"pdf_page": 313,
+"wrong": "rium)是從",
+"right": "rium）是從"
+},
+{
+"pdf_page": 314,
+"wrong": "SouthSea",
+"right": "South Sea"
+},
+{
+"pdf_page": 314,
+"wrong": "看法o",
+"right": "看法。"
+},
+{
+"pdf_page": 319,
+"wrong": "至六五頁）",
+"right": "至六五〇頁）"
+},
+{
+"pdf_page": 320,
+"wrong": "福利製度、",
+"right": "福利制度、"
+},
+{
+"pdf_page": 323,
+"wrong": "騎牛–馬不算",
+"right": "騎牛搵馬不算"
+},
+{
+"pdf_page": 324,
+"wrong": "out製度。",
+"right": "out制度。"
+},
+{
+"pdf_page": 327,
+"wrong": "人之處",
+"right": "人之處——"
+},
+{
+"pdf_page": 329,
+"wrong": "”(national",
+"right": "”（national"
+},
+{
+"pdf_page": 331,
+"wrong": "約束一在",
+"right": "約束——在"
+},
+{
+"pdf_page": 332,
+"wrong": "資料一若",
+"right": "資料——若"
+},
+{
+"pdf_page": 334,
+"wrong": "consumer'ssurplus",
+"right": "consumer's surplus"
+},
+{
+"pdf_page": 340,
+"wrong": "增長一包括",
+"right": "增長——包括"
+},
+{
+"pdf_page": 340,
+"wrong": "增長",
+"right": "增長——",
+"join_para": 2
+},
+{
+"pdf_page": 341,
+"wrong": "通脹經濟增",
+"right": "通脹、經濟增"
+},
+{
+"pdf_page": 341,
+"wrong": "Law &Econ",
+"right": "Law & Econ"
+},
+{
+"pdf_page": 347,
+"wrong": "美國二八年",
+"right": "美國二〇〇八年"
+},
+{
+"pdf_page": 348,
+"wrong": "tulipcrisis",
+"right": "tulip crisis"
+},
+{
+"pdf_page": 351,
+"wrong": "惹來鷹品",
+"right": "惹來贗品"
+},
+{
+"pdf_page": 351,
+"wrong": "鷹品一定湧",
+"right": "贗品一定湧"
+},
+{
+"pdf_page": 351,
+"wrong": "真假一後者",
+"right": "真假——後者"
+},
+{
+"pdf_page": 351,
+"wrong": "屢有鷹品",
+"right": "屢有贗品"
+},
+{
+"pdf_page": 352,
+"wrong": "出現鷹品的",
+"right": "出現贗品的"
+},
+{
+"pdf_page": 355,
+"wrong": "不同麻煩倉庫",
+"right": "不同麻煩、倉庫"
+},
+{
+"pdf_page": 356,
+"wrong": "是捲三的",
+"right": "是卷三的"
+},
+{
+"pdf_page": 358,
+"wrong": "預期失誤一因為",
+"right": "預期失誤——因為"
+},
+{
+"pdf_page": 361,
+"wrong": "需要一——在",
+"right": "需要——在"
+},
+{
+"pdf_page": 366,
+"wrong": "profit)等",
+"right": "profit）等"
+},
+{
+"pdf_page": 367,
+"wrong": "forsaken",
+"right": "forsaken。"
+},
+{
+"pdf_page": 367,
+"wrong": "代價一——不",
+"right": "代價——不"
+},
+{
+"pdf_page": 371,
+"wrong": "”(the law",
+"right": "”（the law"
+},
+{
+"pdf_page": 373,
+"wrong": "Heckscher，19",
+"right": "Heckscher, 19"
+},
+{
+"pdf_page": 373,
+"wrong": "Ohlin，1933",
+"right": "Ohlin, 1933"
+},
+{
+"pdf_page": 373,
+"wrong": "Lerner，1932",
+"right": "Lerner, 1932"
+},
+{
+"pdf_page": 373,
+"wrong": "森(P．A.",
+"right": "森（P. A."
+},
+{
+"pdf_page": 373,
+"wrong": "P．A.",
+"right": "P. A."
+},
+{
+"pdf_page": 373,
+"wrong": "son，1948",
+"right": "son, 1948"
+},
+{
+"pdf_page": 373,
+"wrong": "1948)指",
+"right": "1948）指"
+},
+{
+"pdf_page": 377,
+"wrong": "Wealthof N",
+"right": "Wealth of N"
+},
+{
+"pdf_page": 377,
+"wrong": "識一——回",
+"right": "識——回"
+},
+{
+"pdf_page": 378,
+"wrong": "George，183",
+"right": "George, 183"
+},
+{
+"pdf_page": 378,
+"wrong": "不同\n\ndiff",
+"right": "不同——diff"
+},
+{
+"pdf_page": 378,
+"wrong": "（1890)提",
+"right": "（1890）提"
+},
+{
+"pdf_page": 379,
+"wrong": "son，1903",
+"right": "son, 1903"
+},
+{
+"pdf_page": 384,
+"wrong": "職業可干，於",
+"right": "職業可幹，於"
+},
+{
+"pdf_page": 384,
+"wrong": "租值—imput",
+"right": "租值——imput"
+},
+{
+"pdf_page": 385,
+"wrong": "盈利(profit）",
+"right": "盈利（profit）"
+},
+{
+"pdf_page": 387,
+"wrong": "落(wind",
+"right": "落（wind"
+},
+{
+"pdf_page": 387,
+"wrong": "fall)。",
+"right": "fall）。"
+},
+{
+"pdf_page": 388,
+"wrong": "應用。)",
+"right": "應用。）"
+},
+{
+"pdf_page": 390,
+"wrong": "應用。)",
+"right": "應用。）"
+},
+{
+"pdf_page": 390,
+"wrong": "二八年一月",
+"right": "二〇〇八年一月"
+},
+{
+"pdf_page": 390,
+"wrong": "繼續乾下去",
+"right": "繼續幹下去"
+},
+{
+"pdf_page": 390,
+"wrong": "苦乾得法",
+"right": "苦幹得法"
+},
+{
+"pdf_page": 391,
+"wrong": "二八年紛紛",
+"right": "二〇〇八年紛紛"
+},
+{
+"pdf_page": 392,
+"wrong": "二八年金融",
+"right": "二〇〇八年金融"
+},
+{
+"pdf_page": 392,
+"wrong": "Law &Econo",
+"right": "Law & Econo"
+},
+{
+"pdf_page": 399,
+"wrong": "product)曲線",
+"right": "product）曲線"
+},
+{
+"pdf_page": 399,
+"wrong": "Knight，1921",
+"right": "Knight, 1921"
+},
+{
+"pdf_page": 403,
+"wrong": "run)之分",
+"right": "run）之分"
+},
+{
+"pdf_page": 406,
+"wrong": "性”(lump",
+"right": "性”（lump"
+},
+{
+"pdf_page": 406,
+"wrong": "力(entrepr",
+"right": "力（entrepr"
+},
+{
+"pdf_page": 408,
+"wrong": "A. A．Alc",
+"right": "A. A. Alc"
+},
+{
+"pdf_page": 408,
+"wrong": "序(the",
+"right": "序（the"
+},
+{
+"pdf_page": 408,
+"wrong": "劃(output",
+"right": "劃（output"
+},
+{
+"pdf_page": 408,
+"wrong": "率(rate",
+"right": "率（rate"
+},
+{
+"pdf_page": 409,
+"wrong": "fer）的補",
+"right": "fer）——的補"
+},
+{
+"pdf_page": 409,
+"wrong": "議(propos",
+"right": "議（propos"
+},
+{
+"pdf_page": 411,
+"wrong": "Hastemakeswaste",
+"right": "Haste makes waste"
+},
+{
+"pdf_page": 411,
+"wrong": "makesa higher",
+"right": "makes a higher"
+},
+{
+"pdf_page": 412,
+"wrong": "降一eco",
+"right": "降——eco"
+},
+{
+"pdf_page": 413,
+"wrong": "Clark，1923",
+"right": "Clark, 1923"
+},
+{
+"pdf_page": 413,
+"wrong": "Coase，1938",
+"right": "Coase, 1938"
+},
+{
+"pdf_page": 413,
+"wrong": "投資的註，預",
+"right": "投資的注，預"
+},
+{
+"pdf_page": 415,
+"wrong": "存在一——不",
+"right": "存在——不"
+},
+{
+"pdf_page": 417,
+"wrong": "下了註後",
+"right": "下了注後"
+},
+{
+"pdf_page": 436,
+"wrong": "事項不干。",
+"right": "事項不幹。"
+},
+{
+"pdf_page": 436,
+"wrong": "進竹籬子內",
+"right": "進竹籮子內"
+},
+{
+"pdf_page": 436,
+"wrong": "拋進羅子，",
+"right": "拋進籮子，"
+},
+{
+"pdf_page": 436,
+"wrong": "弄污籬中",
+"right": "弄污籮中"
+},
+{
+"pdf_page": 452,
+"wrong": "但寬闆。駕",
+"right": "但寬闊。駕"
+},
+{
+"pdf_page": 453,
+"wrong": "”(dissipa",
+"right": "”（dissipa"
+},
+{
+"pdf_page": 458,
+"wrong": "有則一定錯°",
+"right": "有則一定錯。"
+},
+{
+"pdf_page": 458,
+"wrong": "斯(L．Wa",
+"right": "斯（L. Wa"
+},
+{
+"pdf_page": 458,
+"wrong": "L．Walras",
+"right": "L. Walras"
+},
+{
+"pdf_page": 460,
+"wrong": "二一年的一個",
+"right": "二〇〇一年的一個"
+},
+{
+"pdf_page": 461,
+"wrong": "代價一的黎",
+"right": "代價——的黎"
+},
+{
+"pdf_page": 462,
+"wrong": "傳達量度",
+"right": "傳達、量度"
+},
+{
+"pdf_page": 462,
+"wrong": "監管合約",
+"right": "監管、合約"
+},
+{
+"pdf_page": 462,
+"wrong": "磋商風俗",
+"right": "磋商、風俗"
+},
+{
+"pdf_page": 467,
+"wrong": "盜竊欺騙打",
+"right": "盜竊、欺騙、打"
+},
+{
+"pdf_page": 467,
+"wrong": "欺騙打家",
+"right": "欺騙、打家"
+},
+{
+"pdf_page": 468,
+"wrong": "會有十誠？",
+"right": "會有十誡？"
+},
+{
+"pdf_page": 468,
+"wrong": "Paradox）。",
+"right": "Paradox)。"
+},
+{
+"pdf_page": 501,
+"wrong": "些均衡°",
+"right": "些均衡。"
+},
+{
+"pdf_page": 501,
+"wrong": "四節—《市",
+"right": "四節——《市"
+},
+{
+"pdf_page": 504,
+"wrong": "取舍選擇",
+"right": "取捨選擇"
+},
+{
+"pdf_page": 507,
+"wrong": "受價(price",
+"right": "受價（price"
+},
+{
+"pdf_page": 508,
+"wrong": "不論一算不",
+"right": "不論——算不"
+},
+{
+"pdf_page": 509,
+"wrong": "——一例如",
+"right": "——例如"
+},
+{
+"pdf_page": 519,
+"wrong": "Value) 。",
+"right": "Value）。"
+},
+{
+"pdf_page": 521,
+"wrong": "aderirative",
+"right": "a derirative"
+},
+{
+"pdf_page": 526,
+"wrong": "拉發科斯",
+"right": "拉發、科斯"
+},
+{
+"pdf_page": 526,
+"wrong": "科斯戴維",
+"right": "科斯、戴維"
+},
+{
+"pdf_page": 526,
+"wrong": "格勒弗里",
+"right": "格勒、弗里"
+},
+{
+"pdf_page": 531,
+"wrong": "A．A. Cou",
+"right": "A. A. Cou"
+},
+{
+"pdf_page": 532,
+"wrong": "夫人(Mrs. J",
+"right": "夫人（Mrs. J"
+},
+{
+"pdf_page": 538,
+"wrong": "（Says Law）",
+"right": "（Say’s Law）"
+},
+{
+"pdf_page": 541,
+"wrong": "曲線一不是",
+"right": "曲線——不是"
+},
+{
+"pdf_page": 546,
+"wrong": "第六節—《成衣",
+"right": "第六節——《成衣"
+},
+{
+"pdf_page": 546,
+"wrong": "(unittax，",
+"right": "(unit tax，"
+},
+{
+"pdf_page": 560,
+"wrong": "（Englishauction）",
+"right": "（English auction）"
+},
+{
+"pdf_page": 561,
+"wrong": "（Dutchauction）",
+"right": "（Dutch auction）"
+},
+{
+"pdf_page": 561,
+"wrong": "Forwardcontract",
+"right": "Forward contract"
+},
+{
+"pdf_page": 575,
+"wrong": "”(deadwe",
+"right": "”（deadwe"
+},
+{
+"pdf_page": 577,
+"wrong": "一大籬問題",
+"right": "一大籮問題"
+},
+{
+"pdf_page": 579,
+"wrong": "多唱一如果",
+"right": "多唱——如果"
+},
+{
+"pdf_page": 579,
+"wrong": "得益一除非",
+"right": "得益——除非"
+},
+{
+"pdf_page": 586,
+"wrong": "還有一外來",
+"right": "還有——外來"
+},
+{
+"pdf_page": 588,
+"wrong": "支付一上述",
+"right": "支付——上述"
+},
+{
+"pdf_page": 596,
+"wrong": "需要保護嗎",
+"right": "需要保護嗎？"
+},
+{
+"pdf_page": 598,
+"wrong": "不重要一知識",
+"right": "不重要——知識"
+},
+{
+"pdf_page": 598,
+"wrong": "開闆了自己",
+"right": "開闊了自己"
+},
+{
+"pdf_page": 599,
+"wrong": "保護一這種壟",
+"right": "保護——這種壟"
+},
+{
+"pdf_page": 599,
+"wrong": "壟斷的保護",
+"right": "壟斷的保護——"
+},
+{
+"pdf_page": 601,
+"wrong": "都會壓製使用",
+"right": "都會壓制使用"
+},
+{
+"pdf_page": 604,
+"wrong": "(patentableinventions）",
+"right": "（patentable inventions）"
+},
+{
+"pdf_page": 604,
+"wrong": "”(patent",
+"right": "”（patent"
+},
+{
+"pdf_page": 604,
+"wrong": "Arrow，1921",
+"right": "Arrow, 1921"
+},
+{
+"pdf_page": 604,
+"wrong": "Cournot，1801",
+"right": "Cournot, 1801"
+},
+{
+"pdf_page": 604,
+"wrong": "1877)是",
+"right": "1877）是"
+},
+{
+"pdf_page": 605,
+"wrong": "uncertaintyindiv",
+"right": "uncertainty、indiv"
+},
+{
+"pdf_page": 605,
+"wrong": "indivisibilityinapp",
+"right": "indivisibility、inapp"
+},
+{
+"pdf_page": 605,
+"wrong": "回報—incap",
+"right": "回報——incap"
+},
+{
+"pdf_page": 606,
+"wrong": "（1ump-sum）",
+"right": "（lump-sum）"
+},
+{
+"pdf_page": 608,
+"wrong": "”(blocking",
+"right": "”（blocking"
+},
+{
+"pdf_page": 608,
+"wrong": "patent)這",
+"right": "patent）這"
+},
+{
+"pdf_page": 611,
+"wrong": "增加仿者的",
+"right": "增加仿傚者的"
+},
+{
+"pdf_page": 623,
+"wrong": "嘆息一——但",
+"right": "嘆息——但"
+},
+{
+"pdf_page": 623,
+"wrong": "管制價格管",
+"right": "管制、價格管"
+},
+{
+"pdf_page": 625,
+"wrong": "權(patent",
+"right": "權（patent"
+},
+{
+"pdf_page": 627,
+"wrong": "下重註的考",
+"right": "下重注的考"
+},
+{
+"pdf_page": 633,
+"wrong": "攝影膠捲生",
+"right": "攝影膠卷生"
+},
+{
+"pdf_page": 633,
+"wrong": "有關膠捲的",
+"right": "有關膠卷的"
+},
+{
+"pdf_page": 633,
+"wrong": "膠捲也跟",
+"right": "膠卷也跟"
+},
+{
+"pdf_page": 633,
+"wrong": "該膠捲造",
+"right": "該膠卷造"
+},
+{
+"pdf_page": 633,
+"wrong": "的膠卷o",
+"right": "的膠卷。"
+},
+{
+"pdf_page": 634,
+"wrong": "ger`O．W",
+"right": "ger、O. W"
+},
+{
+"pdf_page": 634,
+"wrong": "O．Will",
+"right": "O. Will"
+},
+{
+"pdf_page": 634,
+"wrong": "芝大一員",
+"right": "芝大一員——"
+},
+{
+"pdf_page": 639,
+"wrong": "公司(marginal",
+"right": "公司（marginal"
+},
+{
+"pdf_page": 640,
+"wrong": "先蝕頭註不",
+"right": "先蝕頭注不"
+},
+{
+"pdf_page": 641,
+"wrong": "正比的一即",
+"right": "正比的——即"
+},
+{
+"pdf_page": 642,
+"wrong": "拒絕(foreclose）",
+"right": "拒絕（foreclose）"
+},
+{
+"pdf_page": 645,
+"wrong": "APIGravity",
+"right": "API Gravity"
+},
+{
+"pdf_page": 650,
+"wrong": "Case,\"Journal",
+"right": "Case,\" Journal"
+},
+{
+"pdf_page": 658,
+"wrong": "理論(theory",
+"right": "理論（theory"
+},
+{
+"pdf_page": 659,
+"wrong": "可變成本一真的",
+"right": "可變成本——真的"
+},
+{
+"pdf_page": 659,
+"wrong": "Walras，1834",
+"right": "Walras, 1834"
+},
+{
+"pdf_page": 666,
+"wrong": "佃農理論》°",
+"right": "佃農理論》。"
+},
+{
+"pdf_page": 669,
+"wrong": "而瀏除這死",
+"right": "而剷除這死"
+},
+{
+"pdf_page": 670,
+"wrong": "consumer'ssurplus",
+"right": "consumer’s surplus"
+},
+{
+"pdf_page": 675,
+"wrong": "甚至斗除那",
+"right": "甚至剷除那"
+},
+{
+"pdf_page": 675,
+"wrong": "方面瀏除那",
+"right": "方面剷除那"
+},
+{
+"pdf_page": 675,
+"wrong": "常有°",
+"right": "常有。"
+},
+{
+"pdf_page": 677,
+"wrong": "上升一邊際產",
+"right": "上升——邊際產"
+},
+{
+"pdf_page": 679,
+"wrong": "盈餘一要點是",
+"right": "盈餘——要點是"
+},
+{
+"pdf_page": 682,
+"wrong": "下了註或簽",
+"right": "下了注或簽"
+},
+{
+"pdf_page": 685,
+"wrong": "\"Costs and Outputs,\"",
+"right": "“Costs and Outputs,”"
+},
+{
+"pdf_page": 685,
+"wrong": "\"A Theory of Full-Line Forcing,\"",
+"right": "“A Theory of Full-Line Forcing,”"
+},
+{
+"pdf_page": 685,
+"wrong": "\"The Economics of Information,\"",
+"right": "“The Economics of Information,”"
+},
+{
+"pdf_page": 690,
+"wrong": "夫人(Mrs.",
+"right": "夫人（Mrs."
+},
+{
+"pdf_page": 692,
+"wrong": "好友(R. Kes",
+"right": "好友（R. Kes"
+},
+{
+"pdf_page": 692,
+"wrong": "》(Price",
+"right": "》（Price"
+},
+{
+"pdf_page": 695,
+"wrong": "怎樣斗除。",
+"right": "怎樣剷除。"
+},
+{
+"pdf_page": 695,
+"wrong": "示範斗除死",
+"right": "示範剷除死"
+},
+{
+"pdf_page": 698,
+"wrong": "宜很多",
+"right": "宜很多——"
+},
+{
+"pdf_page": 700,
+"wrong": "比二五年為高",
+"right": "比二〇〇五年為高"
+},
+{
+"pdf_page": 708,
+"wrong": "物品—-例如",
+"right": "物品——例如"
+},
+{
+"pdf_page": 711,
+"wrong": "Theoryof Full",
+"right": "Theory of Full"
+},
+{
+"pdf_page": 711,
+"wrong": "的特征",
+"right": "的特徵"
+},
+{
+"pdf_page": 715,
+"wrong": "省是增加了",
+"right": "省是增加了。"
+},
+{
+"pdf_page": 716,
+"wrong": "booking°這",
+"right": "booking。這"
+},
+{
+"pdf_page": 717,
+"wrong": "就仿做永樂",
+"right": "就仿傚永樂"
+},
+{
+"pdf_page": 720,
+"wrong": "分歧(price",
+"right": "分歧（price"
+},
+{
+"pdf_page": 721,
+"wrong": "彈性(price",
+"right": "彈性（price"
+},
+{
+"pdf_page": 721,
+"wrong": "變化。)",
+"right": "變化。）"
+},
+{
+"pdf_page": 723,
+"wrong": "營乾部的",
+"right": "營幹部的"
+},
+{
+"pdf_page": 723,
+"wrong": "偏低一例如",
+"right": "偏低——例如"
+},
+{
+"pdf_page": 725,
+"wrong": "回報。)",
+"right": "回報。）"
+},
+{
+"pdf_page": 730,
+"wrong": "不開一——我",
+"right": "不開——我"
+},
+{
+"pdf_page": 736,
+"wrong": "傳達費用所有人",
+"right": "傳達費用——所有人"
+},
+{
+"pdf_page": 736,
+"wrong": "》(The",
+"right": "》（The"
+},
+{
+"pdf_page": 736,
+"wrong": "Gresham'slaw",
+"right": "Gresham's law"
+},
+{
+"pdf_page": 738,
+"wrong": "阿羅(K. Arrow)",
+"right": "阿羅（K. Arrow）"
+},
+{
+"pdf_page": 738,
+"wrong": "Arrow)一九",
+"right": "Arrow）一九"
+},
+{
+"pdf_page": 739,
+"wrong": "風險(moral",
+"right": "風險（moral"
+},
+{
+"pdf_page": 739,
+"wrong": "減少註重健",
+"right": "減少注重健"
+},
+{
+"pdf_page": 739,
+"wrong": "差不多一經濟",
+"right": "差不多——經濟"
+},
+{
+"pdf_page": 740,
+"wrong": "活得久",
+"right": "活得久——"
+},
+{
+"pdf_page": 744,
+"wrong": "價格管制理論》",
+"right": "價格管制理論》。"
+},
+{
+"pdf_page": 752,
+"wrong": "的那捲今天",
+"right": "的那卷今天"
+},
+{
+"pdf_page": 752,
+"wrong": "《研山銘》—皆著",
+"right": "《研山銘》——皆著"
+},
+{
+"pdf_page": 755,
+"wrong": "往往拍賣一可以",
+"right": "往往拍賣——可以"
+},
+{
+"pdf_page": 759,
+"wrong": "random wallk",
+"right": "random walk"
+},
+{
+"pdf_page": 761,
+"wrong": "一個價一個買",
+"right": "一個價——一個買"
+},
+{
+"pdf_page": 765,
+"wrong": "手錶管製零售價",
+"right": "手錶管制零售價"
+},
+{
+"pdf_page": 767,
+"wrong": "是多有鷹品混",
+"right": "是多有贋品混"
+},
+{
+"pdf_page": 769,
+"wrong": "中心(shopping",
+"right": "中心（shopping"
+},
+{
+"pdf_page": 769,
+"wrong": "定律鹹水草",
+"right": "定律——鹹水草"
+},
+{
+"pdf_page": 770,
+"wrong": "知道枝乾與樹",
+"right": "知道枝幹與樹"
+},
+{
+"pdf_page": 775,
+"wrong": "Trade? '\" J",
+"right": "Trade? ” J"
+},
+{
+"pdf_page": 775,
+"wrong": "Law &Economics",
+"right": "Law & Economics"
+},
+{
+"pdf_page": 804,
+"wrong": "合約是製度，",
+"right": "合約是制度，"
+},
+{
+"pdf_page": 805,
+"wrong": "然而，二八年",
+"right": "然而，二〇〇八年"
+},
+{
+"pdf_page": 808,
+"wrong": "率的製度，",
+"right": "率的制度，"
+},
+{
+"pdf_page": 809,
+"wrong": "TheoryofMoral",
+"right": "Theory of Moral"
+},
+{
+"pdf_page": 812,
+"wrong": "三七）哈耶",
+"right": "三七）、哈耶"
+},
+{
+"pdf_page": 813,
+"wrong": "主義共產主",
+"right": "主義、共產主"
+},
+{
+"pdf_page": 813,
+"wrong": "主義社會主",
+"right": "主義、社會主"
+},
+{
+"pdf_page": 815,
+"wrong": "重要一我只",
+"right": "重要——我只"
+},
+{
+"pdf_page": 816,
+"wrong": "卸責(shir",
+"right": "卸責（shir"
+},
+{
+"pdf_page": 817,
+"wrong": "師徒蟆地相",
+"right": "師徒驀地相"
+},
+{
+"pdf_page": 818,
+"wrong": "廣西締夫惹",
+"right": "廣西縴夫惹"
+},
+{
+"pdf_page": 818,
+"wrong": "見到的緯夫在",
+"right": "見到的縴夫在"
+},
+{
+"pdf_page": 818,
+"wrong": "監管緯夫的",
+"right": "監管縴夫的"
+},
+{
+"pdf_page": 818,
+"wrong": "是緯夫們僱",
+"right": "是縴夫們僱"
+},
+{
+"pdf_page": 818,
+"wrong": "廣西緯夫的例",
+"right": "廣西縴夫的例"
+},
+{
+"pdf_page": 818,
+"wrong": "批評緯夫僱用",
+"right": "批評縴夫僱用"
+},
+{
+"pdf_page": 818,
+"wrong": "卸責敲詐機會",
+"right": "卸責、敲詐、機會"
+},
+{
+"pdf_page": 818,
+"wrong": "敲詐機會主義",
+"right": "敲詐、機會主義"
+},
+{
+"pdf_page": 824,
+"wrong": "不足一這些",
+"right": "不足——這些"
+},
+{
+"pdf_page": 825,
+"wrong": "Force(《力",
+"right": "Force（《力"
+},
+{
+"pdf_page": 826,
+"wrong": "五歲一——前",
+"right": "五歲——前"
+},
+{
+"pdf_page": 827,
+"wrong": "出現一——這",
+"right": "出現——這"
+},
+{
+"pdf_page": 827,
+"wrong": "共識只有",
+"right": "共識——只有"
+},
+{
+"pdf_page": 827,
+"wrong": "貝克爾弗里",
+"right": "貝克爾、弗里"
+},
+{
+"pdf_page": 834,
+"wrong": "（Says Law）",
+"right": "（Say's Law）"
+},
+{
+"pdf_page": 837,
+"wrong": "條件(The",
+"right": "條件（The"
+},
+{
+"pdf_page": 838,
+"wrong": "ons) o",
+"right": "ons）。"
+},
+{
+"pdf_page": 838,
+"wrong": "Bailey，Mi",
+"right": "Bailey, Mi"
+},
+{
+"pdf_page": 838,
+"wrong": "Friedman，A",
+"right": "Friedman, A"
+},
+{
+"pdf_page": 838,
+"wrong": "Mints，Geo",
+"right": "Mints, Geo"
+},
+{
+"pdf_page": 840,
+"wrong": "位置一不變",
+"right": "位置——不變"
+},
+{
+"pdf_page": 842,
+"wrong": "氣味難受·.這些",
+"right": "氣味難受……這些"
+},
+{
+"pdf_page": 843,
+"wrong": "Theoremof Ex",
+"right": "Theorem of Ex"
+},
+{
+"pdf_page": 843,
+"wrong": "定理(Theorem",
+"right": "定理（Theorem"
+},
+{
+"pdf_page": 844,
+"wrong": "發展-——主要",
+"right": "發展——主要"
+},
+{
+"pdf_page": 846,
+"wrong": "交易或製度費",
+"right": "交易或制度費"
+},
+{
+"pdf_page": 848,
+"wrong": "完整一——同事",
+"right": "完整——同事"
+},
+{
+"pdf_page": 850,
+"wrong": "theantecedence",
+"right": "the antecedence"
+},
+{
+"pdf_page": 853,
+"wrong": "好比二七年我",
+"right": "好比二〇〇七年我"
+},
+{
+"pdf_page": 854,
+"wrong": "Cost,\"Quarterly",
+"right": "Cost,” Quarterly"
+},
+{
+"pdf_page": 854,
+"wrong": "Law &Economics",
+"right": "Law & Economics"
+},
+{
+"pdf_page": 854,
+"wrong": "Rights,'\"Journal",
+"right": "Rights,” Journal"
+},
+{
+"pdf_page": 854,
+"wrong": ",'\"J",
+"right": ",” J"
+},
+{
+"pdf_page": 859,
+"wrong": "二一年十一月",
+"right": "二〇一〇年十一月"
+},
+{
+"pdf_page": 859,
+"wrong": "的人一他讀後",
+"right": "的人——他讀後"
+},
+{
+"pdf_page": 860,
+"wrong": "經濟製度",
+"right": "經濟制度"
+},
+{
+"pdf_page": 860,
+"wrong": "德曼一——不",
+"right": "德曼——不"
+},
+{
+"pdf_page": 863,
+"wrong": "管制一每層",
+"right": "管制——每層"
+},
+{
+"pdf_page": 864,
+"wrong": "效應(techn",
+"right": "效應（techn"
+},
+{
+"pdf_page": 865,
+"wrong": "meshexternality",
+"right": "mesh externality"
+},
+{
+"pdf_page": 865,
+"wrong": "”(mesh",
+"right": "”（mesh"
+},
+{
+"pdf_page": 865,
+"wrong": ") O",
+"right": "）。"
+},
+{
+"pdf_page": 865,
+"wrong": "創始人一他顯",
+"right": "創始人——他顯"
+},
+{
+"pdf_page": 873,
+"wrong": "植物如首蓿盛",
+"right": "植物如苜蓿盛"
+},
+{
+"pdf_page": 875,
+"wrong": "受到左右°",
+"right": "受到左右。"
+},
+{
+"pdf_page": 878,
+"wrong": "”(dissip",
+"right": "”（dissip"
+},
+{
+"pdf_page": 880,
+"wrong": "租值一收取",
+"right": "租值——收取"
+},
+{
+"pdf_page": 888,
+"wrong": "相等··三者",
+"right": "相等……三者"
+},
+{
+"pdf_page": 890,
+"wrong": "效果一這種",
+"right": "效果——這種"
+},
+{
+"pdf_page": 890,
+"wrong": "行為獲取一",
+"right": "行為獲取——"
+},
+{
+"pdf_page": 892,
+"wrong": "霍特林薩繆爾",
+"right": "霍特林、薩繆爾"
+},
+{
+"pdf_page": 893,
+"wrong": "》 (The",
+"right": "》（The"
+},
+{
+"pdf_page": 893,
+"wrong": "Cost) 。",
+"right": "Cost）。"
+},
+{
+"pdf_page": 894,
+"wrong": "很窄的一私人",
+"right": "很窄的——私人"
+},
+{
+"pdf_page": 895,
+"wrong": "頻頻出",
+"right": "頻頻出錯"
+},
+{
+"pdf_page": 896,
+"wrong": "Cost,\"Quarterly",
+"right": "Cost,\" Quarterly"
+},
+{
+"pdf_page": 901,
+"wrong": "浪費一從本",
+"right": "浪費——從本"
+},
+{
+"pdf_page": 905,
+"wrong": "二五年，在",
+"right": "二〇〇五年，在"
+},
+{
+"pdf_page": 905,
+"wrong": "經濟製度》",
+"right": "經濟制度》"
+},
+{
+"pdf_page": 906,
+"wrong": "發展一要集",
+"right": "發展——要集"
+},
+{
+"pdf_page": 906,
+"wrong": "分配的一不可",
+"right": "分配的——不可"
+},
+{
+"pdf_page": 906,
+"wrong": "價格管製理論",
+"right": "價格管制理論"
+},
+{
+"pdf_page": 906,
+"wrong": "HarryG.Johnson",
+"right": "Harry G. Johnson"
+},
+{
+"pdf_page": 907,
+"wrong": "稱之為不均衡°",
+"right": "稱之為不均衡。"
+},
+{
+"pdf_page": 908,
+"wrong": "“清市”即是有",
+"right": "“清市”——即是有"
+},
+{
+"pdf_page": 910,
+"wrong": "分成管製法律",
+"right": "分成管制法律"
+},
+{
+"pdf_page": 910,
+"wrong": "租金管製複雜",
+"right": "租金管制複雜"
+},
+{
+"pdf_page": 911,
+"wrong": "也叫絕",
+"right": "也叫絕——"
+},
+{
+"pdf_page": 912,
+"wrong": "價格管製的理論",
+"right": "價格管制的理論"
+},
+{
+"pdf_page": 914,
+"wrong": "拆細一家大廠",
+"right": "拆細——一家大廠"
+},
+{
+"pdf_page": 914,
+"wrong": "Law &Economics",
+"right": "Law & Economics"
+},
+{
+"pdf_page": 914,
+"wrong": "Law& Economics",
+"right": "Law & Economics"
+},
+{
+"pdf_page": 916,
+"wrong": "才蕎然驚",
+"right": "才驀然驚"
+},
+{
+"pdf_page": 916,
+"wrong": "禮儀法治",
+"right": "禮儀、法治"
+},
+{
+"pdf_page": 920,
+"wrong": "某捲某章",
+"right": "某卷某章"
+},
+{
+"pdf_page": 920,
+"wrong": "避免的了O",
+"right": "避免的了。"
+},
+{
+"pdf_page": 922,
+"wrong": "二八年我",
+"right": "二〇〇八年我"
+},
+{
+"pdf_page": 923,
+"wrong": "物品一是決",
+"right": "物品——是決"
+},
+{
+"pdf_page": 923,
+"wrong": "(scarcity）競",
+"right": "(scarcity)、競"
+},
+{
+"pdf_page": 923,
+"wrong": "petition）產",
+"right": "petition）、產"
+},
+{
+"pdf_page": 924,
+"wrong": "才蟆然驚",
+"right": "才驀然驚"
+},
+{
+"pdf_page": 927,
+"wrong": "的名著",
+"right": "的名著——"
+},
+{
+"pdf_page": 930,
+"wrong": "權(right",
+"right": "權（right"
+},
+{
+"pdf_page": 930,
+"wrong": "革命一只有",
+"right": "革命——只有"
+},
+{
+"pdf_page": 932,
+"wrong": "稱caveatemptor",
+"right": "稱caveat emptor"
+},
+{
+"pdf_page": 932,
+"wrong": "ure)的",
+"right": "ure）的"
+},
+{
+"pdf_page": 937,
+"wrong": "”(externa",
+"right": "”（externa"
+},
+{
+"pdf_page": 940,
+"wrong": "Law &Econ",
+"right": "Law & Econ"
+},
+{
+"pdf_page": 940,
+"wrong": "Aff airs",
+"right": "Affairs"
+},
+{
+"pdf_page": 940,
+"wrong": "Law& Econ",
+"right": "Law & Econ"
+},
+{
+"pdf_page": 945,
+"wrong": "The Lawof",
+"right": "The Law of"
+},
+{
+"pdf_page": 949,
+"wrong": "單位(natural",
+"right": "單位（natural"
+},
+{
+"pdf_page": 951,
+"wrong": "閑置一邊際",
+"right": "閑置——邊際"
+},
+{
+"pdf_page": 953,
+"wrong": "The Lawof",
+"right": "The Law of"
+},
+{
+"pdf_page": 954,
+"wrong": "部分一從剪裁",
+"right": "部分——從剪裁"
+},
+{
+"pdf_page": 954,
+"wrong": "到上鈕",
+"right": "到上鈕——"
+},
+{
+"pdf_page": 955,
+"wrong": "服務費(service",
+"right": "服務費（service"
+},
+{
+"pdf_page": 957,
+"wrong": "發明一傳菜",
+"right": "發明——傳菜"
+},
+{
+"pdf_page": 961,
+"wrong": "貢獻一——二者",
+"right": "貢獻——二者"
+},
+{
+"pdf_page": 962,
+"wrong": "仿斂陶淵明",
+"right": "仿傚陶淵明"
+},
+{
+"pdf_page": 963,
+"wrong": "出現一理由",
+"right": "出現——理由"
+},
+{
+"pdf_page": 963,
+"wrong": "的市場皆產品",
+"right": "的市場——皆產品"
+},
+{
+"pdf_page": 972,
+"wrong": "risk a version",
+"right": "risk aversion"
+},
+{
+"pdf_page": 973,
+"wrong": "多個緯夫在",
+"right": "多個縴夫在"
+},
+{
+"pdf_page": 973,
+"wrong": "議定緯夫的",
+"right": "議定縴夫的"
+},
+{
+"pdf_page": 973,
+"wrong": "是緯夫們聘",
+"right": "是縴夫們聘"
+},
+{
+"pdf_page": 973,
+"wrong": "廣西的緯夫",
+"right": "廣西的縴夫"
+},
+{
+"pdf_page": 975,
+"wrong": "風落盈利(windf",
+"right": "風落盈利（windf"
+},
+{
+"pdf_page": 975,
+"wrong": "的剩餘(residu",
+"right": "的剩餘（residu"
+},
+{
+"pdf_page": 984,
+"wrong": "闡釋一——我",
+"right": "闡釋——我"
+},
+{
+"pdf_page": 985,
+"wrong": "可以知.產品",
+"right": "可以知產品"
+},
+{
+"pdf_page": 987,
+"wrong": "皆有價一授權",
+"right": "皆有價——授權"
+},
+{
+"pdf_page": 989,
+"wrong": "看法——個一個",
+"right": "看法——一個一個"
+},
+{
+"pdf_page": 989,
+"wrong": "海洋上一一不着",
+"right": "海洋上——不着"
+},
+{
+"pdf_page": 991,
+"wrong": "公司一所謂",
+"right": "公司——所謂"
+},
+{
+"pdf_page": 997,
+"wrong": "思想一比不上",
+"right": "思想——比不上"
+},
+{
+"pdf_page": 1001,
+"wrong": "(involuntary）",
+"right": "（involuntary）"
+},
+{
+"pdf_page": 1006,
+"wrong": "本世紀八年之前",
+"right": "本世紀〇八年之前"
+},
+{
+"pdf_page": 1032,
+"wrong": "例子一封閉",
+"right": "例子——封閉"
+},
+{
+"pdf_page": 1034,
+"wrong": "(ZviGriliches",
+"right": "（Zvi Griliches"
+},
+{
+"pdf_page": 1034,
+"wrong": "斯(Zvi",
+"right": "斯（Zvi"
+},
+{
+"pdf_page": 1035,
+"wrong": "經濟製度的密",
+"right": "經濟制度的密"
+},
+{
+"pdf_page": 1035,
+"wrong": "累積土地價值",
+"right": "累積、土地價值"
+},
+{
+"pdf_page": 1036,
+"wrong": "了得一我認為",
+"right": "了得——我認為"
+},
+{
+"pdf_page": 1036,
+"wrong": "日本等地一而是",
+"right": "日本等地——而是"
+},
+{
+"pdf_page": 1042,
+"wrong": "才幕然驚覺",
+"right": "才驀然驚覺"
+},
+{
+"pdf_page": 1044,
+"wrong": "多屬虛構°",
+"right": "多屬虛構。"
+},
+{
+"pdf_page": 1045,
+"wrong": "稱splitfee）",
+"right": "稱split fee）"
+},
+{
+"pdf_page": 1052,
+"wrong": "行內華然",
+"right": "行內譁然"
+},
+{
+"pdf_page": 1055,
+"wrong": "不是成本",
+"right": "不是成本——",
+"join_para": 4
+},
+{
+"pdf_page": 1061,
+"wrong": "理論(Princ",
+"right": "理論（Princ"
+},
+{
+"pdf_page": 1061,
+"wrong": "獲獎一我知",
+"right": "獲獎——我知"
+},
+{
+"pdf_page": 1062,
+"wrong": "risk a version",
+"right": "risk aversion"
+},
+{
+"pdf_page": 1063,
+"wrong": "差(variance",
+"right": "差（variance"
+},
+{
+"pdf_page": 1064,
+"wrong": "練習仿斂。",
+"right": "練習仿傚。"
+},
+{
+"pdf_page": 1067,
+"wrong": "Will Chinago",
+"right": "Will China go"
+},
+{
+"pdf_page": 1067,
+"wrong": "capitalist？（中",
+"right": "capitalist?（中"
+},
+{
+"pdf_page": 1068,
+"wrong": "ChinaGo Capitalist",
+"right": "China Go Capitalist"
+},
+{
+"pdf_page": 1068,
+"wrong": "HowChina",
+"right": "How China"
+},
+{
+"pdf_page": 1069,
+"wrong": "的郵局公共交通",
+"right": "的郵局、公共交通"
+},
+{
+"pdf_page": 1069,
+"wrong": "公共交通石油資源",
+"right": "公共交通、石油資源"
+},
+{
+"pdf_page": 1069,
+"wrong": "機械建築，",
+"right": "機械、建築，"
+},
+{
+"pdf_page": 1073,
+"wrong": "或乾部的抗",
+"right": "或幹部的抗"
+},
+{
+"pdf_page": 1076,
+"wrong": "明，二年中",
+"right": "明，二〇〇〇年中"
+},
+{
+"pdf_page": 1077,
+"wrong": "不同的乾部說",
+"right": "不同的幹部說"
+},
+{
+"pdf_page": 1078,
+"wrong": "次要。",
+"right": "次要。……"
+},
+{
+"pdf_page": 1086,
+"wrong": "”——一例如",
+"right": "”——例如"
+},
+{
+"pdf_page": 1086,
+"wrong": "累積(capital",
+"right": "累積（capital"
+},
+{
+"pdf_page": 1086,
+"wrong": "tion)。這",
+"right": "tion）。這"
+},
+{
+"pdf_page": 1089,
+"wrong": "年金租值(anti",
+"right": "年金租值（anti"
+},
+{
+"pdf_page": 1089,
+"wrong": "nuity)除以",
+"right": "nuity）除以"
+},
+{
+"pdf_page": 1089,
+"wrong": "變動可以在",
+"right": "變動——可以在"
+},
+{
+"pdf_page": 1090,
+"wrong": "向上一不要",
+"right": "向上——不要"
+},
+{
+"pdf_page": 1090,
+"wrong": "Resource,\"' J",
+"right": "Resource,” J"
+},
+{
+"pdf_page": 1095,
+"wrong": "們感激°",
+"right": "們感激。"
+},
+{
+"pdf_page": 1096,
+"wrong": "而出現o",
+"right": "而出現。"
+},
+{
+"pdf_page": 1103,
+"wrong": "可以廣闆，武",
+"right": "可以廣闊，武"
+},
+{
+"pdf_page": 1103,
+"wrong": "等級排列”",
+"right": "等級排列”。"
+},
+{
+"pdf_page": 1104,
+"wrong": "開始瓦解",
+"right": "開始瓦解——"
+},
+{
+"pdf_page": 1104,
+"wrong": "職工一我為",
+"right": "職工——我為"
+},
+{
+"pdf_page": 1105,
+"wrong": "級》(Mark",
+"right": "級》（Mark"
+},
+{
+"pdf_page": 1106,
+"wrong": "事實一至於",
+"right": "事實——至於"
+},
+{
+"pdf_page": 1107,
+"wrong": "望劑除種",
+"right": "望剷除種"
+},
+{
+"pdf_page": 1108,
+"wrong": "Billof",
+"right": "Bill of"
+},
+{
+"pdf_page": 1108,
+"wrong": "(The",
+"right": "（The"
+},
+{
+"pdf_page": 1114,
+"wrong": "的干部排",
+"right": "的幹部排"
+},
+{
+"pdf_page": 1115,
+"wrong": "是乾部排",
+"right": "是幹部排"
+},
+{
+"pdf_page": 1116,
+"wrong": "司法製度",
+"right": "司法制度"
+},
+{
+"pdf_page": 1117,
+"wrong": "十三家一——這",
+"right": "十三家——這"
+},
+{
+"pdf_page": 1118,
+"wrong": "到一九的八國",
+"right": "到一九〇〇的八國"
+},
+{
+"pdf_page": 1121,
+"wrong": "事實．上，",
+"right": "事實上，"
+},
+{
+"pdf_page": 1123,
+"wrong": "璽”“玄”",
+"right": "璽”——“玄”"
+},
+{
+"pdf_page": 1125,
+"wrong": "（headtax）",
+"right": "（head tax）"
+},
+{
+"pdf_page": 1127,
+"wrong": "歐洲華然！",
+"right": "歐洲譁然！"
+},
+{
+"pdf_page": 1131,
+"wrong": "都容易而是作",
+"right": "都容易——而是作"
+},
+{
+"pdf_page": 1134,
+"wrong": "的看法一尤其",
+"right": "的看法——尤其"
+},
+{
+"pdf_page": 1141,
+"wrong": "無所不知一訊息",
+"right": "無所不知——訊息"
+},
+{
+"pdf_page": 1143,
+"wrong": "細緻精美",
+"right": "細緻、精美"
+},
+{
+"pdf_page": 1146,
+"wrong": "儘管二八年",
+"right": "儘管二〇〇八年"
+},
+{
+"pdf_page": 1148,
+"wrong": "工資工會運",
+"right": "工資、工會運"
+},
+{
+"pdf_page": 1153,
+"wrong": "朋友弗里德",
+"right": "朋友——弗里德"
+},
+{
+"pdf_page": 1154,
+"wrong": "文化一二千",
+"right": "文化——二千"
+},
+{
+"pdf_page": 1155,
+"wrong": "在二一年開",
+"right": "在二〇〇一年開"
+},
+{
+"pdf_page": 1157,
+"wrong": "而行他的言論",
+"right": "而行——他的言論"
+},
+{
+"pdf_page": 1159,
+"wrong": "局限轉變o",
+"right": "局限轉變。"
+},
+{
+"pdf_page": 1167,
+"wrong": "。二八年初",
+"right": "。二〇〇八年初"
+},
+{
+"pdf_page": 1170,
+"wrong": "租金管製的文",
+"right": "租金管制的文"
+},
+{
+"pdf_page": 1173,
+"wrong": "這本位製下",
+"right": "這本位制下"
+},
+{
+"pdf_page": 1175,
+"wrong": "辭職不干",
+"right": "辭職不幹"
+},
+{
+"pdf_page": 1176,
+"wrong": "刻斗除這",
+"right": "刻剷除這"
+},
+{
+"pdf_page": 1176,
+"wrong": "五、二年中",
+"right": "五、二〇〇〇年中"
+},
+{
+"pdf_page": 1177,
+"wrong": "貨幣量-—今",
+"right": "貨幣量——今"
+},
+{
+"pdf_page": 1182,
+"wrong": "下錨製度不",
+"right": "下錨制度不"
+},
+{
+"pdf_page": 1182,
+"wrong": "市價變動",
+"right": "市價變動——"
+},
+{
+"pdf_page": 1183,
+"wrong": "商品—-不能",
+"right": "商品——不能"
+},
+{
+"pdf_page": 1184,
+"wrong": "物價指數",
+"right": "物價指數——",
+"join_para": 4
+},
+{
+"pdf_page": 1186,
+"wrong": "平衡表(inter",
+"right": "平衡表（inter"
+},
+{
+"pdf_page": 1186,
+"wrong": "ments)的一",
+"right": "ments）的一"
+},
+{
+"pdf_page": 1186,
+"wrong": "J. E．Meade",
+"right": "J. E. Meade"
+},
+{
+"pdf_page": 1189,
+"wrong": "在二七年",
+"right": "在二〇〇七年"
+},
+{
+"pdf_page": 1190,
+"wrong": "是二三年他",
+"right": "是二〇〇三年他"
+},
+{
+"pdf_page": 1190,
+"wrong": "本章附錄",
+"right": "本章附錄一"
+},
+{
+"pdf_page": 1190,
+"wrong": "資本項目(cap",
+"right": "資本項目（cap"
+},
+{
+"pdf_page": 1190,
+"wrong": "本章附錄",
+"right": "本章附錄一。"
+},
+{
+"pdf_page": 1192,
+"wrong": ",\"Studies",
+"right": ",\" Studies"
+},
+{
+"pdf_page": 1194,
+"wrong": "麥基巴澤爾",
+"right": "麥基、巴澤爾"
+},
+{
+"pdf_page": 1202,
+"wrong": "一定增加",
+"right": "一定增加——"
+},
+{
+"pdf_page": 1203,
+"wrong": "廣西緯夫的",
+"right": "廣西縴夫的"
+},
+{
+"pdf_page": 1203,
+"wrong": "監管緯夫卸",
+"right": "監管縴夫卸"
+},
+{
+"pdf_page": 1203,
+"wrong": "是緯夫的代",
+"right": "是縴夫的代"
+},
+{
+"pdf_page": 1203,
+"wrong": "量度締夫的",
+"right": "量度縴夫的"
+},
+{
+"pdf_page": 1203,
+"wrong": "貝克爾(Gary",
+"right": "貝克爾（Gary"
+},
+{
+"pdf_page": 1204,
+"wrong": "聲譽等",
+"right": "聲譽等——"
+},
+{
+"pdf_page": 1207,
+"wrong": "”(explanati",
+"right": "”（explanati"
+},
+{
+"pdf_page": 1208,
+"wrong": "採用的",
+"right": "採用的——"
+},
+{
+"pdf_page": 1209,
+"wrong": "化學一全部",
+"right": "化學——全部"
+},
+{
+"pdf_page": 1210,
+"wrong": "t,\"Quarter",
+"right": "t,\" Quarter"
+},
+{
+"pdf_page": 1214,
+"wrong": "商人及乾部",
+"right": "商人及幹部"
+},
+{
+"pdf_page": 1216,
+"wrong": "市場不對",
+"right": "市場不對——"
+},
+{
+"pdf_page": 1217,
+"wrong": "即是Ｘ的高",
+"right": "即是X的高"
+},
+{
+"pdf_page": 1219,
+"wrong": "鏡子看SB就",
+"right": "鏡子看sB就"
+},
+{
+"pdf_page": 1219,
+"wrong": "SB與dA相",
+"right": "sB與dA相"
+},
+{
+"pdf_page": 1220,
+"wrong": "像Χ點那樣",
+"right": "像X點那樣"
+},
+{
+"pdf_page": 1220,
+"wrong": "無數個Χ點一",
+"right": "無數個X點一"
+},
+{
+"pdf_page": 1223,
+"wrong": "定權利議定與",
+"right": "定權利、議定與"
+},
+{
+"pdf_page": 1224,
+"wrong": "假說驗證",
+"right": "假說驗證——",
+"join_para": 4
+},
+{
+"pdf_page": 1225,
+"wrong": "含意確定",
+"right": "含意確定——"
+},
+{
+"pdf_page": 1228,
+"wrong": "了。)對這",
+"right": "了。）對這"
+},
+{
+"pdf_page": 1229,
+"wrong": "不會見到o",
+"right": "不會見到。"
+},
+{
+"pdf_page": 1231,
+"wrong": "公理性(axio",
+"right": "公理性（axio"
+},
+{
+"pdf_page": 1231,
+"wrong": "Law &Economics",
+"right": "Law & Economics"
+},
+{
+"pdf_page": 1236,
+"wrong": "修改。)",
+"right": "修改。）"
+},
+{
+"pdf_page": 1238,
+"wrong": "黃應銘一一感謝",
+"right": "黃應銘——感謝"
+},
+{
+"pdf_page": 1242,
+"wrong": "(Mrs. John",
+"right": "（Mrs. John"
+},
+{
+"pdf_page": 1242,
+"wrong": "爾森(Paul",
+"right": "爾森（Paul"
+},
+{
+"pdf_page": 1242,
+"wrong": "費雪(Irving",
+"right": "費雪（Irving"
+},
+{
+"pdf_page": 1242,
+"wrong": "布魯納(Karl",
+"right": "布魯納（Karl"
+},
+{
+"pdf_page": 1244,
+"wrong": "梅克林(William",
+"right": "梅克林（William"
+},
+{
+"pdf_page": 1245,
+"wrong": "（EIdon Dv",
+"right": "（Eldon Dv"
+},
+{
+"pdf_page": 1245,
+"wrong": "Dvorak)",
+"right": "Dvorak）"
+},
+{
+"pdf_page": 1246,
+"wrong": "延長兩次o",
+"right": "延長兩次。"
+},
+{
+"pdf_page": 1248,
+"wrong": "（ZviGriliches",
+"right": "（Zvi Griliches"
+},
+{
+"pdf_page": 1248,
+"wrong": "勒(George Stigler)",
+"right": "勒（George Stigler）"
+},
+{
+"pdf_page": 1253,
+"wrong": "啟發一有些",
+"right": "啟發——有些"
+},
+{
+"pdf_page": 1253,
+"wrong": "人這樣看",
+"right": "人這樣看——"
+},
+{
+"pdf_page": 1255,
+"wrong": "散”(dissipa",
+"right": "散”（dissipa"
+},
+{
+"pdf_page": 1255,
+"wrong": "消散一這就是",
+"right": "消散——這就是"
+},
+{
+"pdf_page": 1257,
+"wrong": "吧。二年我從",
+"right": "吧。二〇〇〇年我從"
+},
+{
+"pdf_page": 1259,
+"wrong": "累積訊息費",
+"right": "累積、訊息費"
+}
+]

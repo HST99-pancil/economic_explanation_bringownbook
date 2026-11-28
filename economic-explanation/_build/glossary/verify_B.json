@@ -1,0 +1,381 @@
+[
+ {
+  "term": "自私",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "爭取利益極大化",
+  "verdict": "correct",
+  "fixed": {
+   "variants": [
+    "爭取最大利益",
+    "爭取個人利益極大化",
+    "爭取最大的利益",
+    "爭取極大化"
+   ],
+   "cheung_more": [
+    {
+     "vol": 1,
+     "page": 138
+    },
+    {
+     "vol": 1,
+     "page": 202
+    },
+    {
+     "vol": 5,
+     "page": 185
+    }
+   ],
+   "note": "The list form 爭取最大利益 occurs mainly in vol. 1 ch. 1 (pp. 53-58); elsewhere he prefers the 極大化 wording. It is the content of 自私, so the two entries overlap. Vol. 2 p. 134 prints maximization beside the short form 爭取極大化."
+  },
+  "reason": "Vol. 1 p. 57 only uses the phrase inside a logic example (denying the antecedent); replaced by p. 202, which restates that the law of demand contains the postulate. English is printed once, beside a short variant (vol. 2 p. 134), now in the note."
+ },
+ {
+  "term": "缺乏",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "競爭",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "準則",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "以市價為準則",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "需求定律",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "需求曲線",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "需求量",
+  "verdict": "correct",
+  "fixed": {
+   "english_printed": {
+    "vol": 1,
+    "page": 72
+   },
+   "note": "English is printed in vol. 1 p. 72. A first statement (an intention, not a fact) comes earlier at vol. 1 p. 63; p. 152 is the fuller definition. He calls it the one unobservable variable he cannot avoid (vol. 1 pp. 72, 82; vol. 5 p. 185). p. 143 separates 需求量 from 需求."
+  },
+  "reason": "English 'quantity demanded' is printed beside the term at vol. 1 p. 72; the draft had null. Note now records the earlier p. 63 statement."
+ },
+ {
+  "term": "需求第二定律",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "用值",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "邊際用值",
+  "verdict": "correct",
+  "fixed": {
+   "li": {
+    "term": "边际用值",
+    "anchor": "L15.S6.P05",
+    "def_kind": "defined",
+    "more": [
+     "L15.S6.P01",
+     "L16.S6.P11"
+    ]
+   }
+  },
+  "reason": "L15.S6.P01 only introduces the word as an abbreviation inside a law's name; P05 says what it is (the use value of the next unit) and gives the equilibrium condition."
+ },
+ {
+  "term": "總用值",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_more": [
+    {
+     "vol": 1,
+     "page": 160
+    },
+    {
+     "vol": 1,
+     "page": 227
+    }
+   ]
+  },
+  "reason": "Vol. 1 p. 227 restates total use value as an area under the demand curve in his exchange diagram; it extends the apple arithmetic."
+ },
+ {
+  "term": "消費者盈餘",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "功用",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "序數量度",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "基數量度",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "價格彈性",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_def": [
+    {
+     "vol": 1,
+     "page": 162
+    },
+    {
+     "vol": 1,
+     "page": 163
+    }
+   ],
+   "cheung_more": [
+    {
+     "vol": 1,
+     "page": 164
+    }
+   ]
+  },
+  "reason": "The percentage formula that the gloss reports runs over from p. 162 to p. 163; p. 162 alone gives only the name and the English."
+ },
+ {
+  "term": "吉芬物品",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "相對價格",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "全部價格",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "Agree absent: no hits in either book for 全部價格, 全價, 總價 (in this sense), 總代價, 全部代價, 實際代價, 非金錢代價, 真實價格 (one unrelated hit) or full price; vol. 1 p. 202 holds the unnamed idea as the draft says."
+ },
+ {
+  "term": "交易定理",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "市場需求",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "全部或零的需求曲線",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_more": [
+    {
+     "vol": 1,
+     "page": 160
+    },
+    {
+     "vol": 1,
+     "page": 161
+    },
+    {
+     "vol": 3,
+     "page": 189
+    }
+   ],
+   "li": {
+    "term": "全部或零",
+    "anchor": "L16.S8.P03",
+    "def_kind": "defined",
+    "more": [
+     "L16.S8.P04"
+    ]
+   }
+  },
+  "reason": "Vol. 3 p. 189 restates the curve (printing the variant without 的 and the English again) and adds that it is the seller's average revenue curve. 李俊慧's paragraph says in so many words what the pricing method is, so 'defined'."
+ },
+ {
+  "term": "邊際",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "均衡",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_more": [
+    {
+     "vol": 1,
+     "page": 65
+    },
+    {
+     "vol": 1,
+     "page": 194
+    },
+    {
+     "vol": 2,
+     "page": 62
+    },
+    {
+     "vol": 2,
+     "page": 207
+    }
+   ],
+   "li_differs": "李俊慧 keeps the textbook sense (agents stop adjusting under given constraints), holds the world is always in equilibrium, and reports 張五常 as opposing the concept; 張五常 himself says he rescues it by reading equilibrium as a restricted, testable theory."
+  },
+  "reason": "Vol. 2 p. 62 restates that equilibrium is a concept and not a fact, with the English printed again. L07.S1.P08 says 張五常 opposes using the concept, which vol. 1 p. 65 does not bear out; a reader should know."
+ },
+ {
+  "term": "不均衡",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "短缺",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "替換定理",
+  "verdict": "correct",
+  "fixed": {
+   "variants": [
+    "替代定理"
+   ],
+   "li": null,
+   "li_differs": "",
+   "note": "He also prints 替代定理 (vol. 1 p. 150). 李俊慧 states no substitution postulate and has no paragraph on the idea; the nearest is the trade-off along an indifference curve (L10.S3.P02), which he derives from comparison and transitivity axioms plus more-is-better."
+  },
+  "reason": "No hits in 李俊慧 for 替换, 替代定理 or the life-for-noodles argument; the cited paragraph is about the slope of 等优曲线, so listing it under li.term 等优曲线 would mislead. Set li to null and moved the pointer to the note. Added the variant printed on p. 150."
+ },
+ {
+  "term": "品味",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "經濟物品",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "換值",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "貧窮物品",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "等優曲線",
+  "verdict": "correct",
+  "fixed": {
+   "gloss": "His translation (replacing the usual rendering as no-difference curve) for the curve of equally ranked bundles of two goods, sloping down and convex. He treats the whole apparatus as imaginary and made redundant by the law of demand."
+  },
+  "reason": "The page claims the Chinese name as his translation, not the curve as his invention; 'coinage' overstated it."
+ },
+ {
+  "term": "成交量",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "verdict": "add",
+  "term": "內凸定理",
+  "variants": [
+   "邊際替換意圖下降定理"
+  ],
+  "english": "convexity postulate",
+  "english_printed": {
+   "vol": 1,
+   "page": 126
+  },
+  "gloss": "The postulate that indifference curves bow toward the origin: holding the utility number fixed, the more of one good a person has, the less of another he will give up for more of it. He calls it safe but weak, since it binds only along one curve.",
+  "def_kind": "defined",
+  "cheung_def": [
+   {
+    "vol": 1,
+    "page": 126
+   }
+  ],
+  "cheung_more": [
+   {
+    "vol": 1,
+    "page": 127
+   },
+   {
+    "vol": 1,
+    "page": 128
+   },
+   {
+    "vol": 1,
+    "page": 138
+   }
+  ],
+  "anchor": "內凸定理",
+  "li": {
+   "term": "凸向原点",
+   "anchor": "L10.S3.P07",
+   "def_kind": "explained",
+   "more": []
+  },
+  "li_differs": "",
+  "related": [
+   "等優曲線",
+   "替換定理",
+   "功用",
+   "需求定律"
+  ],
+  "status": "ok",
+  "note": "Third of the three postulates of utility analysis (vol. 1 p. 128); p. 138 says the law of demand constrains behaviour more strongly. 李俊慧 treats convexity as the fourth feature of 等优曲线, not as a named postulate.",
+  "added": true
+ }
+]

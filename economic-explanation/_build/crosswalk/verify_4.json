@@ -1,0 +1,1265 @@
+[
+ {
+  "code": "CONTRACT",
+  "verdict": "correct",
+  "fixed": {
+   "cheung": {
+    "coverage": "main",
+    "chapters": [
+     "4.6",
+     "5.1",
+     "4.5",
+     "4.1"
+    ],
+    "main_pages": [
+     {
+      "vol": 4,
+      "from": 157,
+      "to": 168
+     },
+     {
+      "vol": 5,
+      "from": 30,
+      "to": 49
+     },
+     {
+      "vol": 4,
+      "from": 29,
+      "to": 33
+     }
+    ],
+    "position": "Contract choice is the core of 張五常's applied theory. His 履行定律 (law of contractual performance) says the dimension that is measured and priced gets delivered, while unpriced dimensions must be policed; piece rates, time wages and bonuses are alternative choices of what to price. His share-tenancy theory shows that, absent transaction costs, share, fixed-rent, wage and owner-cultivation arrangements use resources identically, so the choice among them must be explained by differences in information and monitoring costs, not by risk sharing or shirking, both of which he has abandoned.",
+    "key_claims": [
+     {
+      "claim": "Whatever quantity a contract measures and prices, the seller tends to deliver, so its monitoring cost falls, while the monitoring cost of unmeasured dimensions rises (the law of contractual performance).",
+      "pages": [
+       {
+        "vol": 4,
+        "page": 157
+       },
+       {
+        "vol": 4,
+        "page": 158
+       }
+      ]
+     },
+     {
+      "claim": "Hours worked are only a proxy for output, cheap to measure and broad in coverage, so a time wage forces the employer to supervise performance, while a piece rate shifts the policing problem to product quality; senior staff are paid more by results, bonuses and shares.",
+      "pages": [
+       {
+        "vol": 4,
+        "page": 158
+       },
+       {
+        "vol": 4,
+        "page": 160
+       },
+       {
+        "vol": 4,
+        "page": 161
+       }
+      ]
+     },
+     {
+      "claim": "Without transaction costs, fixed rent, hired labour, owner cultivation and share tenancy produce exactly the same resource allocation; the landlord first divides land where average rent per unit is highest and the share rate follows from that.",
+      "pages": [
+       {
+        "vol": 5,
+        "page": 38
+       },
+       {
+        "vol": 5,
+        "page": 39
+       }
+      ]
+     },
+     {
+      "claim": "He now regards his 1969 use of risk aversion and shirking as mistakes and explains share contracts by information costs, treating a share contract as a fixed-rent contract with an unlimited set of escape clauses.",
+      "pages": [
+       {
+        "vol": 5,
+        "page": 45
+       },
+       {
+        "vol": 5,
+        "page": 46
+       },
+       {
+        "vol": 5,
+        "page": 47
+       }
+      ]
+     }
+    ]
+   },
+   "aa": {
+    "coverage": "partial",
+    "chapters": [
+     22,
+     23,
+     39
+    ],
+    "main_sections": [
+     "ch22.s04",
+     "ch22.s05.s06",
+     "ch22.s05.s08",
+     "ch23.s05",
+     "ch23.s08",
+     "ch39.s02"
+    ],
+    "position": "Alchian and Allen do not treat share tenancy; contract choice appears inside their account of teams and earnings. Their Codlandia fishing-boat story shows that owner operation with hired crew and renting the boat for a fixed sum give the same outcome, and their chapters on firms and earnings present piecework, commissions, tips, premium wages, deferred pay and stock options as devices for measuring worth and restraining shirking, framed as moral hazard.",
+    "key_claims": [
+     {
+      "claim": "Whether the boat owner hires a crew or rents the boat to a team for a fixed daily payment makes no difference to wages, the owner's return or total social income.",
+      "anchors": [
+       "ch22.s05.s06.p01"
+      ]
+     },
+     {
+      "claim": "Workers on fixed daily pay have an incentive to slack, so effective teamwork needs management, monitoring and a structure of rewards and penalties.",
+      "anchors": [
+       "ch22.s05.s08.p03",
+       "ch22.s05.s08.p04"
+      ]
+     },
+     {
+      "claim": "Pay is tied to estimated worth in whatever way is cheapest to measure: piecework where units are easily counted, commissions, and tips where the customer is the best monitor.",
+      "anchors": [
+       "ch39.s02.s01.p01",
+       "ch39.s02.s01.p02",
+       "ch39.s02.s02.p01"
+      ]
+     },
+     {
+      "claim": "Paying more than the competitive wage deters shirking, because a worker caught loses the later premiums; pay held back until performance can be judged, and stock options for managers, tie reward to results that are hard to measure at the time.",
+      "anchors": [
+       "ch23.s08.s02.p01",
+       "ch39.s02.s03.p01",
+       "ch39.s02.s06.p01"
+      ]
+     }
+    ]
+   },
+   "agreements": [
+    {
+     "point": "With monitoring problems set aside, the form of contract does not change the outcome: letting the productive asset for a fixed sum or hiring labour to work it gives the same allocation and incomes. 張五常 states the zero-transaction-cost condition; Alchian and Allen show the result in an episode told before shirking enters their story.",
+     "cheung": [
+      {
+       "vol": 5,
+       "page": 39
+      }
+     ],
+     "aa": [
+      "ch22.s05.s06.p01"
+     ]
+    },
+    {
+     "point": "An hour of labour is a proxy that does not measure the services actually delivered, so time-based pay must be backed by monitoring.",
+     "cheung": [
+      {
+       "vol": 4,
+       "page": 158
+      },
+      {
+       "vol": 4,
+       "page": 160
+      }
+     ],
+     "aa": [
+      "ch39.s02.s05.p02",
+      "ch22.s05.s08.p04"
+     ]
+    },
+    {
+     "point": "The basis of pay follows the cost of measuring output: piecework where units are easy to count, and results-based rewards such as bonuses or equity for managers whose time says little about their contribution.",
+     "cheung": [
+      {
+       "vol": 4,
+       "page": 161
+      },
+      {
+       "vol": 4,
+       "page": 167
+      }
+     ],
+     "aa": [
+      "ch39.s02.s01.p01",
+      "ch39.s02.s06.p01"
+     ]
+    },
+    {
+     "point": "A voluntary tip hands the monitoring to the customer: both books treat it as payment settled after the customer, who is best placed to do so, has judged the service.",
+     "cheung": [
+      {
+       "vol": 4,
+       "page": 169
+      }
+     ],
+     "aa": [
+      "ch39.s02.s02.p01",
+      "ch39.s02.s02.p03"
+     ]
+    }
+   ],
+   "differences": [
+    {
+     "point": "Alchian and Allen build their account of contracts and teams on shirking and moral hazard. 張五常 says he brought shirking into the literature in 1969, gave it up by 1971 because it cannot be observed, and regrets that Alchian and Demsetz made it their theme.",
+     "kind": "substance",
+     "cheung": [
+      {
+       "vol": 5,
+       "page": 185
+      },
+      {
+       "vol": 4,
+       "page": 31
+      },
+      {
+       "vol": 5,
+       "page": 45
+      }
+     ],
+     "aa": [
+      "ch22.s04.p03",
+      "ch23.s05.p01"
+     ]
+    },
+    {
+     "point": "In two sentences on teams, Alchian and Allen say uncertainty about a team's worth is usually settled by a risk-taker who guarantees the others' pay and becomes boss. 張五常 gave up risk sharing and risk aversion as explanations of contract choice (his case is share tenancy) because risk cannot be measured and its changes cannot be identified, and puts information costs in their place; he also denies that Knight's risk-bearing boss explains the firm. The textbook does not discuss share contracts, so the contrast is over using risk-bearing as an explanation, not over tenancy itself.",
+     "kind": "substance",
+     "cheung": [
+      {
+       "vol": 5,
+       "page": 45
+      },
+      {
+       "vol": 5,
+       "page": 46
+      },
+      {
+       "vol": 5,
+       "page": 48
+      },
+      {
+       "vol": 4,
+       "page": 30
+      },
+      {
+       "vol": 4,
+       "page": 188
+      }
+     ],
+     "aa": [
+      "ch22.s04.p04",
+      "ch22.s04.p05"
+     ]
+    },
+    {
+     "point": "張五常 states a general law about which dimension of any good gets priced (diamonds, vitamin bottles, labour); Alchian and Allen go through pay arrangements one by one as practical devices and state no general rule about which dimension is priced.",
+     "kind": "emphasis",
+     "cheung": [
+      {
+       "vol": 4,
+       "page": 159
+      },
+      {
+       "vol": 4,
+       "page": 160
+      }
+     ],
+     "aa": [
+      "ch39.s02.s01.p01",
+      "ch39.s02.s02.p03"
+     ]
+    },
+    {
+     "point": "張五常 argues from field evidence on Chinese and Taiwanese tenancy and a geometric construction with land on the horizontal axis; Alchian and Allen argue from an invented fishing economy with cod counts.",
+     "kind": "method",
+     "cheung": [
+      {
+       "vol": 5,
+       "page": 30
+      },
+      {
+       "vol": 5,
+       "page": 38
+      }
+     ],
+     "aa": [
+      "ch22.s05.s05.p02",
+      "ch22.s05.s06.p01"
+     ]
+    }
+   ],
+   "note": "Alchian and Allen contain no discussion of sharecropping as such; the equivalence comparison uses their boat-rental episode. The risk difference sets his rejection of risk sharing in tenancy against the textbook's brief remark on a risk-taking boss; the closer match on his side is his criticism of Knight (vol. 4 pp. 188-189), treated under FIRM. His fullest account of why he dropped shirking and risk is vol. 4 pp. 29-33."
+  },
+  "reason": "All citations opened and sound. Risk difference kept as substance but narrowed: the textbook's two sentences are about a risk-taking boss, not tenancy; added his Knight and vol. 4 p. 30 pages. A&A claim 4 overstated ch39 (deferred pay and options are about measuring results, not lost premiums). Agreement 1 put 'absent transaction costs' in A&A's mouth. Added the shared analysis of tips and the missing section vol. 4 pp. 29-33."
+ },
+ {
+  "code": "FIRM",
+  "verdict": "correct",
+  "fixed": {
+   "cheung": {
+    "coverage": "main",
+    "chapters": [
+     "4.7",
+     "4.1"
+    ],
+    "main_pages": [
+     {
+      "vol": 4,
+      "from": 183,
+      "to": 210
+     },
+     {
+      "vol": 4,
+      "from": 29,
+      "to": 33
+     }
+    ],
+    "position": "張五常 treats the firm as a choice among contracts: when prices of product parts are costly to know, factor contracts (often time wages) replace product contracts, but the firm does not replace the market. He sides with Coase on not knowing prices and against Alchian and Demsetz on shirking, rejects Knight's residual-claimant explanation, and holds that firms have no economic boundaries (公司無界).",
+    "key_claims": [
+     {
+      "claim": "He accepts Coase's point that firms arise because prices are costly to discover, and reverses Alchian and Demsetz: not knowing prices leads to shirking, not the other way round.",
+      "pages": [
+       {
+        "vol": 4,
+        "page": 192
+       }
+      ]
+     },
+     {
+      "claim": "What happens is that one form of contract substitutes for another, not that the firm substitutes for the market; a factory paying piece rates is in effect a product market, as his Hong Kong shoe-shine boys showed.",
+      "pages": [
+       {
+        "vol": 4,
+        "page": 192
+       },
+       {
+        "vol": 4,
+        "page": 193
+       }
+      ]
+     },
+     {
+      "claim": "Knight's account of the firm as a risk-bearing boss earning a residual cannot be general, because share and equity arrangements leave no residual at all.",
+      "pages": [
+       {
+        "vol": 4,
+        "page": 188
+       },
+       {
+        "vol": 4,
+        "page": 189
+       }
+      ]
+     },
+     {
+      "claim": "No definition by registration, tax status, trademark or building can separate one firm from another in production, so firms have no boundaries; an orchard hiring, renting from or sharing with a beekeeper shows the count of firms is arbitrary.",
+      "pages": [
+       {
+        "vol": 4,
+        "page": 202
+       },
+       {
+        "vol": 4,
+        "page": 203
+       }
+      ]
+     }
+    ]
+   },
+   "agreements": [
+    {
+     "point": "The firm is best seen through its contracts rather than as a thing with fixed edges: 張五常 says firms have no boundaries, and Alchian and Allen define a firm's boundary as the set of its contractual relations, extending even to customers under warranty, and note that a firm cannot literally be owned.",
+     "cheung": [
+      {
+       "vol": 4,
+       "page": 203
+      }
+     ],
+     "aa": [
+      "ch23.s03.p01",
+      "ch23.s08.s09.p01"
+     ]
+    },
+    {
+     "point": "Workers paid by time have an incentive to slack, so time-paid labour has to be supervised.",
+     "cheung": [
+      {
+       "vol": 4,
+       "page": 191
+      }
+     ],
+     "aa": [
+      "ch22.s05.s08.p04",
+      "ch23.s07.p02"
+     ]
+    },
+    {
+     "point": "Both trace the factory to the displacement of the putting-out system by machinery too large for households, with workers gathered where the equipment was.",
+     "cheung": [
+      {
+       "vol": 4,
+       "page": 166
+      },
+      {
+       "vol": 4,
+       "page": 167
+      }
+     ],
+     "aa": [
+      "ch22.s02.p02"
+     ]
+    }
+   ],
+   "differences": [
+    {
+     "point": "Alchian and Allen make inseparable team output and the resulting shirking the reason for a monitoring boss; 張五常 explicitly rejects the Alchian-Demsetz shirking approach as built on an unobservable variable and says not knowing prices causes shirking rather than the reverse.",
+     "kind": "substance",
+     "cheung": [
+      {
+       "vol": 4,
+       "page": 190
+      },
+      {
+       "vol": 4,
+       "page": 192
+      },
+      {
+       "vol": 4,
+       "page": 31
+      },
+      {
+       "vol": 5,
+       "page": 185
+      }
+     ],
+     "aa": [
+      "ch22.s04.p03",
+      "ch22.s04.p05",
+      "ch23.s05.p01"
+     ]
+    },
+    {
+     "point": "Alchian and Allen's boss is the party who takes the risk, guarantees the others' pay, bears changes in value and keeps what is left after the others are paid. That is close to the account 張五常 attributes to Knight and rejects as an explanation of the firm, because share and equity contracts leave no residual. (The textbook itself notes that managers are often given a share of the residual.)",
+     "kind": "substance",
+     "cheung": [
+      {
+       "vol": 4,
+       "page": 188
+      },
+      {
+       "vol": 4,
+       "page": 189
+      }
+     ],
+     "aa": [
+      "ch22.s04.p05",
+      "ch23.s03.p05",
+      "ch23.s04.p01",
+      "ch28.s01.p02"
+     ]
+    },
+    {
+     "point": "Alchian and Allen explain integrated ownership of mutually dependent assets by the threat of opportunistic hold-up, using an imagined refinery served by one separately owned pipeline, and say firm-specific resources are owned rather than rented for that reason. 張五常 rejects hold-up, like shirking, as unobservable and so untestable, and reports that the oil-transport examples in the 1978 article Alchian co-wrote were contrary to fact: oil firms rented and shared pipelines, some companies built pipelines only to lease them, and the large firms owned their tankers. He grants that the article's logic is sound. His target is the article, but the textbook's refinery story rests on the same reasoning and the same premise about pipelines.",
+     "kind": "substance",
+     "cheung": [
+      {
+       "vol": 4,
+       "page": 32
+      },
+      {
+       "vol": 4,
+       "page": 33
+      },
+      {
+       "vol": 5,
+       "page": 185
+      },
+      {
+       "vol": 5,
+       "page": 186
+      }
+     ],
+     "aa": [
+      "ch22.s05.s07.p07",
+      "ch22.s05.s07.p08",
+      "ch23.s03.p09"
+     ]
+    },
+    {
+     "point": "Alchian and Allen give two chapters to the corporation, shareholders, takeovers and the separation of ownership from control; 張五常 sets aside legal personhood, registration and finance as irrelevant to the economic firm and barely discusses corporate governance.",
+     "kind": "emphasis",
+     "cheung": [
+      {
+       "vol": 4,
+       "page": 203
+      }
+     ],
+     "aa": [
+      "ch27.s02.p01",
+      "ch28.s02.p01",
+      "ch28.s03.p01"
+     ]
+    }
+   ],
+   "column_use": "For 張五常's own theory of the firm and his break with Alchian and Demsetz, cite vol. 4 pp. 188-193 and 202-203, and vol. 4 pp. 31-33 for his case against shirking and hold-up; for the monitoring-and-ownership view, corporate control and a numerical team example, use Alchian and Allen ch. 22-23 and 28; 李俊慧 L14.S2 and L14.S4 give the clearest classroom walk-through from Coase to contract substitution.",
+   "note": "張五常's criticism of the hold-up examples is aimed at the 1978 vertical-integration article co-written by Alchian, not at Universal Economics by name. The pairing holds all the same: the textbook uses the term hold-up (heading of ch23.s05), explains integration by it, and its example assumes a refinery tied to a single pipeline, the premise he says the facts contradict (vol. 4 pp. 32-33). The textbook's example is hypothetical, so his factual objection bears on its premise, not on any claim it makes about actual oil companies. 李俊慧 uses 企业 for firm, a translation 張五常 rejects (vol. 4 p. 187)."
+  },
+  "reason": "Hold-up difference stands as substance: the textbook does take the view he rejects (ch22.s05.s07.p07-p08, ch23.s03.p09). Rewrote it to separate his method objection from his factual one and to cite his fuller account, vol. 4 pp. 32-33, which the draft missed. Residual difference: added ch22.s04.p05, the passage that actually matches Knight. Agreement 2 credited A&A with his point that monitoring depends on the contract. Added vol. 4 pp. 29-33 to main pages."
+ },
+ {
+  "code": "LABOUR",
+  "verdict": "correct",
+  "fixed": {
+   "cheung": {
+    "coverage": "main",
+    "chapters": [
+     "2.3",
+     "4.7",
+     "4.6",
+     "2.5"
+    ],
+    "main_pages": [
+     {
+      "vol": 2,
+      "from": 71,
+      "to": 77
+     },
+     {
+      "vol": 4,
+      "from": 211,
+      "to": 216
+     },
+     {
+      "vol": 4,
+      "from": 167,
+      "to": 168
+     },
+     {
+      "vol": 2,
+      "from": 139,
+      "to": 140
+     }
+    ],
+    "position": "張五常 explains unemployment through the contractual nature of the firm: it exists only where people join firms, and mainly where pay is a time wage, because a time wage prices a proxy and has no automatic way to fall when the business does badly, whereas piece rates, bonuses and shares adjust. He defines unemployment as a chosen state, and names minimum wages and welfare as its two main causes, with unions and labour laws using the disputability of time wages to erode the rents of firms.",
+    "key_claims": [
+     {
+      "claim": "Unemployment means a person able and willing to work cannot find a job on terms he accepts and declines to produce on his own; it is a choice under constraints, so the notion of involuntary unemployment has no economic meaning.",
+      "pages": [
+       {
+        "vol": 2,
+        "page": 72
+       },
+       {
+        "vol": 4,
+        "page": 214
+       }
+      ]
+     },
+     {
+      "claim": "Without firms there is no unemployment, and within firms it arises mainly under time wages, the only contract lacking an automatic downward adjustment; piece rates, bonuses, commissions and shares cut pay instead of jobs, as in Japan's bonus system.",
+      "pages": [
+       {
+        "vol": 2,
+        "page": 74
+       },
+       {
+        "vol": 2,
+        "page": 75
+       },
+       {
+        "vol": 4,
+        "page": 212
+       },
+       {
+        "vol": 4,
+        "page": 213
+       }
+      ]
+     },
+     {
+      "claim": "Because the worth of an hour is open to dispute, interest groups push for minimum wages, labour laws, unions and collective bargaining that eat into a firm's rent, as with General Motors by 2009.",
+      "pages": [
+       {
+        "vol": 2,
+        "page": 76
+       }
+      ]
+     },
+     {
+      "claim": "Minimum wages and welfare are the two main causes of unemployment, and an American minimum wage in the 1930s wiped out piece-rate contracts; China's flexible labour contracts kept unemployment low through the late-1990s deflation.",
+      "pages": [
+       {
+        "vol": 4,
+        "page": 214
+       },
+       {
+        "vol": 4,
+        "page": 168
+       },
+       {
+        "vol": 2,
+        "page": 77
+       }
+      ]
+     }
+    ]
+   },
+   "differences": [
+    {
+     "point": "Alchian and Allen explain unemployment as search under costly information about jobs; 張五常 says the Stigler-Alchian information-cost explanation points the right way but is close to tautology until information costs are located in the firm's time-wage contract, which is where he puts the cause.",
+     "kind": "substance",
+     "cheung": [
+      {
+       "vol": 2,
+       "page": 55
+      },
+      {
+       "vol": 4,
+       "page": 213
+      },
+      {
+       "vol": 4,
+       "page": 215
+      }
+     ],
+     "aa": [
+      "ch38.s01.p02",
+      "ch38.s01.p05"
+     ]
+    },
+    {
+     "point": "In Alchian and Allen piecework and commissions are only ways to measure a worker's worth; 張五常 makes the form of pay contract the key to whether a downturn produces unemployment, arguing piece and share contracts cut pay rather than jobs.",
+     "kind": "emphasis",
+     "cheung": [
+      {
+       "vol": 2,
+       "page": 74
+      },
+      {
+       "vol": 2,
+       "page": 75
+      }
+     ],
+     "aa": [
+      "ch39.s02.s01.p01",
+      "ch38.s01.p12"
+     ]
+    },
+    {
+     "point": "Alchian and Allen trace a minimum wage's effects through the full wage (worse working conditions, more selective hiring, capital substitution); 張五常 stresses that minimum wages and labour law destroy flexible contracts such as piece rates.",
+     "kind": "emphasis",
+     "cheung": [
+      {
+       "vol": 4,
+       "page": 168
+      },
+      {
+       "vol": 2,
+       "page": 77
+      }
+     ],
+     "aa": [
+      "ch41.s02.p01",
+      "ch41.s02.p02",
+      "ch41.s03.p01"
+     ]
+    },
+    {
+     "point": "Alchian and Allen allow unions a productive role in holding employers to promises on deferred benefits. In the passages on unions read here, 張五常 treats them as bodies that restrict competition among workers and use the disputable value of time wages to eat into firms' rents.",
+     "kind": "emphasis",
+     "cheung": [
+      {
+       "vol": 2,
+       "page": 76
+      },
+      {
+       "vol": 2,
+       "page": 140
+      }
+     ],
+     "aa": [
+      "ch40.s06.p01",
+      "ch40.s06.p03",
+      "ch40.s08.s01.p02"
+     ]
+    },
+    {
+     "point": "Alchian and Allen work through arithmetic (net wage versus benefit after taxes); 張五常 argues from episodes such as General Motors, Japan's bonuses and China's 1990s deflation.",
+     "kind": "method",
+     "cheung": [
+      {
+       "vol": 2,
+       "page": 76
+      },
+      {
+       "vol": 2,
+       "page": 77
+      }
+     ],
+     "aa": [
+      "ch38.s10.p03"
+     ]
+    }
+   ]
+  },
+  "reason": "Citations and positions check out. Small fixes: difference 4 said he discusses unions 'only' as rent-eaters on one page; narrowed the wording and added his rent-erosion appendix (vol. 2 pp. 139-140), also added to main pages. Difference 1: added vol. 4 p. 215, where he calls the information-cost account near-definitional."
+ },
+ {
+  "code": "MONEY",
+  "verdict": "correct",
+  "fixed": {
+   "agreements": [
+    {
+     "point": "Money is there to serve trade as a measure of value, so what matters most is that its value stays stable. Alchian and Allen spell out the cost of instability as false price and interest-rate signals; 張五常 puts it as money existing to assist exchange.",
+     "cheung": [
+      {
+       "vol": 5,
+       "page": 154
+      },
+      {
+       "vol": 5,
+       "page": 160
+      }
+     ],
+     "aa": [
+      "ch42.s01.p01",
+      "ch42.s01.p05",
+      "ch42.s04.p07"
+     ]
+    },
+    {
+     "point": "Creating money to raise prices is a disguised tax that governments find convenient.",
+     "cheung": [
+      {
+       "vol": 5,
+       "page": 164
+      }
+     ],
+     "aa": [
+      "ch42.s02.p11",
+      "ch42.s05.p01"
+     ]
+    },
+    {
+     "point": "Interest rates embody expected inflation, so the effects of inflation on lenders and borrowers turn on expectations rather than on realised price changes.",
+     "cheung": [
+      {
+       "vol": 2,
+       "page": 31
+      }
+     ],
+     "aa": [
+      "ch42.s04.p06",
+      "ch42.s11.p03"
+     ]
+    }
+   ],
+   "differences": [
+    {
+     "point": "Alchian and Allen state flatly that persistent inflation results from money growing faster than output; 張五常 accepts the quantity theory for the metal-standard era but argues its forecasts now often fail because modern money cannot be measured.",
+     "kind": "substance",
+     "cheung": [
+      {
+       "vol": 5,
+       "page": 163
+      },
+      {
+       "vol": 5,
+       "page": 164
+      }
+     ],
+     "aa": [
+      "ch42.s04.p01",
+      "ch42.s11.p02"
+     ]
+    },
+    {
+     "point": "Alchian and Allen trace inflation to governments' use of money creation as an easy tax, levied through central banks. 張五常 mentions the tax too, but sees the danger of fiat money in asking one instrument to do two jobs, keeping its value stable and steering the economy, and answers with a rule-bound commodity-index anchor and a typology of monetary systems that the textbook does not attempt.",
+     "kind": "emphasis",
+     "cheung": [
+      {
+       "vol": 5,
+       "page": 160
+      },
+      {
+       "vol": 5,
+       "page": 164
+      },
+      {
+       "vol": 5,
+       "page": 165
+      },
+      {
+       "vol": 5,
+       "page": 166
+      }
+     ],
+     "aa": [
+      "ch42.s05.p01",
+      "ch42.s05.p02"
+     ]
+    },
+    {
+     "point": "Alchian and Allen define inflation by the rise in the money price of a basket and its monetary cause; 張五常 defines it by the market's expectation that money will lose value.",
+     "kind": "emphasis",
+     "cheung": [
+      {
+       "vol": 2,
+       "page": 31
+      }
+     ],
+     "aa": [
+      "ch42.s02.p02",
+      "ch42.s11.p01"
+     ]
+    },
+    {
+     "point": "Alchian and Allen reason from a thought experiment (everyone's money doubled overnight); 張五常 reasons from monetary history and policy episodes he witnessed (Kuomintang currencies, the Hong Kong currency board, Zhu Rongji's peg, conversations with Friedman).",
+     "kind": "method",
+     "cheung": [
+      {
+       "vol": 5,
+       "page": 155
+      },
+      {
+       "vol": 5,
+       "page": 163
+      }
+     ],
+     "aa": [
+      "ch42.s05.s01.p01",
+      "ch42.s05.s01.p02"
+     ]
+    }
+   ],
+   "glossary_terms": [
+    "無錨貨幣",
+    "鈔票局",
+    "通脹",
+    "一籃子物品",
+    "幣量理論"
+   ],
+   "note": "Pages 144-147 of vol. 5 (chapter opening) are partly blank or flagged in the text layer; claims rest on pp. 154-166 and vol. 2 p. 31."
+  },
+  "reason": "Citations and positions check out. Agreement 1 gave 張五常 the textbook's price-signal argument, which is not on pp. 154 or 160. Difference 2 said he puts the root of inflation in the two-jobs problem; he puts the danger of fiat money there, and he too calls inflation an indirect tax (p. 164). Added the headword 幣量理論."
+ },
+ {
+  "code": "MACRO",
+  "verdict": "correct",
+  "fixed": {
+   "aa": {
+    "coverage": "passing",
+    "chapters": [
+     2,
+     5,
+     32,
+     38,
+     42
+    ],
+    "main_sections": [
+     "ch02.s01.box01",
+     "ch05.s08",
+     "ch32.s06.s05",
+     "ch32.s06.s06",
+     "ch38.s01",
+     "ch38.s03",
+     "ch42.s06"
+    ],
+    "position": "Alchian and Allen have no chapter and no section on national income determination, business cycles, the multiplier or Keynes; the text never names Keynes or the multiplier. What they offer are remarks inside price-theory chapters: recessions appear as times when job search lengthens and as a possible result of mistaking money-price changes for relative-price changes; creating jobs as a goal is dismissed; a box uses the national accounts to size the government; and two short subsections separate an individual's saving from economy-wide investment.",
+    "key_claims": [
+     {
+      "claim": "Inflation and deflation hide relative price changes, which lowers productivity and can even cause recessions.",
+      "anchors": [
+       "ch05.s08.p02",
+       "ch05.s08.p03"
+      ]
+     },
+     {
+      "claim": "Investment is income saved and used to create future income; saving put in a bank becomes investment only if the bank lends it to someone who adds productive capacity.",
+      "anchors": [
+       "ch32.s06.s05.p01",
+       "ch32.s06.s05.p02"
+      ]
+     },
+     {
+      "claim": "Of the ways an individual can save, only creating new productive resources is social investment; buying existing assets or piling up money are transfers.",
+      "anchors": [
+       "ch32.s06.s06.p01",
+       "ch32.s06.s06.p02"
+      ]
+     },
+     {
+      "claim": "Creating jobs is a misleading objective, since the aim is producing wealth; more labour per dam built is no gain.",
+      "anchors": [
+       "ch38.s03.p01",
+       "ch38.s03.p02",
+       "ch38.s03.p03"
+      ]
+     },
+     {
+      "claim": "Transfer payments are not part of government purchases in GDP and do not make the economy richer, because they must be financed by taxes or debt that reduce private spending.",
+      "anchors": [
+       "ch02.s01.box01.p02",
+       "ch02.s01.box01.p03"
+      ]
+     }
+    ]
+   },
+   "agreements": [
+    {
+     "point": "Both handle aggregate troubles with ordinary price theory. 張五常 says so outright and refuses a separate macro analysis; Alchian and Allen simply do it, placing recession and unemployment inside chapters on prices and job search. Both also count monetary disturbance among the causes of downturns.",
+     "cheung": [
+      {
+       "vol": 2,
+       "page": 58
+      },
+      {
+       "vol": 5,
+       "page": 151
+      },
+      {
+       "vol": 5,
+       "page": 154
+      }
+     ],
+     "aa": [
+      "ch05.s08.p03",
+      "ch42.s01.p05",
+      "ch38.s01.p12"
+     ]
+    },
+    {
+     "point": "Public outlays do not enrich a country merely by being made. Alchian and Allen say this of transfer payments, which taxes or debt must finance, and of make-work projects; 張五常 says stimulus adds only transitory income and that a deficit should be judged by the social return on the spending against the interest on the debt.",
+     "cheung": [
+      {
+       "vol": 2,
+       "page": 84
+      },
+      {
+       "vol": 2,
+       "page": 36
+      }
+     ],
+     "aa": [
+      "ch02.s01.box01.p03",
+      "ch38.s03.p03"
+     ]
+    },
+    {
+     "point": "Wealth put into existing assets or idle money adds nothing to output: Alchian and Allen call such moves transfers, not social investment, and 張五常 calls them investment of a kind that yields no goods or jobs. Both also hold that for the economy as a whole there is no saving apart from investment.",
+     "cheung": [
+      {
+       "vol": 2,
+       "page": 60
+      },
+      {
+       "vol": 2,
+       "page": 61
+      }
+     ],
+     "aa": [
+      "ch32.s06.s06.p01",
+      "ch32.s06.s06.p02"
+     ]
+    }
+   ],
+   "differences": [
+    {
+     "point": "The two books name the same facts differently. For the individual, Alchian and Allen keep saving and investment apart as two stages (a bank deposit is not investment unless the bank lends it on) and reserve the term social investment for new productive resources. 張五常, following Fisher, insists saving and investment are one thing at every level, so a deposit, hoarded gold or cash is both at once and only the kind of investment varies. His target is the Keynesian gap between intended saving and intended investment, a doctrine the textbook does not hold.",
+     "kind": "terminology",
+     "cheung": [
+      {
+       "vol": 2,
+       "page": 59
+      },
+      {
+       "vol": 2,
+       "page": 60
+      }
+     ],
+     "aa": [
+      "ch32.s06.s05.p02",
+      "ch32.s06.s06.p02"
+     ]
+    },
+    {
+     "point": "On what causes slumps, Alchian and Allen name one mechanism, inflation or deflation hiding relative-price changes. 張五常 denies there is any regular cycle, blames policy errors in general, and argues that Friedman's monetary account of the Depression gives money too much weight, adding protectionism, debt deflation and the bursting of a credit expansion.",
+     "kind": "emphasis",
+     "cheung": [
+      {
+       "vol": 5,
+       "page": 150
+      },
+      {
+       "vol": 5,
+       "page": 151
+      },
+      {
+       "vol": 5,
+       "page": 152
+      },
+      {
+       "vol": 5,
+       "page": 153
+      }
+     ],
+     "aa": [
+      "ch05.s08.p03",
+      "ch38.s11.p01"
+     ]
+    },
+    {
+     "point": "張五常 argues at length against Keynesian doctrines (the multiplier, intended saving and investment, equilibrium read off crossing curves). Alchian and Allen never name Keynes and touch the themes only in passing, as when they dismiss job creation as a goal and mention the popular belief that inflation raises employment.",
+     "kind": "emphasis",
+     "cheung": [
+      {
+       "vol": 2,
+       "page": 58
+      },
+      {
+       "vol": 2,
+       "page": 62
+      },
+      {
+       "vol": 5,
+       "page": 149
+      }
+     ],
+     "aa": [
+      "ch38.s03.p01",
+      "ch42.s06.p03"
+     ]
+    }
+   ],
+   "glossary_terms": [
+    "宏觀經濟學",
+    "乘數效應",
+    "儲蓄",
+    "商業周期"
+   ],
+   "status": "ok",
+   "note": "Alchian and Allen's side is assembled from short passages in ch. 2 (a box), 5, 32, 38 and 42; a search of the text finds no mention of Keynes, the multiplier or business cycles, so coverage is set to passing. The drafted difference on national-income accounts was removed: the textbook uses the accounts only to size US government over time, a within-country use that 張五常 says misleads little (vol. 2 p. 78); his objection is to comparisons between countries, which the textbook does not make."
+  },
+  "reason": "A&A coverage passing, not partial: no section on any of the three named subjects, and no mention of Keynes or the multiplier. Saving-investment difference was overstated as substance: A&A also say society has no saving without investment and do not hold the Keynesian view he attacks, so it is terminology, with the shared point moved to agreements. National-income difference dropped (A&A's use is one he does not object to). Added a real difference on the causes of slumps. Agreement 1 said A&A reject a separate macro theory; they never say so. 張五常's and 李俊慧's sides check out."
+ },
+ {
+  "code": "STATE",
+  "verdict": "correct",
+  "fixed": {
+   "aa": {
+    "coverage": "partial",
+    "chapters": [
+     1,
+     2,
+     13
+    ],
+    "main_sections": [
+     "ch01.s04",
+     "ch02.s01",
+     "ch02.s02",
+     "ch02.s02.s03",
+     "ch02.s04",
+     "ch13.s02",
+     "ch13.s11"
+    ],
+    "position": "Alchian and Allen open with property rights as the rules of the game that explain behaviour in any society, define private property by exclusive rights to decide use, to sell and to bear the income and losses, and treat capitalist and socialist economies as differing in the extent of private property rather than in human nature. Government appears as the holder of a near-monopoly of violence, as protector of person and property, and as enforcer and regulator (public goods, pollution permits, takings); they develop no theory of the state, and China appears only in asides.",
+    "key_claims": [
+     {
+      "claim": "A right is authority that the community recognises and will defend, and behaviour in any society cannot be understood without knowing who holds which rights.",
+      "anchors": [
+       "ch02.s01.p02",
+       "ch02.s01.p03"
+      ]
+     },
+     {
+      "claim": "Private property rights consist of exclusive rights to decide a good's use, to sell those rights and to receive the income and bear the losses; if any of the three is missing, the rights are not private property.",
+      "anchors": [
+       "ch02.s02.p01"
+      ]
+     },
+     {
+      "claim": "Alienability makes owners attend to market value; English landed estates were long inalienable, and administrators of non-private colleges are insulated from market values.",
+      "anchors": [
+       "ch02.s02.s03.p01",
+       "ch02.s02.s03.p02",
+       "ch02.s02.s03.p04"
+      ]
+     },
+     {
+      "claim": "Capitalist and socialist societies differ in how far private property rights extend, while the same economic principles of demand and supply apply in every system.",
+      "anchors": [
+       "ch02.s01.p04",
+       "ch02.s04.p01",
+       "ch02.s04.p04"
+      ]
+     },
+     {
+      "claim": "Government can use force to collect payment for public goods and restrain free riding, and can use access prices to ration congested public goods.",
+      "anchors": [
+       "ch13.s11.p01",
+       "ch13.s11.p02"
+      ]
+     }
+    ]
+   },
+   "agreements": [
+    {
+     "point": "Both treat an economic system as a set of rules on rights that limits the permissible ways of competing, and apply the same analysis to every system. Alchian and Allen speak of rules of the game and of controlling the kinds of competition; 張五常 credits Alchian with the view that the property system is the rule of the competitive game and extends it to ranking by position.",
+     "cheung": [
+      {
+       "vol": 4,
+       "page": 136
+      },
+      {
+       "vol": 4,
+       "page": 137
+      },
+      {
+       "vol": 5,
+       "page": 87
+      }
+     ],
+     "aa": [
+      "ch02.s01.p03",
+      "ch02.s01.p04",
+      "ch01.s04.s07.p01",
+      "ch02.s04.p04"
+     ]
+    },
+    {
+     "point": "Both define private property by the same three rights: to decide use, to take the income and to transfer. Alchian and Allen's list has no separate item for title, and they add that salability is what makes an owner heed market value.",
+     "cheung": [
+      {
+       "vol": 5,
+       "page": 52
+      },
+      {
+       "vol": 4,
+       "page": 141
+      },
+      {
+       "vol": 5,
+       "page": 106
+      }
+     ],
+     "aa": [
+      "ch02.s02.p01",
+      "ch02.s02.s03.p01"
+     ]
+    },
+    {
+     "point": "Both point to the history of English landholding, where rights over land were long divided and transfer restricted. They draw different lessons from it: for Alchian and Allen it shows what is lost without alienability, for 張五常 that title matters little for production.",
+     "cheung": [
+      {
+       "vol": 5,
+       "page": 106
+      }
+     ],
+     "aa": [
+      "ch02.s02.s03.p02"
+     ]
+    }
+   ],
+   "differences": [
+    {
+     "point": "The definitions match, but 張五常 takes a further step: title (所有權, ownership right) is a fourth right that does not matter, so state ownership combined with private use, income and transfer rights works as private property, as in China's contracting system and its land-holding counties, and such rights are a matter of degree. Alchian and Allen do not separate title from the three rights, require that all three sit with the same person, and describe the socialist case simply as government owning the productive resources; they do not say how they would class China's arrangement.",
+     "kind": "emphasis",
+     "cheung": [
+      {
+       "vol": 5,
+       "page": 52
+      },
+      {
+       "vol": 4,
+       "page": 141
+      },
+      {
+       "vol": 5,
+       "page": 62
+      },
+      {
+       "vol": 2,
+       "page": 85
+      }
+     ],
+     "aa": [
+      "ch02.s02.p01",
+      "ch02.s04.p01"
+     ]
+    },
+    {
+     "point": "張五常 builds a theory of non-market rank ordering (rights attached to a person's position) as the alternative to asset rights, and derives his law of rights from the contrast between property rights and personal rights. Alchian and Allen describe socialism only as a smaller extent of private property, mention assignment by a committee as one of several non-price ways to ration, and decline to set rights of property against rights of people.",
+     "kind": "emphasis",
+     "cheung": [
+      {
+       "vol": 5,
+       "page": 85
+      },
+      {
+       "vol": 5,
+       "page": 86
+      },
+      {
+       "vol": 5,
+       "page": 87
+      }
+     ],
+     "aa": [
+      "ch02.s04.p01",
+      "ch01.s04.s05.p01",
+      "ch02.s02.p02"
+     ]
+    },
+    {
+     "point": "Alchian and Allen characterise government in a sentence by its near-monopoly of violence and otherwise treat it by function, as protector, collector of payment for public goods and regulator. 張五常 says a definition by force over a territory (he discusses Barzel's) describes states correctly but also fits villages and criminal gangs, and adds three features of a state recorded in history: handling income distribution, defining property and personal rights, and a shared culture.",
+     "kind": "emphasis",
+     "cheung": [
+      {
+       "vol": 5,
+       "page": 104
+      },
+      {
+       "vol": 5,
+       "page": 105
+      }
+     ],
+     "aa": [
+      "ch01.s04.s01.p02",
+      "ch01.s04.s02.p01",
+      "ch13.s11.p01"
+     ]
+    },
+    {
+     "point": "張五常 argues from Chinese evidence he gathered (Guangzhou cadres, county land and VAT sharing); Alchian and Allen illustrate property rights with American legal cases such as torts and Los Angeles tradable pollution permits.",
+     "kind": "method",
+     "cheung": [
+      {
+       "vol": 5,
+       "page": 53
+      },
+      {
+       "vol": 5,
+       "page": 62
+      }
+     ],
+     "aa": [
+      "ch02.s02.s04.p01",
+      "ch13.s02.s02.p03"
+     ]
+    }
+   ],
+   "glossary_terms": [
+    "等級排列",
+    "權利定律",
+    "國家理論",
+    "縣際競爭",
+    "所有權"
+   ],
+   "note": "張五常 remarks (vol. 4 p. 136) that the 1964 University Economics treated property rights without much depth; that refers to the earlier edition, not the 2018 text compared here. The ownership difference is one of emphasis, not substance: both books define private property by the same three rights, and Alchian and Allen nowhere require title; what is his alone is the argument that title can stay with the state. Alchian and Allen's opening chapter (ch01.s04) on violence, political power and the control of competition belongs to this topic."
+  },
+  "reason": "Substance difference overstated: A&A ch02.s02.p01 lists the same three rights as vol. 5 p. 52 and does not require title, so the contrast is that he develops the separation of title from use; reclassed as emphasis and moved the shared definition to agreements. Draft missed A&A ch01.s04, where government is characterised by its near-monopoly of violence, which bears on his objection to Barzel; rewrote difference 3. English-land agreement reworded, since the two draw opposite lessons. 張五常's and 李俊慧's sides check out."
+ }
+]

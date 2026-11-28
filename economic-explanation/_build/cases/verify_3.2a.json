@@ -1,0 +1,34 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "ok", "reason": ""},
+    {"index": 1, "verdict": "ok", "reason": ""},
+    {"index": 2, "verdict": "ok", "reason": ""},
+    {"index": 3, "verdict": "ok", "reason": ""},
+    {"index": 4, "verdict": "ok", "reason": ""},
+    {"index": 5, "verdict": "ok", "reason": ""},
+    {"index": 6, "verdict": "fix", "reason": "p. 55 says only that Friedman asked the question, not that he put it to the author; the conclusion makes the bank's on-lending the reason a deposit is investment, whereas p. 56 gives the interest return as the reason and adds on-lending as what the bank must do to avoid a loss",
+     "fixed": {
+       "place_time": "A question asked by Friedman; the author's answer is quoted from his 《收入與成本》",
+       "conclusion": "It is all three: the forgone rent or interest is consumption (usually a small part), and the rest of the painting's value is both saving and investment. Saving and investment are the same thing seen from two angles; money placed in a bank is saving and also investment because it earns interest, and the bank must lend it on to avoid a loss."
+     }},
+    {"index": 7, "verdict": "fix", "reason": "conclusion says hoarding 'is not' Keynesian leakage; p. 56 says hoarding is what comes closest to that concept and then that hoarded money always has some use. The explicit 'not leakage' on the page is said of non-producing investment (the next case)",
+     "fixed": {
+       "conclusion": "Such holding is buying safety or protection: the interest given up is consumption of protection, and what is held unused is saving and also investment. He notes that hoarding (貯藏) is what comes closest to the Keynesian idea of 'leakage' (漏失), but holds that hoarded money always serves some use, such as security or the pleasure of counting it."
+     }},
+    {"index": 8, "verdict": "ok", "reason": ""},
+    {"index": 9, "verdict": "ok", "reason": ""},
+    {"index": 10, "verdict": "ok", "reason": ""},
+    {"index": 11, "verdict": "fix", "reason": "conclusion attributes the result to 'analysis of individuals facing a changed constraint'; for the cigarette case pp. 63-64 say only that the analysis is simple and has explanatory power and that the traditional scissors cannot produce it (the individual-constraint wording belongs to the quota example and the section's general argument). No mechanism from tax to length is supplied, which is correct",
+     "fixed": {
+       "conclusion": "A tax raising price is the most credible and persuasive use of curve-shifting analysis he knows, yet it misses the lengthening of cigarettes. He calls the lengthening an interesting phenomenon reached by a simple analysis with explanatory power, one that the traditional scissors (剪刀) of shifting supply and demand curves cannot produce."
+     }},
+    {"index": 12, "verdict": "ok", "reason": ""},
+    {"index": 13, "verdict": "ok", "reason": ""},
+    {"index": 14, "verdict": "ok", "reason": ""},
+    {"index": 15, "verdict": "fix", "reason": "pages too wide: the video-disc factories are described only on p. 68; p. 65 states the general exit-order argument and does not mention the case",
+     "fixed": {
+       "pages": [{"vol": 3, "from": 68, "to": 68}]
+     }}
+  ],
+  "missed": []
+}

@@ -1,0 +1,33 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "fix", "reason": "Overstates the comparison with the richest man: the page says only that his brand-name film cameras may outnumber the richest man's, and separately that he owns seven fine fountain pens; pens are not compared with the richest man. The phone detail (bought seven years earlier for 300 yuan) can be given as printed.",
+     "fixed": {"phenomenon": "A rich person may not buy good milk for his children while a poor person may buy good milk to feed a dog. The author adds that he may own more brand-name film cameras than the world's richest man and has seven fine fountain pens, yet uses a mobile phone bought seven years earlier for 300 yuan. If you eat one more egg in the morning, someone somewhere eats one fewer."}},
+    {"index": 1, "verdict": "ok", "reason": "Grouping matches the page: the three studies are given in one run on pp. 19-20 as successive steps to the 1974 price-control theory. Place of the sharecropping study is indeed not given here."},
+    {"index": 2, "verdict": "fix", "reason": "The constraint is supplied: the single sentence on p. 20 says only that rank-defined rights and back-door dealing served to reduce rent dissipation; it does not say price was not the criterion. 'Pre-reform' is also the reader's gloss; the page says only the former system.",
+     "fixed": {"constraint": "not stated", "place_time": "China, the former system (昔日); no dates given"}},
+    {"index": 3, "verdict": "ok", "reason": ""},
+    {"index": 4, "verdict": "ok", "reason": ""},
+    {"index": 5, "verdict": "ok", "reason": ""},
+    {"index": 6, "verdict": "ok", "reason": ""},
+    {"index": 7, "verdict": "ok", "reason": ""},
+    {"index": 8, "verdict": "ok", "reason": ""},
+    {"index": 9, "verdict": "ok", "reason": ""},
+    {"index": 10, "verdict": "ok", "reason": "The narrow-market remark in the constraint is a general statement about price-making on the same page, not specific to auctions, but it is on the cited page. The deferral sentence runs a few characters onto p. 27."},
+    {"index": 11, "verdict": "ok", "reason": "Describes no test beyond what the page gives (box-office observation of sales by seat class); the method is correctly left as referred to another book."},
+    {"index": 12, "verdict": "fix", "reason": "Act attributed to the wrong party: the scarcity of good concert seats is given as the shared view of Chicago concert-goers; Alchian's non-profit explanation is stated for the Rose Bowl, and the page then adds that the Chicago concerts were often non-profit too and that his hypothesis was taken into textbooks.",
+     "fixed": {"phenomenon": "In the 1960s Chicago concert-goers agreed that good seats were hard to get, and Alchian noticed that the best seats at the yearly Rose Bowl game were hard to get because underpriced. Alchian explained the Rose Bowl case by non-profit operation; Chicago concerts were often non-profit as well, and his hypothesis was taken into textbooks."}},
+    {"index": 13, "verdict": "ok", "reason": ""},
+    {"index": 14, "verdict": "ok", "reason": ""},
+    {"index": 15, "verdict": "ok", "reason": ""},
+    {"index": 16, "verdict": "ok", "reason": ""},
+    {"index": 17, "verdict": "ok", "reason": "Every date, figure and cause checked on pp. 33-34 (1975 Tokyo tomato at five US dollars, Osaka plot, lending from the early 1980s, banks failing by 1986, fall of over eighty per cent, yen and the legislature). Nothing supplied from outside."},
+    {"index": 18, "verdict": "ok", "reason": "All details on pp. 34-35 and 38. Note the page's wording is that total borrowing rose by about three times in under ten years; 'roughly tripled' is one reading of that."},
+    {"index": 19, "verdict": "ok", "reason": ""},
+    {"index": 20, "verdict": "ok", "reason": ""},
+    {"index": 21, "verdict": "ok", "reason": ""},
+    {"index": 22, "verdict": "ok", "reason": "Grouping matches p. 36, which lists these episodes in one sentence (with the tulips, entered separately). The page only names the clivia episode; it gives no detail of it."},
+    {"index": 23, "verdict": "ok", "reason": "Grouping and each figure match p. 37 (over twenty years until the Second World War, nearly thirty years for Japan, negative rates in 2016 and the safes, eight years since 2008)."},
+    {"index": 24, "verdict": "ok", "reason": ""}
+  ],
+  "missed": []
+}

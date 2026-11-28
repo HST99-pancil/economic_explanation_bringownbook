@@ -1,0 +1,146 @@
+{
+  "entries": [
+    {
+      "index": 0,
+      "verdict": "fix",
+      "reason": "Constraint widens the claim: p. 30 says an experienced economist (not anyone) should have a better chance of making money than the man in the street when the change in constraints is read correctly and then holds. Everything else matches p. 30.",
+      "fixed": {
+        "constraint": "Making money requires experience, personality and luck in addition to economics; the author adds that, in principle, when the change in constraints is read correctly and the constraints then stay put, an experienced economist should have a better chance of making money than the man in the street."
+      }
+    },
+    {
+      "index": 1,
+      "verdict": "fix",
+      "reason": "'At the low point' is not on p. 31: he says he bet for his mother while the eminent economists were losing heavily, and then lost heavily too. The 19 per cent, thirty-year term, late 1970s and early 1980s, two hours and the doubling all match the page.",
+      "fixed": {
+        "phenomenon": "US thirty-year bonds yielded as much as 19 per cent a year while there were clear signs that expected inflation was falling. Several eminent economists had earlier bought long bonds and lost heavily despite reading the situation fairly well. While they were losing, the author bet for his mother and also lost badly; the broker could not reach him for more margin, the bonds recovered within two hours (long rates fell), and he sold a few months later having doubled the money."
+      }
+    },
+    {
+      "index": 2,
+      "verdict": "ok",
+      "reason": "Matches p. 32. The remark that 大耳窿 is the Hong Kong name comes from the list of rates on p. 30, which is only a mention and need not be cited."
+    },
+    {
+      "index": 3,
+      "verdict": "drop",
+      "reason": "Illustrates the definition of interest and of a numeraire in a barter world (p. 33, checked against the scan); it is not used to argue about any situation. The page also does not say whether the example is Fisher's or the author's, so the credit to 費雪 was unsupported."
+    },
+    {
+      "index": 4,
+      "verdict": "fix",
+      "reason": "p. 34 states the poor-country point in the author's own voice between Fisher's first and second reasons, with no attribution either way; source 'own' credits the author where the page is silent.",
+      "fixed": {
+        "source": "not stated (set inside the author's account of Fisher's impatience argument; the page credits neither Fisher nor the author)",
+        "uncertain": "The page does not say whether the application to poor countries is Fisher's or the author's; neither is credited."
+      }
+    },
+    {
+      "index": 5,
+      "verdict": "drop",
+      "reason": "The orchard on pp. 34-35 and 38 only unpacks Fisher's definitions of income, wealth and annuity income; no argument about a situation is made with it."
+    },
+    {
+      "index": 6,
+      "verdict": "ok",
+      "reason": "Dates and figures match pp. 36-37: 2008 crisis, two years on, article dated 24 August 2010, multiplier of 1.5 from supporters, below one and possibly below zero from Chicago, crowding out, housing wealth, rigid structure."
+    },
+    {
+      "index": 7,
+      "verdict": "drop",
+      "reason": "The ploughing-horse question on p. 39 illustrates the definition of capital asset against the textbook split of labour and assets; a classification point with no situation argued."
+    },
+    {
+      "index": 8,
+      "verdict": "ok",
+      "reason": "Matches pp. 39-40 (1984, contract workers replacing state employees, quoted from 《科學與文化》 chapter 4)."
+    },
+    {
+      "index": 9,
+      "verdict": "drop",
+      "reason": "The 1 million at 8 per cent example on pp. 40-41 only illustrates the definition of income as maximum possible consumption and of saving and investment; no situation is argued."
+    },
+    {
+      "index": 10,
+      "verdict": "ok",
+      "reason": "Kept: he uses the purchase to argue that one act is both consumption and investment, and says he will analyse it further in chapter 3. Content matches p. 41."
+    },
+    {
+      "index": 11,
+      "verdict": "ok",
+      "reason": "Kept: the figures (8 per cent, doubling in nine years, 1,000 saved, 4,000 added after eighteen years) are used to argue that consuming early is considerably dearer. Matches p. 41."
+    },
+    {
+      "index": 12,
+      "verdict": "fix",
+      "reason": "All sentence figures match pp. 41-42. The table was compared with the scan (p0293.png) and is legible, so the uncertain note can now give it.",
+      "fixed": {
+        "uncertain": "Table on p. 42 checked against the scan. Value in 2001 of 1.80 pounds from 1776 at compound interest: 2% gives 162 pounds (90 times); 4% gives 14,586 pounds (8,103 times); 6% gives 1,312,949 pounds (729,416 times); 8% gives 118,187,944 pounds (65,659,969 times)."
+      }
+    },
+    {
+      "index": 13,
+      "verdict": "fix",
+      "reason": "The scan (p0293.png, p0294.png) shows the year split across the page break is 2000: a Lin Fengmian bought in 1990 shows a loss by 2000 after compounding. The OCR text lost the three zeros. 'Chinese painters' is not on the page. Other years and names match.",
+      "fixed": {
+        "place_time": "Paintings by Lin Fengmian and Zhu Qizhan, 1980 to 2001; Van Gogh, Cézanne and Renoir, 1950 to 2010; Chinese old paintings, calligraphy and antiques, about 2000 to 2010",
+        "phenomenon": "A Lin Fengmian painting bought in 1990 showed a loss by 2000 once compound interest is counted, but one bought in 1997 and sold in 2001 gained. Zhu Qizhan paintings bought in 1980 and sold a decade or more later gained, bought in 1990 and sold eight years later lost, bought in 1998 and sold in 2001 gained. Van Gogh or Cézanne bought in 1950 beat compound interest by 2010; Renoir did not. Two friends of the author make a living trading in collectibles at markets and auctions after much research. Chinese old paintings and antiques earned very high returns from about 2000 to 2010.",
+        "uncertain": "The year 2000 for the 1990 Lin Fengmian purchase is read from the scan images of pp. 42-43; the OCR text drops it at the page break."
+      }
+    },
+    {
+      "index": 14,
+      "verdict": "fix",
+      "reason": "Kept as a case. pp. 43-46 credit Fisher with the idea of differing lifetime consumption patterns, the wealth criterion, the conclusion about the loan market and the rate of return over cost; they do not say whose the Li Bai and Qi Baishi likenesses or the singer, doctor and clerk example are (the latter is introduced with 'let us assume'). Source should not credit Fisher for the illustrations.",
+      "fixed": {
+        "source": "費雪 for the analysis and conclusions; the page does not say whose the Li Bai, Qi Baishi and singer, doctor and clerk illustrations are"
+      }
+    },
+    {
+      "index": 15,
+      "verdict": "ok",
+      "reason": "Matches p. 46: Taiwan undated ('many years ago'), the ease of the change linked by the author himself to growth and less common high interest, and Japan in the 1950s said only to be similar. Nothing supplied from outside."
+    },
+    {
+      "index": 16,
+      "verdict": "ok",
+      "reason": "Matches p. 46."
+    },
+    {
+      "index": 17,
+      "verdict": "ok",
+      "reason": "Matches pp. 46-47."
+    },
+    {
+      "index": 18,
+      "verdict": "ok",
+      "reason": "Matches pp. 47-48."
+    },
+    {
+      "index": 19,
+      "verdict": "fix",
+      "reason": "Gaffney did not reprint Faustmann: p. 48 says he found the lost solution and in 1957 put out a typed, cheaply duplicated book at a US agricultural and forestry station introducing it. In case (3) the planters who cannot pay the rent are those who mistime the harvest, not only late ones; p. 50 also says Faustmann's harvest is then not necessarily earlier than Fisher's. Other names, dates and the five cases match pp. 48-51.",
+      "fixed": {
+        "place_time": "Faustmann, German forester, 1849; Gaffney's 1957 book introducing Faustmann's solution; Hirshleifer's class, spring 1963; Samuelson 1976; Boulding's solution debated in the 1950s and 1960s",
+        "phenomenon": "Wine left in a cave and trees left to grow gain value, fast at first and then slowly. Fisher's solution: harvest when the tree's growth rate of return (internal rate of return) equals the interest rate, with a single planting. Faustmann's solution, with repeated rotation, harvests earlier and gives higher wealth; it was lost until Gaffney found it and in 1957 issued a typed, cheaply duplicated book introducing it from a US agricultural and forestry station, and Hirshleifer picked a discarded copy out of a bin at Chicago. In 1963 the author asked Hirshleifer why not simply add land rent, since rotation arises only because land is limited; rent was not brought in until Samuelson in 1976.",
+        "conclusion": "Which solution holds depends on constraints: unlimited land and no planting cost makes timber worthless and timing irrelevant; unlimited land with planting cost makes Fisher right; limited land without planting cost makes Faustmann right, and planters need not understand him because those who mistime the harvest could not pay the competitively set rent, though his harvest is then not necessarily earlier than Fisher's; limited land with planting cost makes Faustmann's harvest earlier than Fisher's; limited land, no planting cost and zero interest gives Boulding's maximum-average-return answer, so Boulding is right under those conditions. Economists forgot rent, planting cost or interest; the key point is that, with scarcity and other things equal, a higher interest rate means an earlier harvest."
+      }
+    },
+    {
+      "index": 20,
+      "verdict": "ok",
+      "reason": "Matches pp. 51-52: China, 1980s, high real interest rates, small vegetables, suckling-pig and puppy dishes; timber, wine and orchard qualifications as stated."
+    },
+    {
+      "index": 21,
+      "verdict": "drop",
+      "reason": "A theorem with a one-sentence illustration (pp. 52-53); the invest-everything-and-borrow line only restates the separation theorem and the transaction-cost remark is a qualification of it, not a situation argued."
+    },
+    {
+      "index": 22,
+      "verdict": "ok",
+      "reason": "Kept: the resort's choice of scale is used to argue that equating the rate of return to the interest rate is necessary but not sufficient. Matches pp. 52-53."
+    }
+  ],
+  "missed": []
+}

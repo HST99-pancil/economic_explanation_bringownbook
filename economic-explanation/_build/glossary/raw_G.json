@@ -1,0 +1,1361 @@
+[
+  {
+    "term": "國家理論",
+    "variants": [
+      "國政理論"
+    ],
+    "english": "theory of the state",
+    "english_printed": {
+      "vol": 5,
+      "page": 103
+    },
+    "gloss": "The question of what a state is and why states exist, as distinct from the study of state policy (國政). Rejecting Barzel's force-and-territory definition, he treats a historically recognised state as a firm combining income distribution, rights definition and a shared culture.",
+    "def_kind": "explained",
+    "cheung_def": [
+      {
+        "vol": 5,
+        "page": 103
+      },
+      {
+        "vol": 5,
+        "page": 104
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 5,
+        "page": 105
+      },
+      {
+        "vol": 1,
+        "page": 111
+      }
+    ],
+    "anchor": "國家理論",
+    "li": {
+      "term": "国家",
+      "anchor": "L26.S1.P07",
+      "def_kind": "explained",
+      "more": [
+        "L26.S1.P03",
+        "L26.S1.P08"
+      ]
+    },
+    "li_differs": "李俊慧 builds the state from a public-choice analogy (a housing estate writ large, with market, dictatorship and democracy as ways to decide), not from 張五常's three combined features and his 'recorded in history' test.",
+    "related": [
+      "收入分配",
+      "產權",
+      "利益團體",
+      "權利定律"
+    ],
+    "status": "ok",
+    "note": "English also printed at 卷一 p. 111. 國政理論 is the name he says is often confused with it (5:103), not a true synonym.",
+    "added": false
+  },
+  {
+    "term": "縣際競爭",
+    "variants": [
+      "地區競爭",
+      "縣際競爭制度"
+    ],
+    "english": "inter-county competition",
+    "english_printed": null,
+    "gloss": "Competition among China's counties for investors, in which counties hold land use and transfer rights and share land and VAT income with investors and higher levels. He argues it mattered because the competitors held rights over what they competed with, unlike ordinary regional competition.",
+    "def_kind": "explained",
+    "cheung_def": [
+      {
+        "vol": 5,
+        "page": 61
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 5,
+        "page": 60
+      },
+      {
+        "vol": 5,
+        "page": 62
+      },
+      {
+        "vol": 5,
+        "page": 64
+      }
+    ],
+    "anchor": "縣際競爭",
+    "li": null,
+    "li_differs": "",
+    "related": [
+      "層層分成",
+      "佃農分成",
+      "承包合約",
+      "租與稅"
+    ],
+    "status": "ok",
+    "note": "No one-line definition; 5:60-62 give the mechanism (county as landlord, layered sharing) and 5:61 the point that competitors without ownership rights do not matter much. 李俊慧 does not discuss it.",
+    "added": false
+  },
+  {
+    "term": "承包合約",
+    "variants": [
+      "承包責任制",
+      "承包制",
+      "包乾到戶",
+      "層層承包",
+      "工業承包"
+    ],
+    "english": "contract responsibility system",
+    "english_printed": null,
+    "gloss": "The contracting arrangements of China's reform (farm household contracts, 包乾到戶, layered industrial contracting) that separated use and income rights from state ownership. He reads the fixed farm levies as rent, treats such contracts as a substitute for private property, and judges industrial contracting a failure.",
+    "def_kind": "explained",
+    "cheung_def": [
+      {
+        "vol": 5,
+        "page": 57
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 5,
+        "page": 52
+      },
+      {
+        "vol": 5,
+        "page": 59
+      },
+      {
+        "vol": 2,
+        "page": 85
+      }
+    ],
+    "anchor": "承包合約",
+    "li": null,
+    "li_differs": "",
+    "related": [
+      "縣際競爭",
+      "使用權",
+      "私有產權",
+      "層層分成"
+    ],
+    "status": "ok",
+    "note": "The listed form 承包責任制 occurs only twice (5:57, 5:60) and is not defined; he usually writes 承包合約 or 承包制. 李俊慧 does not treat it.",
+    "added": false
+  },
+  {
+    "term": "佃農分成",
+    "variants": [
+      "分成租金",
+      "佃農合約"
+    ],
+    "english": "share tenancy",
+    "english_printed": null,
+    "gloss": "Share tenancy: landlord and tenant split the crop by agreed percentages. He derives plot size and share from competition, finding it as efficient as fixed rent or wages absent transaction costs; later he explains its choice by information costs.",
+    "def_kind": "explained",
+    "cheung_def": [
+      {
+        "vol": 5,
+        "page": 39
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 5,
+        "page": 38
+      },
+      {
+        "vol": 5,
+        "page": 36
+      },
+      {
+        "vol": 5,
+        "page": 45
+      },
+      {
+        "vol": 5,
+        "page": 64
+      }
+    ],
+    "anchor": "佃農分成",
+    "li": null,
+    "li_differs": "",
+    "related": [
+      "分成合約",
+      "合約選擇",
+      "訊息費用",
+      "縣際競爭"
+    ],
+    "status": "ok",
+    "note": "English appears only as the title The Theory of Share Tenancy in reference lists, not beside the term. 李俊慧 mentions the thesis only in a note at L08.S5.P04; his general treatment of share contracts is at L13.S4 (see 分成合約).",
+    "added": false
+  },
+  {
+    "term": "收入分配",
+    "variants": [
+      "財富分配",
+      "收入再分配"
+    ],
+    "english": "income distribution",
+    "english_printed": {
+      "vol": 1,
+      "page": 109
+    },
+    "gloss": "One of traditional economics' two branches (with resource use): how income and wealth are divided among owners of inputs, explained under market pricing by marginal productivity and Fisher's interest theory. He finds redistribution, driven by interest groups, the troublesome part.",
+    "def_kind": "explained",
+    "cheung_def": [
+      {
+        "vol": 1,
+        "page": 109
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 5,
+        "page": 77
+      },
+      {
+        "vol": 5,
+        "page": 78
+      },
+      {
+        "vol": 5,
+        "page": 81
+      }
+    ],
+    "anchor": "收入分配",
+    "li": {
+      "term": "收入分配",
+      "anchor": "L20.S1.P11",
+      "def_kind": "explained",
+      "more": [
+        "L06.S1.P02",
+        "L20.S1.P01"
+      ]
+    },
+    "li_differs": "",
+    "related": [
+      "國家理論",
+      "利益團體",
+      "邊際產量",
+      "權利定律"
+    ],
+    "status": "ok",
+    "note": "5:77-81 restates the theory more fully and adds how transaction costs and inflation widen the rich-poor gap.",
+    "added": false
+  },
+  {
+    "term": "貨幣",
+    "variants": [
+      "金錢"
+    ],
+    "english": "money",
+    "english_printed": null,
+    "gloss": "Something that exists to cut the cost of market exchange and help trade, so its essential quality is stable value. He insists prices be thought of as relative prices among goods, and argues money should not also be used to steer the economy.",
+    "def_kind": "explained",
+    "cheung_def": [
+      {
+        "vol": 5,
+        "page": 147
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 3,
+        "page": 17
+      },
+      {
+        "vol": 5,
+        "page": 154
+      },
+      {
+        "vol": 2,
+        "page": 33
+      }
+    ],
+    "anchor": "貨幣的存在",
+    "li": {
+      "term": "货币",
+      "anchor": "L19.S1.P05",
+      "def_kind": "defined",
+      "more": [
+        "L19.S1.P04"
+      ]
+    },
+    "li_differs": "李俊慧 gives the textbook three functions (medium of exchange, store of value, measure of value); 張五常 rests only on lowering transaction costs and helping trade.",
+    "related": [
+      "錨",
+      "無錨貨幣",
+      "交易費用",
+      "交換量度單位"
+    ],
+    "status": "ok",
+    "note": "5:145 carries a one-line summary of the same point but the page has no printed number and is flagged; cite 5:147.",
+    "added": false
+  },
+  {
+    "term": "錨",
+    "variants": [
+      "貨幣之錨",
+      "下錨",
+      "守錨"
+    ],
+    "english": "anchor (of a currency)",
+    "english_printed": null,
+    "gloss": "The fixed reference to which a currency's value is tied and which the issuer defends: a metal, a pegged foreign currency, or his proposed tradable commodity-basket index. A currency whose issuer uses monetary policy to steer the economy has no fixed anchor.",
+    "def_kind": "explained",
+    "cheung_def": [
+      {
+        "vol": 5,
+        "page": 166
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 5,
+        "page": 160
+      },
+      {
+        "vol": 5,
+        "page": 165
+      },
+      {
+        "vol": 5,
+        "page": 167
+      }
+    ],
+    "anchor": "貨幣之錨",
+    "li": {
+      "term": "锚",
+      "anchor": "L19.S13.P03",
+      "def_kind": "explained",
+      "more": [
+        "L19.S13.P15",
+        "L19.S13.P16"
+      ]
+    },
+    "li_differs": "李俊慧 adds his own contrast that Hong Kong's system pegs the quantity of the anchor while Zhu Rongji's method pegs its price; this framing is his, not 張五常's.",
+    "related": [
+      "無錨貨幣",
+      "一籃子物品",
+      "金屬本位制",
+      "鈔票局"
+    ],
+    "status": "ok",
+    "note": "Never defined in one sentence; the meaning comes from the four monetary systems (5:154-160) and his basket proposal (5:165-168).",
+    "added": false
+  },
+  {
+    "term": "無錨貨幣",
+    "variants": [
+      "無錨貨幣制"
+    ],
+    "english": "fiat money",
+    "english_printed": {
+      "vol": 5,
+      "page": 160
+    },
+    "gloss": "Fiat money, which he defines by function: any currency whose issuer uses monetary policy (interest rates, money quantity) to steer the economy lacks a fixed anchor. He blames such systems for the US troubles of the 1970s and 2008.",
+    "def_kind": "defined",
+    "cheung_def": [
+      {
+        "vol": 5,
+        "page": 160
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 5,
+        "page": 161
+      },
+      {
+        "vol": 5,
+        "page": 164
+      }
+    ],
+    "anchor": "無錨貨幣",
+    "li": {
+      "term": "法币（fiat money）",
+      "anchor": "L19.S6.P09",
+      "def_kind": "explained",
+      "more": [
+        "L19.S14.P21"
+      ]
+    },
+    "li_differs": "李俊慧 uses fiat money in the textbook sense of paper money not fully backed by gold; 張五常's criterion is whether monetary policy is used to manage the economy.",
+    "related": [
+      "錨",
+      "調控銀根",
+      "通脹",
+      "貨幣量理論"
+    ],
+    "status": "ok",
+    "note": "",
+    "added": false
+  },
+  {
+    "term": "幣量理論",
+    "variants": [
+      "貨幣量理論"
+    ],
+    "english": "quantity theory of money",
+    "english_printed": {
+      "vol": 5,
+      "page": 163
+    },
+    "gloss": "The quantity theory of money, which starts from the identity MV≡PQ, a tautology, and became a testable theory once velocity was shown roughly stable under given conditions. He says its forecasts now often fail because money can no longer be measured reliably.",
+    "def_kind": "explained",
+    "cheung_def": [
+      {
+        "vol": 1,
+        "page": 54
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 5,
+        "page": 163
+      }
+    ],
+    "anchor": "幣量理論",
+    "li": {
+      "term": "货币数量论",
+      "anchor": "L19.S8.P03",
+      "def_kind": "explained",
+      "more": [
+        "L19.S8.P04"
+      ]
+    },
+    "li_differs": "",
+    "related": [
+      "套套邏輯",
+      "通脹",
+      "無錨貨幣",
+      "貨幣"
+    ],
+    "status": "ok",
+    "note": "He never writes 貨幣量理論; English printed as Quantity Theory at 5:163.",
+    "added": false
+  },
+  {
+    "term": "通脹",
+    "variants": [
+      "通貨膨脹",
+      "通縮"
+    ],
+    "english": "inflation",
+    "english_printed": null,
+    "gloss": "A fall in money's value against real goods, i.e. a change in their relative price, tied to market expectation of devaluation. He separates a deliberate rise in prices from inflation proper, which has a persistent, near-habitual rate, and calls inflation an indirect tax.",
+    "def_kind": "defined",
+    "cheung_def": [
+      {
+        "vol": 2,
+        "page": 31
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 3,
+        "page": 17
+      },
+      {
+        "vol": 5,
+        "page": 167
+      },
+      {
+        "vol": 5,
+        "page": 81
+      }
+    ],
+    "anchor": "通脹",
+    "li": {
+      "term": "通货膨胀",
+      "anchor": "L19.S3.P03",
+      "def_kind": "defined",
+      "more": [
+        "L19.S3.P04"
+      ]
+    },
+    "li_differs": "李俊慧 defines inflation by its cause (money growing faster than goods, raising the price level); 張五常 defines it as a money-goods relative price change tied to expectations.",
+    "related": [
+      "通脹預期",
+      "貨幣量理論",
+      "利率",
+      "貨幣"
+    ],
+    "status": "ok",
+    "note": "The persistent-rate point is at 5:167-168; the indirect-tax remark at 5:81 and 5:164.",
+    "added": false
+  },
+  {
+    "term": "通脹預期",
+    "variants": [
+      "預期通脹"
+    ],
+    "english": "inflationary expectation",
+    "english_printed": {
+      "vol": 2,
+      "page": 31
+    },
+    "gloss": "The market's expectation that money will lose value, which pushes interest rates up and long rates above short ones. He stresses that the expectation cannot be observed, so the real interest rate (money rate minus expected inflation) cannot be pinned down.",
+    "def_kind": "defined",
+    "cheung_def": [
+      {
+        "vol": 2,
+        "page": 31
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 5,
+        "page": 162
+      }
+    ],
+    "anchor": "通脹預期",
+    "li": {
+      "term": "通胀预期",
+      "anchor": "L18.S2.P02",
+      "def_kind": "explained",
+      "more": []
+    },
+    "li_differs": "",
+    "related": [
+      "通脹",
+      "利率",
+      "利息",
+      "可以觀察"
+    ],
+    "status": "ok",
+    "note": "",
+    "added": false
+  },
+  {
+    "term": "匯率",
+    "variants": [
+      "固定匯率",
+      "聯繫匯率"
+    ],
+    "english": "exchange rate",
+    "english_printed": null,
+    "gloss": "The price of one currency in another. He treats it as an outcome of the monetary system (currency board, peg with exchange controls, or float under his basket anchor) and notes a strong currency is easier to weaken than a weak one to strengthen.",
+    "def_kind": "explained",
+    "cheung_def": [
+      {
+        "vol": 5,
+        "page": 157
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 2,
+        "page": 79
+      },
+      {
+        "vol": 5,
+        "page": 158
+      },
+      {
+        "vol": 5,
+        "page": 168
+      }
+    ],
+    "anchor": "匯率",
+    "li": {
+      "term": "汇率",
+      "anchor": "L19.S11.P09",
+      "def_kind": "explained",
+      "more": [
+        "L19.S3.P04",
+        "L19.S13.P11"
+      ]
+    },
+    "li_differs": "",
+    "related": [
+      "鈔票局",
+      "購買力平價",
+      "錨",
+      "通脹"
+    ],
+    "status": "ok",
+    "note": "No definition given; the gloss summarises how he uses it across 5.3.3-5.3.4 and 2:79.",
+    "added": false
+  },
+  {
+    "term": "購買力平價說",
+    "variants": [
+      "購買力平價"
+    ],
+    "english": "purchasing power parity theory",
+    "english_printed": {
+      "vol": 2,
+      "page": 80
+    },
+    "gloss": "The claim that the same money buys the same amount in every country. Following Alchian he calls it a tautology: any price gap just reflects different constraints, so it is not a theory and cannot explain anything.",
+    "def_kind": "defined",
+    "cheung_def": [
+      {
+        "vol": 2,
+        "page": 80
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 2,
+        "page": 122
+      }
+    ],
+    "anchor": "購買力平價說",
+    "li": null,
+    "li_differs": "",
+    "related": [
+      "套套邏輯",
+      "匯率",
+      "局限條件"
+    ],
+    "status": "ok",
+    "note": "Printed as Purchasing Power Parity Theory (2:80) and purchasing power parity (2:122).",
+    "added": false
+  },
+  {
+    "term": "葛氏定律",
+    "variants": [
+      "劣幣驅逐良幣"
+    ],
+    "english": "Gresham's law",
+    "english_printed": {
+      "vol": 3,
+      "page": 253
+    },
+    "gloss": "Gresham's law, that bad money drives out good. He calls it false: a fixed official ratio is not enough, since traders adjust prices by the coin offered, and with information costs good money drives out bad. He reads Akerlof's lemons market as its new version.",
+    "def_kind": "explained",
+    "cheung_def": [
+      {
+        "vol": 3,
+        "page": 253
+      },
+      {
+        "vol": 3,
+        "page": 254
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 3,
+        "page": 255
+      }
+    ],
+    "anchor": "葛氏定律",
+    "li": null,
+    "li_differs": "",
+    "related": [
+      "訊息費用",
+      "訊息不對稱",
+      "貨幣"
+    ],
+    "status": "ok",
+    "note": "",
+    "added": false
+  },
+  {
+    "term": "宏觀經濟學",
+    "variants": [
+      "宏觀",
+      "宏觀分析"
+    ],
+    "english": "macroeconomics",
+    "english_printed": {
+      "vol": 2,
+      "page": 71
+    },
+    "gloss": "The Keynes-derived field on national income, unemployment, money and cycles. He denies it is a separate discipline: all analysis starts from individuals, and once transaction costs are made explicit the micro/macro split vanishes, leaving only a grouping of phenomena.",
+    "def_kind": "explained",
+    "cheung_def": [
+      {
+        "vol": 1,
+        "page": 85
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 2,
+        "page": 57
+      },
+      {
+        "vol": 2,
+        "page": 71
+      },
+      {
+        "vol": 1,
+        "page": 231
+      }
+    ],
+    "anchor": "宏觀經濟學",
+    "li": {
+      "term": "宏观经济学",
+      "anchor": "L06.S3.P05",
+      "def_kind": "explained",
+      "more": [
+        "L06.S0.P01",
+        "L06.S3.P02"
+      ]
+    },
+    "li_differs": "李俊慧 accepts the Chicago/UCLA relabelling as monetary theory versus price theory, a real division by whether money matters; 張五常 rejects any division.",
+    "related": [
+      "微觀經濟學",
+      "乘數效應",
+      "注入",
+      "交易費用"
+    ],
+    "status": "ok",
+    "note": "2:57 says what the field covers more fully than 1:85.",
+    "added": false
+  },
+  {
+    "term": "微觀經濟學",
+    "variants": [
+      "微觀"
+    ],
+    "english": "microeconomics",
+    "english_printed": null,
+    "gloss": "For him simply price theory: the analysis of resource use and income distribution through markets. He says traditional micro tacitly assumes zero transaction costs, and with those costs made explicit there is no separate micro and macro.",
+    "def_kind": "explained",
+    "cheung_def": [
+      {
+        "vol": 2,
+        "page": 57
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 2,
+        "page": 71
+      },
+      {
+        "vol": 1,
+        "page": 85
+      }
+    ],
+    "anchor": "微觀",
+    "li": {
+      "term": "微观经济学",
+      "anchor": "L06.S3.P04",
+      "def_kind": "explained",
+      "more": [
+        "L06.S3.P02",
+        "L06.S1.P02"
+      ]
+    },
+    "li_differs": "李俊慧 presents micro as price theory with money held neutral, a field kept distinct from monetary theory; 張五常 wants no such division.",
+    "related": [
+      "宏觀經濟學",
+      "收入分配",
+      "交易費用"
+    ],
+    "status": "ok",
+    "note": "He mostly writes 微觀; the full form 微觀經濟學 is rare.",
+    "added": false
+  },
+  {
+    "term": "乘數效應",
+    "variants": [
+      "乘數"
+    ],
+    "english": "multiplier effect",
+    "english_printed": null,
+    "gloss": "The Keynesian claim that added government spending raises national income by a multiple. He dismisses it, following Fisher and Friedman, because such spending adds only transitory income and saving and investment are the same thing; he cites the post-2008 US stimulus as a test.",
+    "def_kind": "explained",
+    "cheung_def": [
+      {
+        "vol": 2,
+        "page": 36
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 5,
+        "page": 149
+      }
+    ],
+    "anchor": "乘數效應",
+    "li": {
+      "term": "乘数理论",
+      "anchor": "L21.S3.P01",
+      "def_kind": "explained",
+      "more": [
+        "L21.S3.P03",
+        "L19.S9.P09"
+      ]
+    },
+    "li_differs": "李俊慧 refutes it through the broken-window argument and also treats the money multiplier (L19.S9); 張五常 relies on transitory income and saving-equals-investment.",
+    "related": [
+      "注入",
+      "永久收入",
+      "儲蓄",
+      "宏觀經濟學"
+    ],
+    "status": "ok",
+    "note": "He always writes 乘數效應.",
+    "added": false
+  },
+  {
+    "term": "注入",
+    "variants": [
+      "漏失",
+      "漏出"
+    ],
+    "english": "injection",
+    "english_printed": {
+      "vol": 2,
+      "page": 58
+    },
+    "gloss": "Keynesian label for investment as an addition to spending that lifts activity, paired with saving as a leakage. He rejects the pair, holding with Fisher that saving and investment are one thing seen from different points in time.",
+    "def_kind": "explained",
+    "cheung_def": [
+      {
+        "vol": 2,
+        "page": 58
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 2,
+        "page": 59
+      },
+      {
+        "vol": 1,
+        "page": 231
+      }
+    ],
+    "anchor": "注入",
+    "li": null,
+    "li_differs": "",
+    "related": [
+      "儲蓄",
+      "投資",
+      "乘數效應",
+      "宏觀經濟學"
+    ],
+    "status": "ok",
+    "note": "Leakage printed as leakage on the same page. 李俊慧 makes the same saving-equals-investment critique at L21.S2.P06-P07 without the injection/leakage terms, and uses 漏出 only for money leaking from banks.",
+    "added": false
+  },
+  {
+    "term": "調控銀根",
+    "variants": [
+      "銀根",
+      "收緊銀根"
+    ],
+    "english": "controlling the monetary base",
+    "english_printed": {
+      "vol": 5,
+      "page": 164
+    },
+    "gloss": "Controlling the monetary base, the approach Meltzer advocated and Western central banks used before Greenspan switched to interest-rate targeting. He mentions it only as one form of monetary policy forced on issuers of unanchored money.",
+    "def_kind": "explained",
+    "cheung_def": [
+      {
+        "vol": 5,
+        "page": 164
+      }
+    ],
+    "cheung_more": [],
+    "anchor": "調控銀根",
+    "li": {
+      "term": "基础货币",
+      "anchor": "L19.S9.P05",
+      "def_kind": "defined",
+      "more": [
+        "L19.S13.P02"
+      ]
+    },
+    "li_differs": "",
+    "related": [
+      "無錨貨幣",
+      "貨幣量理論",
+      "錨"
+    ],
+    "status": "ok",
+    "note": "Single passing mention; the printed English base money glosses 銀根 itself. He gives no definition.",
+    "added": false
+  },
+  {
+    "term": "金屬本位制",
+    "variants": [
+      "貨幣本位",
+      "本位制",
+      "金屬本位"
+    ],
+    "english": "metallic standard",
+    "english_printed": null,
+    "gloss": "A monetary standard in which money is gold, silver or copper, valued at the metal's market price plus minting cost. Its flaws are that metal price swings move all prices and metal shortages cause depression; it also leaves no room for monetary policy.",
+    "def_kind": "defined",
+    "cheung_def": [
+      {
+        "vol": 5,
+        "page": 154
+      },
+      {
+        "vol": 5,
+        "page": 155
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 5,
+        "page": 156
+      },
+      {
+        "vol": 5,
+        "page": 165
+      }
+    ],
+    "anchor": "金屬本位制",
+    "li": {
+      "term": "本位货币",
+      "anchor": "L19.S6.P04",
+      "def_kind": "explained",
+      "more": [
+        "L19.S6.P10",
+        "L19.S13.P08"
+      ]
+    },
+    "li_differs": "",
+    "related": [
+      "錨",
+      "一籃子物品",
+      "鈔票局",
+      "貨幣"
+    ],
+    "status": "ok",
+    "note": "The listed form 貨幣本位 occurs once (5:147). 李俊慧's split between 真金本位 and 偽金本位 is his own.",
+    "added": false
+  },
+  {
+    "term": "一籃子物品",
+    "variants": [
+      "一籃子物價指數",
+      "物價指數為錨"
+    ],
+    "english": "basket of commodities",
+    "english_printed": null,
+    "gloss": "His proposed anchor: a fixed-quantity basket of about thirty commodities traded on futures or wholesale markets. The central bank holds no stock but uses money and reserves to keep the basket's price index on target, letting exchange and interest rates float.",
+    "def_kind": "defined",
+    "cheung_def": [
+      {
+        "vol": 5,
+        "page": 166
+      },
+      {
+        "vol": 5,
+        "page": 167
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 5,
+        "page": 165
+      },
+      {
+        "vol": 5,
+        "page": 168
+      }
+    ],
+    "anchor": "一籃子物品",
+    "li": {
+      "term": "一篮子物品",
+      "anchor": "L19.S14.P01",
+      "def_kind": "explained",
+      "more": [
+        "L19.S14.P08",
+        "L19.S14.P18"
+      ]
+    },
+    "li_differs": "",
+    "related": [
+      "錨",
+      "無錨貨幣",
+      "金屬本位制"
+    ],
+    "status": "ok",
+    "note": "He stresses the index must be one people could actually buy at, unlike a CPI (5:167-168).",
+    "added": false
+  },
+  {
+    "term": "交換量度單位",
+    "variants": [
+      "量度單位"
+    ],
+    "english": "numeraire",
+    "english_printed": {
+      "vol": 2,
+      "page": 33
+    },
+    "gloss": "A common unit, built from relative prices, for valuing goods against one another. In Fisher's moneyless interest theory it stands in for money, showing that interest needs a market and relative prices but not money.",
+    "def_kind": "explained",
+    "cheung_def": [
+      {
+        "vol": 2,
+        "page": 33
+      }
+    ],
+    "cheung_more": [],
+    "anchor": "交換量度單位",
+    "li": {
+      "term": "价值尺度",
+      "anchor": "L19.S1.P05",
+      "def_kind": "explained",
+      "more": []
+    },
+    "li_differs": "李俊慧 treats measure of value as a function of money; 張五常 uses the numeraire precisely to show a unit of account need not be money.",
+    "related": [
+      "相對價格",
+      "利息",
+      "貨幣"
+    ],
+    "status": "ok",
+    "note": "Page 2:33 is flagged for scan check, but the passage reads cleanly.",
+    "added": false
+  },
+  {
+    "term": "商業周期",
+    "variants": [
+      "經濟周期",
+      "商業週期"
+    ],
+    "english": "business cycle",
+    "english_printed": {
+      "vol": 5,
+      "page": 150
+    },
+    "gloss": "Supposed regular, patterned ups and downs of the whole economy. He denies such cycles exist (except perhaps in farm economies): fluctuations are real and often needed as price signals, markets occasionally lurch, and the worst slumps come from government controls.",
+    "def_kind": "defined",
+    "cheung_def": [
+      {
+        "vol": 5,
+        "page": 150
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 5,
+        "page": 153
+      }
+    ],
+    "anchor": "商業周期",
+    "li": {
+      "term": "商业周期",
+      "anchor": "L19.S5.P06",
+      "def_kind": "explained",
+      "more": [
+        "L22.S1.P02"
+      ]
+    },
+    "li_differs": "李俊慧 attributes fluctuations wholly to policy error and says that without it there would be no cycle; 張五常 allows occasional herd-driven market swings.",
+    "related": [
+      "宏觀經濟學",
+      "價格管制",
+      "無錨貨幣"
+    ],
+    "status": "ok",
+    "note": "He prints 周期, not 週期.",
+    "added": false
+  },
+  {
+    "term": "新制度經濟學",
+    "variants": [],
+    "english": "new institutional economics",
+    "english_printed": {
+      "vol": 1,
+      "page": 110
+    },
+    "gloss": "The property-rights and transaction-cost economics begun in the 1960s by Alchian, Coase, Demsetz and himself, extending price theory to contracts and institutions. He praises its early aims but says later work was spoiled by unobservable terms and game theory.",
+    "def_kind": "explained",
+    "cheung_def": [
+      {
+        "vol": 1,
+        "page": 110
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 4,
+        "page": 25
+      },
+      {
+        "vol": 4,
+        "page": 26
+      },
+      {
+        "vol": 2,
+        "page": 71
+      }
+    ],
+    "anchor": "新制度經濟學",
+    "li": {
+      "term": "新制度经济学",
+      "anchor": "L23.S0.P03",
+      "def_kind": "explained",
+      "more": [
+        "L23.S0.P01",
+        "L23.S1.P01"
+      ]
+    },
+    "li_differs": "",
+    "related": [
+      "交易費用",
+      "制度費用",
+      "產權",
+      "合約"
+    ],
+    "status": "ok",
+    "note": "4:25 also prints neoinstitutional economics and credits the name to Williamson.",
+    "added": false
+  },
+  {
+    "term": "尋租",
+    "variants": [],
+    "english": "rent seeking",
+    "english_printed": null,
+    "gloss": "Not his term. He instead describes organized groups competing to grab existing rent or create new rent (e.g. limiting licences), and counts the costs of that contest as rent dissipation.",
+    "def_kind": "explained",
+    "cheung_def": [],
+    "cheung_more": [
+      {
+        "vol": 4,
+        "page": 103
+      }
+    ],
+    "anchor": "",
+    "li": {
+      "term": "寻租",
+      "anchor": "L16.S3.P04",
+      "def_kind": "defined",
+      "more": [
+        "L26.S6.P07"
+      ]
+    },
+    "li_differs": "李俊慧 uses the standard term for bribing officials to obtain administratively created monopoly rent; 張五常 never uses it.",
+    "related": [
+      "利益團體",
+      "租值消散",
+      "壟斷租值"
+    ],
+    "status": "absent",
+    "note": "No hit for 尋租 or rent seeking in 經濟解釋. His nearest discussion is interest groups seeking or eroding rent (4:103).",
+    "added": false
+  },
+  {
+    "term": "利益團體",
+    "variants": [],
+    "english": "interest group",
+    "english_printed": null,
+    "gloss": "An organized group that tries to capture others' rent or create rent for itself. He sees such groups as the main difficulty in explaining institutions, because their contests raise transaction costs and dissipate rent; voting on rights invites them.",
+    "def_kind": "explained",
+    "cheung_def": [
+      {
+        "vol": 4,
+        "page": 102
+      },
+      {
+        "vol": 4,
+        "page": 103
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 4,
+        "page": 60
+      },
+      {
+        "vol": 5,
+        "page": 92
+      },
+      {
+        "vol": 2,
+        "page": 70
+      }
+    ],
+    "anchor": "利益團體",
+    "li": {
+      "term": "利益团体",
+      "anchor": "L26.S5.P07",
+      "def_kind": "defined",
+      "more": [
+        "L26.S5.P10"
+      ]
+    },
+    "li_differs": "李俊慧 derives interest groups from majority voting; 張五常 roots them mainly in rent at stake in non-private resources and income redistribution, with voting as one trigger.",
+    "related": [
+      "租值消散",
+      "尋租",
+      "收入分配",
+      "國家理論"
+    ],
+    "status": "ok",
+    "note": "",
+    "added": false
+  },
+  {
+    "term": "鈔票局",
+    "variants": [
+      "鈔票局調控制",
+      "聯繫匯率制"
+    ],
+    "english": "currency board",
+    "english_printed": {
+      "vol": 5,
+      "page": 156
+    },
+    "gloss": "A currency board: local money is pegged to a foreign currency at a fixed rate and its quantity adjusts automatically as people swap notes at the bank. It works best without a central bank, allows free capital flows and rules out monetary policy.",
+    "def_kind": "explained",
+    "cheung_def": [
+      {
+        "vol": 5,
+        "page": 157
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 5,
+        "page": 156
+      },
+      {
+        "vol": 5,
+        "page": 158
+      }
+    ],
+    "anchor": "鈔票局",
+    "li": {
+      "term": "联系汇率制",
+      "anchor": "L19.S13.P11",
+      "def_kind": "explained",
+      "more": [
+        "L19.S13.P15"
+      ]
+    },
+    "li_differs": "",
+    "related": [
+      "匯率",
+      "錨",
+      "金屬本位制"
+    ],
+    "status": "ok",
+    "note": "Hong Kong's linked exchange rate; he says the right name is currency board (5:156).",
+    "added": true
+  },
+  {
+    "term": "權利定律",
+    "variants": [],
+    "english": "law of rights",
+    "english_printed": null,
+    "gloss": "His law that, since people's endowments and luck differ, rights cannot all be equal: equalizing property rights increases inequality in personal (positional) rights, and the reverse. Which mix is better is a value judgment.",
+    "def_kind": "defined",
+    "cheung_def": [
+      {
+        "vol": 5,
+        "page": 86
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 5,
+        "page": 85
+      },
+      {
+        "vol": 5,
+        "page": 87
+      }
+    ],
+    "anchor": "權利定律",
+    "li": null,
+    "li_differs": "",
+    "related": [
+      "等級排列",
+      "產權",
+      "收入分配",
+      "國家理論"
+    ],
+    "status": "ok",
+    "note": "Rests on his split between 產權 and 人權 (5:85) and between market and non-market 等級排列 (5:86).",
+    "added": true
+  },
+  {
+    "term": "層層分成",
+    "variants": [],
+    "english": "layered sharing",
+    "english_printed": null,
+    "gloss": "In China's county system, income from land and value-added tax is split by contract among investor, county and higher governments, each level with its own share rate; this gives counties landlord-like rights.",
+    "def_kind": "defined",
+    "cheung_def": [
+      {
+        "vol": 5,
+        "page": 60
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 5,
+        "page": 62
+      },
+      {
+        "vol": 5,
+        "page": 63
+      }
+    ],
+    "anchor": "層層分成",
+    "li": null,
+    "li_differs": "",
+    "related": [
+      "縣際競爭",
+      "佃農分成",
+      "承包合約"
+    ],
+    "status": "ok",
+    "note": "",
+    "added": true
+  },
+  {
+    "term": "租與稅",
+    "variants": [
+      "租與稅的分別"
+    ],
+    "english": "rent versus tax",
+    "english_printed": null,
+    "gloss": "Rent is paid for specified assets, users may decline to rent, and it is owed whether or not they profit; a tax has none of these features. Rent defines income rights more clearly, so less rent dissipation; he classes China's VAT as rent.",
+    "def_kind": "defined",
+    "cheung_def": [
+      {
+        "vol": 4,
+        "page": 116
+      }
+    ],
+    "cheung_more": [
+      {
+        "vol": 5,
+        "page": 63
+      },
+      {
+        "vol": 5,
+        "page": 149
+      }
+    ],
+    "anchor": "租與稅",
+    "li": {
+      "term": "租与税",
+      "anchor": "L23.S1.P11",
+      "def_kind": "explained",
+      "more": [
+        "L23.S1.P12",
+        "L23.S1.P13"
+      ]
+    },
+    "li_differs": "李俊慧 frames tax as a possible price for public services and contrasts per-unit with ad valorem taxes; he does not use 張五常's three criteria.",
+    "related": [
+      "租值",
+      "租值消散",
+      "收入權利",
+      "縣際競爭"
+    ],
+    "status": "ok",
+    "note": "First defined in 卷四 4.4.2, which is group C's chapter; restated with the same three points in group G's chapter at 5:63.",
+    "added": true
+  }
+]

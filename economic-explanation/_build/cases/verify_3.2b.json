@@ -1,0 +1,27 @@
+{
+  "entries": [
+    {"index": 16, "verdict": "ok", "reason": ""},
+    {"index": 17, "verdict": "ok", "reason": ""},
+    {"index": 18, "verdict": "ok", "reason": ""},
+    {"index": 19, "verdict": "ok", "reason": ""},
+    {"index": 20, "verdict": "fix", "reason": "Conclusion says the number of firms is hard to pin down and the number effect is doubtful; the page says firms can be counted by financial liability, and that what is uncertain is whether their number rises when demand rises. He does not call the number effect doubtful in so many words. Phenomenon also overstates: the page says that, apart from very small or special-product factories, passing on no work at all is rare in China.",
+     "fixed": {
+       "phenomenon": "A factory that takes an order often passes part or all of it to other factories while staying responsible to the buyer, and with idle space, machines or staff it gladly takes others' work. Apart from very small factories or those with very special products, it is rare in China for a factory to pass on nothing. The practice needs competitors clustered in one area, such as knives in Yangjiang and lighters in Wenzhou (he reckons over a hundred such examples). In Hong Kong forming limited companies is cheap and some people own dozens.",
+       "conclusion": "Counted by financial liability, firms can be numbered, but when demand for a product rises it is not easy to say whether the number of firms rises, although resources in the industry certainly do; he sets this against the traditional long-run 'number effect' (數目效應). Mutual subcontracting lowers the idle rate of factors, dampens the rise of marginal cost, raises the industry's supply elasticity and its total overhead rent; competition and cooperation need not conflict, and this is one reason China dominates the making of everyday goods."
+     }},
+    {"index": 21, "verdict": "ok", "reason": ""},
+    {"index": 22, "verdict": "ok", "reason": "'not stated' is right: he tells the anecdote straight after the remark on falling digital prices and draws nothing further from it."},
+    {"index": 23, "verdict": "ok", "reason": ""},
+    {"index": 24, "verdict": "ok", "reason": ""},
+    {"index": 25, "verdict": "ok", "reason": ""},
+    {"index": 26, "verdict": "fix", "reason": "Pages too narrow: the constraint lists four conditions, but only the first is on p. 80; the second is on p. 81, the third on pp. 81-82 and the fourth on p. 82. Everything else checks. Page 84 is body text (end of the hedging discussion and the chapter's closing remarks on futures), so citing it is right.",
+     "fixed": {"pages": [{"vol": 3, "from": 78, "to": 82}, {"vol": 3, "from": 84, "to": 84}]}},
+    {"index": 27, "verdict": "ok", "reason": "The page names no economist; 'unnamed' is right."},
+    {"index": 28, "verdict": "ok", "reason": "Country, decade, suspicion of a false crop-failure report and the scandal are all as printed; nothing added."},
+    {"index": 29, "verdict": "ok", "reason": "Decade, the oil company and both reasons are as printed. 'Little storage' is a fair reading of oil going from the ground to the refinery generally without pause."},
+    {"index": 30, "verdict": "ok", "reason": "1930s, spring laying, ten million cases at the peak, about 200,000 cases by the late 1960s: all as printed."},
+    {"index": 31, "verdict": "ok", "reason": "The page gives the 1970s and two rich American brothers and does not name them; the entry adds no name or year."},
+    {"index": 32, "verdict": "ok", "reason": "Page 84 holds the rice substitute-hedge passage as body text."}
+  ],
+  "missed": []
+}

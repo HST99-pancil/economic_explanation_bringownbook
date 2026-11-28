@@ -1,0 +1,106 @@
+[
+ {
+  "chapter": "1.6",
+  "name_zh": "龍蝦與蔬菜反例",
+  "audit_id": "1.6-11",
+  "verdict": "minor",
+  "fixed": {
+   "conclusion": "He holds that the two counter-examples do not stand, because lobster and vegetables are goods judged by freshness. On p. 182 he notes their indifference-curve (等優曲線) argument looked tight with no error to be seen on its face; on p. 183 he nonetheless judges their analysis wrong, because it treated apples as a single-quality good and measured the wrong quantity on the axes.",
+   "pages": [
+    {
+     "vol": 1,
+     "from": 182,
+     "to": 183
+    }
+   ]
+  }
+ },
+ {
+  "chapter": "1.8",
+  "name_zh": "蘋果：私用品的需求",
+  "audit_id": "1.8-01",
+  "verdict": "minor",
+  "fixed": {
+   "problem_types": [
+    "public-goods",
+    "government-regulation"
+   ]
+  }
+ },
+ {
+  "chapter": "2.5",
+  "name_zh": "太平洋荒島加油站",
+  "audit_id": "2.5-14",
+  "verdict": "substantive",
+  "drop": true,
+  "reason": "The barren Pacific island is a made-up example Stigler put to him in 1968 (vol. 2 p. 131), not a real island or episode. It is used only to show that rent can also be seen as a cost, which is a point about how two concepts are defined. Like the hypothetical TV monopoly just before it (pp. 130-131), "
+ },
+ {
+  "chapter": "2.6",
+  "name_zh": "一平方公尺種出全世界的米糧",
+  "audit_id": "2.6-02",
+  "verdict": "substantive",
+  "drop": true,
+  "reason": "On vol. 2 p. 147 the one-square-metre rice field is a counterfactual thought experiment. He offers it to show that the law of diminishing marginal productivity (邊際產量下降定律) has never been refuted. It has no place, no people and nothing that happened; it only supports a theorem. The rules exclude a sty"
+ },
+ {
+  "chapter": "2.8",
+  "name_zh": "交易費用是零的世界：不需要市場",
+  "audit_id": "2.8-14",
+  "verdict": "minor",
+  "fixed": {
+   "place_time": "Hypothetical; a passage from his 1982 book answering Coase's 1960 claim. The question it raised occupied him for nearly twenty years, until an evening in 2001 when Bottomley's 1963 article pointed him to the answer."
+  }
+ },
+ {
+  "chapter": "3.3",
+  "name_zh": "孫女兒出售她的愛",
+  "audit_id": "3.3-02",
+  "verdict": "substantive",
+  "drop": true,
+  "reason": "p. 89: the granddaughter is a two-sentence aside in the chapter opening that only illustrates the dictionary sense of monopoly (one seller in a market); he moves straight on to the economic definition (a downward-sloping demand curve) and never uses the anecdote for any argument. This is an example "
+ },
+ {
+  "chapter": "3.4",
+  "name_zh": "工業間諜活動與仿冒",
+  "audit_id": "3.4-21",
+  "verdict": "minor",
+  "fixed": {
+   "constraint": "A secret holder can in principle stop free use but cannot forbid others from finding the secret out by fair means or their own research, so whether a trade secret is a property right at all is open to dispute; proving theft or illegal leakage, or proving that the other side did not work the knowledge out independently, is in every case difficult."
+  }
+ },
+ {
+  "chapter": "3.8",
+  "name_zh": "醫療保險的不利選擇與道德風險",
+  "audit_id": "3.8-11",
+  "verdict": "minor",
+  "fixed": {
+   "phenomenon": "Arrow raised two information asymmetries in medical insurance. First, buyers know their own health better than the insurer, so insurers draw customers who lean towards poor health: adverse selection (不利的選擇). Second, moral hazard (道德風險), an idea not his own but one he made popular: once insured, people may pay less attention to their health or see doctors more readily (the author glosses the general idea with someone who buys fire insurance and takes less care against fire). Arrow noted that American medical costs rose sharply as government pushed medical insurance."
+  }
+ },
+ {
+  "chapter": "4.7",
+  "name_zh": "兩兄弟街頭賣小食",
+  "audit_id": "4.7-19",
+  "verdict": "substantive",
+  "drop": true,
+  "reason": "The entry builds a case around the two brothers selling snacks. On p. 205 they appear in one clause, a hypothetical with no place, numbers or events, only to grant that a firm can have a boundary in principle. The rest of the paragraph states the general claim of 公司無界 (firms have no boundary), with "
+ },
+ {
+  "chapter": "5.1",
+  "name_zh": "拋磚引玉：以土地購買外部效應",
+  "audit_id": "5.1-48",
+  "verdict": "minor",
+  "fixed": {
+   "conclusion": "Giving land away cheaply is not always easy: getting considerable value-added tax (增值稅) revenue in return is already a very good result, but whether it lifts other land values is less certain. Taken as a whole, China's gains from the practice have been considerable, which means considerable wealth accumulation."
+  }
+ },
+ {
+  "chapter": "5.4",
+  "name_zh": "價格分歧與需求彈性的解釋",
+  "audit_id": "5.4-02",
+  "verdict": "substantive",
+  "drop": true,
+  "reason": "p. 180 is a general methodological claim: the traditional elasticity account of price discrimination (價格分歧) is logically right but empty, and idle resources and information costs are the constraints that matter. No place, market, firm or episode is described; it is a criticism of another theory with"
+ }
+]

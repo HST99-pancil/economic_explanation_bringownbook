@@ -1,0 +1,300 @@
+[
+ {
+  "term": "成本",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "代價",
+  "verdict": "correct",
+  "fixed": {
+   "li": {
+    "term": "代价",
+    "anchor": "L04.S1.P01",
+    "def_kind": "explained",
+    "more": [
+     "L03.S1.P02",
+     "L15.S5.P06"
+    ]
+   }
+  },
+  "reason": "L03.S1.P02 only uses the word in passing; L04.S1.P01 says what it is (scarcity means giving up other things to get something), parallel to 卷一 p. 97."
+ },
+ {
+  "term": "租值",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "經濟租值",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "準租值",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "級差租值",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "歸屬租值",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "壟斷租值",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "盈利",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "風落",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "上頭成本",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "直接成本",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "邊際成本",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "平均成本",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "歷史成本",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "利息",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "利率",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "邊際時間替換意圖",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "投資",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "儲蓄",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "資產",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "財富",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "收入",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "永久收入",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "現值",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "期值",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "折現",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "年金",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "倉庫理論",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_more": [
+    {
+     "vol": 2,
+     "page": 99
+    },
+    {
+     "vol": 2,
+     "page": 109
+    }
+   ]
+  },
+  "reason": "卷二 'p. 93' is an unnumbered chapter-opening epigraph (no printed page) that repeats the closing lines of p. 109; removed."
+ },
+ {
+  "term": "貯藏",
+  "verdict": "correct",
+  "fixed": {
+   "li": {
+    "term": "贮藏",
+    "anchor": "L21.S2.P12",
+    "def_kind": "explained",
+    "more": [
+     "L21.S2.P09",
+     "L21.S2.P15"
+    ]
+   },
+   "cheung_more": [
+    {
+     "vol": 2,
+     "page": 59
+    },
+    {
+     "vol": 3,
+     "page": 56
+    }
+   ]
+  },
+  "reason": "Added L21.S2.P09, where 李俊慧 treats hoarding of money (the case 張五常 means on p. 60); P12 is hoarding of goods. li_differs checked and holds for the goods case. Also added 卷三 p. 56, which restates the passage and adds that hoarded money always has some use."
+ },
+ {
+  "term": "分離定律",
+  "verdict": "correct",
+  "fixed": {
+   "li": {
+    "term": "分离定理",
+    "anchor": "L18.S5.P05",
+    "def_kind": "defined",
+    "more": [
+     "L18.S5.P08",
+     "L18.S5.P09"
+    ]
+   }
+  },
+  "reason": "L18.S5.P01 is about time preference and does not name the theorem; L18.S5.P05 states and names it, with the English."
+ },
+ {
+  "term": "邊際產量",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "邊際產量下降定律",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_more": [
+    {
+     "vol": 2,
+     "page": 148
+    },
+    {
+     "vol": 2,
+     "page": 149
+    },
+    {
+     "vol": 2,
+     "page": 151
+    },
+    {
+     "vol": 4,
+     "page": 164
+    }
+   ]
+  },
+  "reason": "The gloss's point about changed methods versus lumpiness is on 卷二 p. 149, which was not cited; added."
+ },
+ {
+  "term": "效率單位",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "資本",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "比較成本",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "虛無悖論",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "成本以上的回報率",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ }
+]

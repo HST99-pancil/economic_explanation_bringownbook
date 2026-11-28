@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "index": 0,
+      "verdict": "fix",
+      "reason": "Phenomenon, constraint, conclusion, pages and all three anchors check against pp. 198-199 (anchors all on p. 199; the lead-in argument about private knowledge and the market price is on p. 198). No names or dates beyond the page. Only fault: place_time gives the United States as the place, but the page says only that the brothers were American and that it was the 1970s; it does not say where the silver was traded.",
+      "fixed": {
+        "place_time": "1970s; the two brothers are American, the place of the silver market is not stated"
+      }
+    },
+    {
+      "index": 1,
+      "verdict": "ok",
+      "reason": ""
+    },
+    {
+      "index": 2,
+      "verdict": "drop",
+      "reason": "Not a case under INSTRUCTIONS.md: a general argument against the shortage/disequilibrium reading of price control, with no place, date, good or people and nothing that happens. It is a criticism of the scissors analysis with no situation attached. Also p. 200 only mentions his 1974 paper in one sentence, and two of the three anchors occur on p. 202 only."
+    }
+  ],
+  "missed": []
+}

@@ -1,0 +1,112 @@
+{
+ "entries": [
+  {
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Not a case under INSTRUCTIONS.md: two general regularities asserted in one paragraph (no small firm sued; fewer cases under Republicans) with no concrete situation, firm or episode attached. Also the second half of the recorded conclusion (the law has no clear definition) comes from the preceding paragraph, not from these regularities."
+  },
+  {
+   "index": 1,
+   "verdict": "ok",
+   "reason": ""
+  },
+  {
+   "index": 2,
+   "verdict": "ok",
+   "reason": ""
+  },
+  {
+   "index": 3,
+   "verdict": "fix",
+   "reason": "Pages too narrow: the Clayton and Robinson-Patman sentence runs onto p. 151, and the author's statement that he takes a different view is at the top of p. 155. Content otherwise matches the pages.",
+   "fixed": {
+    "pages": [
+     {
+      "vol": 3,
+      "from": 150,
+      "to": 151
+     },
+     {
+      "vol": 3,
+      "from": 154,
+      "to": 155
+     }
+    ]
+   }
+  },
+  {
+   "index": 4,
+   "verdict": "ok",
+   "reason": ""
+  },
+  {
+   "index": 5,
+   "verdict": "ok",
+   "reason": ""
+  },
+  {
+   "index": 6,
+   "verdict": "ok",
+   "reason": ""
+  },
+  {
+   "index": 7,
+   "verdict": "ok",
+   "reason": ""
+  },
+  {
+   "index": 8,
+   "verdict": "ok",
+   "reason": "Checked: p. 159 gives only the title 《喬布斯傳》 and names no author, so the source field is right."
+  },
+  {
+   "index": 9,
+   "verdict": "ok",
+   "reason": "Kept separate from entry 10: this one is the lease-not-sell telephone practice and its contractual reasons (with the IBM contrast); entry 10 is the refusal of line access, the claimed exclusive right and the breakup. Two distinct arguments on p. 160."
+  },
+  {
+   "index": 10,
+   "verdict": "ok",
+   "reason": ""
+  },
+  {
+   "index": 11,
+   "verdict": "fix",
+   "reason": "The last clause of the conclusion (such documents are poor proof of collusion) is the reader's inference; the page says only that a knowing colluder can easily avoid leaving incriminating evidence.",
+   "fixed": {
+    "conclusion": "He remarks that anyone who sets out to collude, knowing it is an offence, can easily avoid leaving incriminating evidence, and that outsiders who do not know what is going on judge rashly from appearances. He does not go on to state what such letters and planted documents are worth as proof."
+   }
+  },
+  {
+   "index": 12,
+   "verdict": "ok",
+   "reason": ""
+  },
+  {
+   "index": 13,
+   "verdict": "ok",
+   "reason": "Kept as its own entry: the slope of the posted-price schedule is the first limb of the evidence and gets its own explanation (pricing method) and test (regression)."
+  },
+  {
+   "index": 14,
+   "verdict": "ok",
+   "reason": "Kept as its own entry: why oil is exchanged at all (transport saving, tested with run tickets) is a separate argument from the three-cut contract form."
+  },
+  {
+   "index": 15,
+   "verdict": "ok",
+   "reason": "Kept as its own entry: the three-cut contract form and its explanation (no price bargaining needed while posted prices lag). The contract is named on p. 162 and p. 163 before the full account on pp. 164-165, so the range stands."
+  },
+  {
+   "index": 16,
+   "verdict": "ok",
+   "reason": "Kept as its own entry: the litigation history and the separate point, made in the closing section, that consumers gained nothing from the suit."
+  },
+  {
+   "index": 17,
+   "verdict": "ok",
+   "reason": "Kept as a case because it rests on a concrete anecdote and a specific 1970s lawsuit, not only a general claim. Pages incomplete: the same lawyer story is printed as the chapter epigraph on the first page of the chapter (p. 147, unnumbered in print, pdf 630), which the first reader noticed but did not cite. [Override by the main session: unnumbered pages are never cited (INSTRUCTIONS.md), so p. 147 is not added; the first reader's citation of p. 166 and its uncertain note stand.]"
+  }
+ ],
+ "missed": []
+}

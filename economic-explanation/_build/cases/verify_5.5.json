@@ -1,0 +1,35 @@
+{
+  "entries": [
+    {
+      "index": 0,
+      "verdict": "ok",
+      "reason": "Checked against pp. 199 and 204. Time wages are a real hiring practice, and he uses them to argue about a situation (why the firm appears; one contract replacing another, against Coase), so this is more than an illustration of the definition of 委託量. Measurement cost as the constraint, the fragmented-work reason on p. 204 and both anchor terms are on the cited pages."
+    },
+    {
+      "index": 1,
+      "verdict": "ok",
+      "reason": "Checked against p. 199. Bottle as delegated quantity, the law of performance, and the easy-to-check bottle count against hard-to-check contents are all as printed; nothing added. A brief recall of a case from an earlier chapter, which is acceptable."
+    },
+    {
+      "index": 2,
+      "verdict": "drop",
+      "reason": "A hypothetical introduced with 'suppose' on p. 203, used only to show that the two-person diagram still holds once production is brought in and that product and factor markets are one market under different contract forms. It illustrates a theorem; no actual situation is argued about. The one use he makes of the piece-rate lens on a real case (Smith's pin factory, p. 204) is already entry 3. The content of the entry is accurate to the page; the fault is only that it is not a case."
+    },
+    {
+      "index": 3,
+      "verdict": "ok",
+      "reason": "Checked against p. 204. The pin factory, the piece-rate lens reducing it to the chapter's diagram, the reason for choosing time wages, and the reworded Say's law are all on the page; source and anchors as printed. Note only that the verdict on Say's law is stated on the page before the pin factory is brought in (it follows from the diagram analysis) and the factory is then offered as the harder test; the entry's wording is compatible with that."
+    },
+    {
+      "index": 4,
+      "verdict": "drop",
+      "reason": "One sentence on p. 208 illustrating a general methodological remark (regularities of living things are less stable than those of inanimate things). No place, no observation of his own, no constraint, and it is not used to argue about any situation. The entry's own constraint field concedes there is no economic constraint."
+    },
+    {
+      "index": 5,
+      "verdict": "drop",
+      "reason": "Autobiography and opinion on pp. 211-213 about the prospects of his book. He applies no part of the theory to it: no constraint, cost, contract or competition analysis is named, and the contrast with mainland universities is asserted, not argued economically. The details recorded are accurate to the pages (三個月, 諾斯, 貝克曼, the Chicago remark), but it is not a case under the instructions; the reader's own 'uncertain' note says as much."
+    }
+  ],
+  "missed": []
+}

@@ -1,0 +1,338 @@
+[
+{
+  "code": "METHOD",
+  "topic": "Method: theory, testable implications, and the role of assumptions",
+  "cheung": {
+    "coverage": "main",
+    "chapters": ["1.1", "1.9", "5.5"],
+    "main_pages": [{"vol": 1, "from": 41, "to": 73}, {"vol": 1, "from": 233, "to": 242}, {"vol": 5, "from": 194, "to": 215}],
+    "position": "Cheung opens the whole work with a long chapter on scientific method, written for Chinese readers whose tradition he thinks lacks a habit of testing. Science seeks statements that could be refuted by facts but are not; a theory is valued by its power to explain, not by being right. He lists five ways a theory loses refutability (tautology 套套邏輯, vagueness, contradiction, non-facts, unrestricted predictions), insists that test conditions (局限條件, constraints) be realistic even when assumptions are abstract, and makes 'what cannot be seen cannot be tested' his motto.",
+    "key_claims": [
+      {"claim": "Science seeks propositions that could be refuted by facts; a refutable implication that survives counts as confirmed, and the yardstick of a theory is its explanatory use, not whether it is right or wrong.", "pages": [{"vol": 1, "page": 56}]},
+      {"claim": "A theory A implies B is tested by checking that not-B goes with not-A; arguing from not-A to not-B is the fallacy of denying the antecedent (否決前事的謬誤), which he charges against Lester's survey of Boston trucking firms.", "pages": [{"vol": 1, "page": 57}, {"vol": 1, "page": 58}]},
+      {"claim": "Useful theory lies between a special theory that explains one case and a tautology that cannot be wrong; a tautology such as self-interest, MV=PQ or the Coase theorem gains content once constraints are added.", "pages": [{"vol": 1, "page": 52}, {"vol": 1, "page": 53}, {"vol": 1, "page": 54}, {"vol": 1, "page": 55}]},
+      {"claim": "Abstract assumptions and convenient simplifications may be unrealistic, but test conditions must match the real world; equilibrium is a property of a sufficiently constrained theory, not an observable resting point as in physics.", "pages": [{"vol": 1, "page": 64}, {"vol": 1, "page": 65}, {"vol": 1, "page": 67}, {"vol": 1, "page": 68}]}
+    ]
+  },
+  "aa": {
+    "coverage": "partial",
+    "chapters": [2, 5],
+    "main_sections": ["ch02.s07", "ch02.s08", "ch02.s09", "ch02.s12", "ch02.s13", "ch05.s05"],
+    "position": "Alchian and Allen treat method in a run of short sections near the end of chapter 2 rather than in a chapter of its own. A theory is a set of principles from which one deduces the consequences of initial events; it should be judged by whether it is useful and reliable enough at tolerable cost, not by whether it is 'true', and economics is positive, not normative. They stress that statements of what 'may' happen are empty and that predictions are best put as raised or lowered probabilities.",
+    "key_claims": [
+      {"claim": "Principles count as a science when consequences deduced from specified initial events reliably occur.", "anchors": ["ch02.s07.p01", "ch02.s07.p02"]},
+      {"claim": "One should ask not whether a theory is true but whether it is useful and reliable enough for the purpose; like maps, every theory omits detail yet must be consistent in fundamentals.", "anchors": ["ch02.s13.p01", "ch02.s13.p02"]},
+      {"claim": "Statements that something may, might or could happen are irrefutable and worthless; useful statements say what will happen or what raises or lowers its probability.", "anchors": ["ch02.s09.p01", "ch02.s09.p02"]},
+      {"claim": "Demand analysis assumes actions, not thought processes: people behave as the demand concept implies without knowing it, as rocks obey physics.", "anchors": ["ch05.s05.p01"]}
+    ]
+  },
+  "li": {
+    "coverage": "main",
+    "lectures": ["L02", "L05"],
+    "position": "Li restates Cheung's account closely: refutability as the mark of science, the tautology example of four-legged animals, the other four untestable forms, and testing by the contrapositive, adding his own illustrations (heliocentrism and the phases of Venus, white swans). He uses the mainland term 可证伪性 and frames science around one postulate and one axiom. Lecture 5 extends the method into a positive/normative distinction and argues that welfare economics should be discarded because its notions of waste ignore transaction costs.",
+    "key_claims": [
+      {"claim": "Being scientific and being correct are separate: a refutable theory may be wrong, and an irrefutable statement such as a tautology may be correct yet unscientific.", "anchors": ["L02.S1.P02", "L02.S1.P03"]},
+      {"claim": "Besides tautology, non-fact, vagueness, contradiction and lack of restriction also destroy refutability; a claim A implies B is tested through not-B implies not-A.", "anchors": ["L02.S1.P04", "L02.S1.P08"]},
+      {"claim": "Economics rests on one postulate (self-interest) and one axiom (the law of demand), and price control illustrates a confirmed prediction because the price rises in non-money forms such as queuing and bribes.", "anchors": ["L02.S1.P16", "L02.S1.P17"]},
+      {"claim": "Normative analysis is positive analysis plus a value judgment, and welfare economics, which judges by waste or inefficiency, contradicts the self-interest postulate and should be abandoned.", "anchors": ["L05.S2.P05", "L05.S4.P01", "L05.S4.P02"]}
+    ]
+  },
+  "agreements": [
+    {"point": "A theory is not to be judged as true or false in itself but by whether its implications serve to explain or predict; abstraction and simplification do not by themselves weaken a theory.", "cheung": [{"vol": 1, "page": 56}, {"vol": 1, "page": 66}, {"vol": 1, "page": 67}], "aa": ["ch02.s13.p01", "ch02.s13.p02", "ch05.s01.p03"]},
+    {"point": "Theory need not describe what goes on in people's heads: behaviour can conform to the theory's implications without the actors knowing it (Cheung's idiots who survive by building petrol stations beside roads; Alchian and Allen's rocks that obey physics).", "cheung": [{"vol": 1, "page": 58}], "aa": ["ch05.s05.p01"]},
+    {"point": "A prediction that allows any outcome is empty; both use price control as the example, Cheung arguing that the substitute criteria of competition must be restricted and Alchian and Allen that controls raise the probability of shortage and discrimination.", "cheung": [{"vol": 1, "page": 64}], "aa": ["ch02.s09.p01", "ch02.s09.p02"]},
+    {"point": "Analysis must be kept apart from the economist's own values; economists are human and often let preference pass as science.", "cheung": [{"vol": 1, "page": 45}, {"vol": 1, "page": 46}], "aa": ["ch02.s08.p01", "ch02.s12.p01"]}
+  ],
+  "differences": [
+    {"point": "Cheung builds a full apparatus for refutability (tautology, four other untestable forms, modus tollens, the fallacy of denying the antecedent, test conditions that must be realistic), whereas Alchian and Allen give the subject a few paragraphs on deduction, reliability and empty 'may' statements.", "kind": "emphasis", "cheung": [{"vol": 1, "page": 52}, {"vol": 1, "page": 57}, {"vol": 1, "page": 62}, {"vol": 1, "page": 64}], "aa": ["ch02.s07.p02", "ch02.s09.p01"]},
+    {"point": "Cheung's standard is that a theory is never proven, only refutable and so far unrefuted, and may fall tomorrow; Alchian and Allen judge principles by reliability at acceptable cost and call the principles of economic theory powerful, proven and reliable.", "kind": "emphasis", "cheung": [{"vol": 1, "page": 56}, {"vol": 1, "page": 72}], "aa": ["ch02.s06.s02.p03", "ch02.s13.p01"]},
+    {"point": "Alchian and Allen frame useful predictions as statements about raised or lowered probabilities; Cheung frames them as deterministic implications from a change in constraints (A implies B, tested by not-B implies not-A).", "kind": "method", "cheung": [{"vol": 1, "page": 57}, {"vol": 1, "page": 71}], "aa": ["ch02.s09.p02"]}
+  ],
+  "column_use": "Cite Cheung 卷一 pp. 52-68 for the tests of a refutable claim and the fallacy of denying the antecedent; use Alchian and Allen ch02.s09 for a compact line on empty 'may' statements and ch02.s13 for the map analogy; use 李俊慧 L02.S1 for a step-by-step classroom version with fresh examples.",
+  "glossary_terms": ["套套邏輯", "局限條件", "否決前事的謬誤", "驗證條件", "均衡"],
+  "status": "ok",
+  "note": "Alchian and Allen's own methodological essay is not in this textbook; only chapter 2's short sections were found. Li uses 可证伪性, a rendering Cheung (卷一 p. 72) calls not quite correct."
+},
+{
+  "code": "SELF",
+  "topic": "Self-interest and maximizing as postulates",
+  "cheung": {
+    "coverage": "main",
+    "chapters": ["1.2"],
+    "main_pages": [{"vol": 1, "from": 74, "to": 91}],
+    "position": "Cheung devotes a chapter to self-interest (自私, short for maximizing one's own interest under constraints) as an arbitrary postulate (武斷假設): a starting point not argued over, whose truth about human nature does not matter. He traces three readings (Smith's natural selection, Dawkins's selfish gene, the neoclassical postulate) and picks the postulate because it most easily lets constraints, and so transaction costs, into the analysis. The postulate must hold without exception and becomes a tautology unless a change in constraints is specified; charity, fraud and slaughter alike must be explained by such changes.",
+    "key_claims": [
+      {"claim": "Self-interest is taken as an arbitrary postulate rather than as Smith's survival trait or Dawkins's gene, because the postulate lets transaction and institutional costs enter as constraints and so can explain human disasters without untestable game theory.", "pages": [{"vol": 1, "page": 82}, {"vol": 1, "page": 83}]},
+      {"claim": "The first axiom is that individuals make predictable choices; the individual is the unit of analysis and collective choice is an aggregate of individual choices.", "pages": [{"vol": 1, "page": 86}, {"vol": 1, "page": 87}]},
+      {"claim": "Calling every act self-interested is a tautology; the postulate gains content only when a constraint change, such as tax deductibility of gifts, predicts more or less giving, and no exceptions may be allowed.", "pages": [{"vol": 1, "page": 88}, {"vol": 1, "page": 89}]},
+      {"claim": "One may not say people are selfish at some times and not at others, and the term carries no moral judgment despite the negative sense of 私 in Chinese.", "pages": [{"vol": 1, "page": 90}, {"vol": 1, "page": 91}]}
+    ]
+  },
+  "aa": {
+    "coverage": "partial",
+    "chapters": [1, 3],
+    "main_sections": ["ch01.s03", "ch03.s06", "ch03.s07"],
+    "position": "Alchian and Allen define self-interest broadly as wanting more control over resources, whether for one's own benefit or for others', and expressly deny that economics assumes people are purely selfish. They state choice in terms of three personal preference principles (more is preferred, marginal substitutability, diminishing marginal personal worth) plus 'observations' taken as true, among them that people are charitable but not in markets and that ethical conduct tends to survive in markets.",
+    "key_claims": [
+      {"claim": "Self-interest means wanting more command over resources for oneself or for others; critics who read it as pure selfishness are mistaken, and exchange benefits others even without intent, as Smith's butcher and baker show.", "anchors": ["ch01.s03.p01", "ch01.s03.p02", "ch01.s03.p04"]},
+      {"claim": "Individuals are the units of choice, whatever their motives; one should ask why the decision makers in a firm, union or government choose as they do.", "anchors": ["ch03.s06.s01.p01"]},
+      {"claim": "Choices follow three preference principles: more of a good is wanted, some of any good will be given up for enough of others, and marginal personal worth falls as one has more.", "anchors": ["ch03.s07.s01.p01", "ch03.s07.s02.p01", "ch03.s07.s03.p01"]},
+      {"claim": "People are not purely selfish and give generously, but charity belongs outside the market; honest dealing is itself a survival trait in markets.", "anchors": ["ch03.s07.s03.s03.p01", "ch03.s07.s03.s04.p01"]}
+    ]
+  },
+  "li": {
+    "coverage": "main",
+    "lectures": ["L03"],
+    "position": "Li follows Cheung closely: self-interest is a postulate that need not be true, may not be relaxed, and becomes a tautology if used directly to explain behaviour; his donation examples (need of the recipient, cost of giving, the Guo Meimei scandal and Red Cross donations) apply Cheung's constraint-change test. He departs in equating self-interest with rationality and the 'economic man', and extends Cheung by attacking bounded rationality, irrationality and behavioural economics as versions of 'sometimes selfish, sometimes not'.",
+    "key_claims": [
+      {"claim": "Self-interest, rationality and economic man are the same idea: getting the best result at the least cost, which need not harm others.", "anchors": ["L03.S1.P01", "L03.S1.P02", "L03.S1.P03"]},
+      {"claim": "A postulate need not be true; experiments showing people are not selfish commit the error of inferring not-B from not-A, as the idiots' petrol stations (adapted from Cheung's earlier edition) show.", "anchors": ["L03.S2.P01", "L03.S2.P02", "L03.S2.P03"]},
+      {"claim": "Explaining fraud by selfishness and giving by unselfishness, or both directly by selfishness, is tautology; giving must be predicted from constraints, and the fall in Red Cross donations after the 2011 scandal is offered as a test.", "anchors": ["L03.S3.P02", "L03.S3.P03", "L03.S3.P04", "L03.S3.P05"]},
+      {"claim": "Bounded rationality, irrationality and behavioural economics amount to a 'sometimes selfish' economics and so cannot be refuted.", "anchors": ["L03.S3.P06"]}
+    ]
+  },
+  "agreements": [
+    {"point": "The individual is the unit of analysis: firms, unions and governments do not choose, the people in them do.", "cheung": [{"vol": 1, "page": 86}], "aa": ["ch03.s06.s01.p01", "ch02.s15.p01"]},
+    {"point": "Self-interest in economics is not a moral charge and is compatible with serving others; both cite Smith's butcher, brewer and baker to show exchange for one's own gain benefits others.", "cheung": [{"vol": 1, "page": 78}, {"vol": 1, "page": 91}], "aa": ["ch01.s03.p01", "ch01.s03.p02", "ch01.s03.p04"]},
+    {"point": "Charity is to be brought within the same framework as market conduct rather than treated as a breach of the self-interest premise.", "cheung": [{"vol": 1, "page": 84}, {"vol": 1, "page": 89}], "aa": ["ch03.s07.s03.s03.p01"]},
+    {"point": "The theory concerns behaviour, not what people think or truly are; selection in competition can make behaviour conform to the theory.", "cheung": [{"vol": 1, "page": 82}, {"vol": 1, "page": 88}], "aa": ["ch05.s05.p01", "ch03.s07.s03.s04.p01"]}
+  ],
+  "differences": [
+    {"point": "Cheung treats self-interest as an arbitrary postulate whose truth is irrelevant and which may admit no exception; Alchian and Allen present their preference principles and 'observations' (people are not purely selfish, charity happens outside markets) as statements about people taken to be true.", "kind": "method", "cheung": [{"vol": 1, "page": 83}, {"vol": 1, "page": 88}, {"vol": 1, "page": 90}], "aa": ["ch03.s07.s03.p03", "ch03.s07.s03.s03.p01"]},
+    {"point": "Alchian and Allen accommodate charity by widening the definition: self-interest includes wanting resources in order to help others. Cheung keeps a narrow 'maximize own interest' postulate and insists that giving be predicted from a change in its cost or return, warning that labelling any act self-interested is a tautology.", "kind": "substance", "cheung": [{"vol": 1, "page": 88}, {"vol": 1, "page": 89}], "aa": ["ch01.s03.p01", "ch03.s07.s03.s03.p01"]},
+    {"point": "Alchian and Allen build choice on three personal preference principles about substitution among goods; Cheung builds on the predictable-choice axiom plus the self-interest postulate and later folds maximizing into the law of demand, so that a separate preference apparatus is unnecessary.", "kind": "method", "cheung": [{"vol": 1, "page": 87}, {"vol": 1, "page": 138}], "aa": ["ch03.s06.s01.p03", "ch03.s07.s02.p01", "ch03.s07.s03.p01"]},
+    {"point": "Cheung sets self-interest against intellectual history (Smith's two books, Darwin, Dawkins, Hirshleifer) and against the problem of mass killing; Alchian and Allen mention Smith only and say nothing on the origin of self-interest.", "kind": "emphasis", "cheung": [{"vol": 1, "page": 77}, {"vol": 1, "page": 81}, {"vol": 1, "page": 82}], "aa": ["ch01.s03.p03", "ch01.s03.p04"]}
+  ],
+  "column_use": "Cite Cheung 卷一 pp. 88-90 for why 'he did it out of self-interest' explains nothing until a constraint change is named; quote Alchian and Allen ch01.s03.p01 for a broad, non-cynical definition; use 李俊慧 L03.S3 for a worked donation example and the critique of behavioural economics.",
+  "glossary_terms": ["自私", "武斷假設", "爭取利益極大化", "套套邏輯", "局限條件"],
+  "status": "ok",
+  "note": ""
+},
+{
+  "code": "SCARCITY",
+  "topic": "Scarcity, competition and the criteria that decide who gets what",
+  "cheung": {
+    "coverage": "main",
+    "chapters": ["1.3"],
+    "main_pages": [{"vol": 1, "from": 92, "to": 112}],
+    "position": "Cheung defines goods as things better had than not, economic goods as those where more beats less, and scarcity (缺乏) as the same condition, measured relative to demand. Competition (競爭) exists whenever more than one person wants the same economic good, so it is everywhere in society and only changes form under monopoly or without markets. Rules of the game, which are property rights (產權), support a criterion (競爭準則) for deciding winners; the criterion shapes behaviour and income, and market price is the only criterion that causes no waste, later called rent dissipation (租值消散).",
+    "key_claims": [
+      {"claim": "An economic good is one where more is preferred to less; that is also the definition of scarcity, which depends on demand relative to limited supply rather than on quantity alone, and every scarce good carries a cost even where it has no market price.", "pages": [{"vol": 1, "page": 96}, {"vol": 1, "page": 97}, {"vol": 1, "page": 98}]},
+      {"claim": "Robinson Crusoe faces scarcity and cost but no competition; competition means more than one person wanting the same economic good, so monopoly or patents only replace one form of competition with another.", "pages": [{"vol": 1, "page": 98}, {"vol": 1, "page": 99}, {"vol": 1, "page": 100}]},
+      {"claim": "Property rights are the rules of the game that support a criterion for deciding winners; criteria come first and rules follow, and with Alchian he treats property, competition and scarcity as synonyms.", "pages": [{"vol": 1, "page": 101}, {"vol": 1, "page": 102}]},
+      {"claim": "Different criteria (market price, points for housing at the University of Hong Kong, queuing, age, force) select different winners and induce different behaviour; only market price avoids waste, which explains why markets keep reappearing in history.", "pages": [{"vol": 1, "page": 103}, {"vol": 1, "page": 104}, {"vol": 1, "page": 105}, {"vol": 1, "page": 106}]}
+    ]
+  },
+  "aa": {
+    "coverage": "main",
+    "chapters": [1, 2],
+    "main_sections": ["ch01.s01", "ch01.s02", "ch01.s04", "ch02.s01", "ch02.s02"],
+    "position": "Alchian and Allen open the book with scarcity, defined as wants exceeding what is available, and with competition as its inevitable companion. They survey forms of competition (violence, political power, allocation by authorities, first come first served, the 'most deserving') through the example of allocating campus parking, and stress that a zero price does not make a good free. Chapter 2 then presents property rights as the rules of the game, arguing that reliable private rights and markets turn competition into cooperation.",
+    "key_claims": [
+      {"claim": "Scarcity arises from boundless wants for limited goods, not from society producing the 'wrong' things.", "anchors": ["ch01.s01.p01", "ch01.s01.p02"]},
+      {"claim": "Anything people would rather have more of counts as a good; a free good is so abundant no one wants more, and a good offered at a zero price remains scarce.", "anchors": ["ch01.s02.p01", "ch01.s02.p02", "ch01.s02.p03"]},
+      {"claim": "Every allocation of a scarce good discriminates by some criterion; first come first served imposes a non-money competitive cost, and committees of the 'deserving' invent endless criteria.", "anchors": ["ch01.s04.s03.p01", "ch01.s04.s04.p01", "ch01.s04.s05.p01"]},
+      {"claim": "Rights are the rules of the game; with reliable private property and markets, competition by offers of exchange becomes a form of cooperation.", "anchors": ["ch02.s01.p03", "ch01.s04.s06.p01", "ch01.s04.s07.p01"]}
+    ]
+  },
+  "li": {
+    "coverage": "main",
+    "lectures": ["L04"],
+    "position": "Li restates Cheung's chain (self-interest plus scarcity gives competition; competition needs a criterion; rules of the game protect the criterion) with classroom and concert-ticket examples. He insists scarcity is a constraint, not a postulate, adds that quality differences make scarcity permanent, and goes beyond Cheung's chapter 1.3 by saying the choice between price and non-price criteria turns on which carries lower transaction costs, a point Cheung makes in volume 5.",
+    "key_claims": [
+      {"claim": "Scarcity is a fact and so a constraint, not a postulate; even with more seats than students, the best seats stay scarce because quality differs.", "anchors": ["L04.S1.P01", "L04.S1.P03", "L04.S1.P04"]},
+      {"claim": "Market institutions use price as the criterion for winning; first come first served, seniority, voting and force are non-price criteria, and only price avoids waste, more precisely rent dissipation.", "anchors": ["L04.S2.P03", "L04.S2.P05", "L04.S2.P06"]},
+      {"claim": "Price wins require prior service to others, so money paid is not lost to society, and laws against robbery are the rules that keep the criterion working.", "anchors": ["L04.S2.P07", "L04.S2.P10"]},
+      {"claim": "Since using price requires market transaction costs and costly legal institutions, people choose whichever criterion carries lower total transaction cost under the constraints.", "anchors": ["L04.S3.P07", "L04.S3.P08"]}
+    ]
+  },
+  "agreements": [
+    {"point": "An economic good is defined by 'more preferred to less', and a free good is one so plentiful no one wants more; both use air (free in clean places, scarce in smog) and eggs (fresh or good ones scarce, stale or bad ones not).", "cheung": [{"vol": 1, "page": 96}, {"vol": 1, "page": 97}], "aa": ["ch01.s02.p01", "ch01.s02.p02"]},
+    {"point": "A zero money price does not remove scarcity or cost: the cost is paid in other forms such as waiting.", "cheung": [{"vol": 1, "page": 97}, {"vol": 1, "page": 98}, {"vol": 1, "page": 105}], "aa": ["ch01.s02.p03", "ch01.s04.s04.p01"]},
+    {"point": "Scarcity makes competition unavoidable, and competition takes many forms besides market bidding (violence, political power, seniority, first come first served, allocation by committee).", "cheung": [{"vol": 1, "page": 100}, {"vol": 1, "page": 105}], "aa": ["ch01.s04.p01", "ch01.s04.s01.p01", "ch01.s04.s02.p01", "ch01.s04.s05.p01"]},
+    {"point": "Property rights are the rules of the game; one cannot understand behaviour without knowing who holds what rights, and different rules change behaviour though human nature is the same.", "cheung": [{"vol": 1, "page": 101}, {"vol": 1, "page": 103}], "aa": ["ch02.s01.p03", "ch02.s01.p04"]}
+  ],
+  "differences": [
+    {"point": "Cheung makes a sweeping claim that market price is the only criterion of competition that causes no waste (later rent dissipation), which he uses to explain why markets keep returning; Alchian and Allen say only that non-price competition under controls is usually considered wasteful, note that people with cheap time may gain, and warn that wasteful is not necessarily wrong.", "kind": "emphasis", "cheung": [{"vol": 1, "page": 105}, {"vol": 1, "page": 106}], "aa": ["ch12.s03.p01", "ch12.s03.p02"]},
+    {"point": "Alchian and Allen call every allocation rule 'discrimination' (choice is ranking by some attribute); Cheung calls it the criterion for deciding winners (競爭準則), and builds the analysis on how each criterion changes behaviour.", "kind": "terminology", "cheung": [{"vol": 1, "page": 102}, {"vol": 1, "page": 103}], "aa": ["ch01.s04.s03.p01"]},
+    {"point": "Cheung separates a wider category of goods (better had than not) from economic goods (more beats less); Alchian and Allen use 'good' itself for anything where more is preferred, and so their 'good' is Cheung's 'economic good'.", "kind": "terminology", "cheung": [{"vol": 1, "page": 95}, {"vol": 1, "page": 96}], "aa": ["ch01.s02.p01", "ch01.s02.p02"]},
+    {"point": "Cheung argues mainly through his own Hong Kong cases (University of Hong Kong points system for staff housing, old cinema leaflets, the Alaska gold rush) and keeps judgments of good and bad out; Alchian and Allen argue through a hypothetical parking lot and add a comparative-systems claim that private property societies have proven more productive and civilized.", "kind": "method", "cheung": [{"vol": 1, "page": 99}, {"vol": 1, "page": 104}, {"vol": 1, "page": 106}, {"vol": 1, "page": 107}], "aa": ["ch01.s04.s03.p01", "ch01.s04.s06.p01"]}
+  ],
+  "column_use": "For the rule that the criterion of competition determines who wins and how people behave, cite Cheung 卷一 pp. 102-106 with his Hong Kong University housing example; for a quick classroom illustration of allocation methods, use Alchian and Allen's parking lot (ch01.s04); 李俊慧 L04 is the clearest step-by-step version and adds the transaction-cost reason non-price criteria survive.",
+  "glossary_terms": ["缺乏", "經濟物品", "競爭", "競爭準則", "產權"],
+  "status": "ok",
+  "note": "The Alchian and Allen waste passage cited (ch12.s03) sits in the price-control chapter, outside the chapters listed for this topic."
+},
+{
+  "code": "DEMAND",
+  "topic": "Utility versus personal worth; the law(s) of demand; quantity demanded",
+  "cheung": {
+    "coverage": "main",
+    "chapters": ["1.4", "1.5", "1.6"],
+    "main_pages": [{"vol": 1, "from": 113, "to": 189}],
+    "position": "Cheung rejects utility (功用) as unobservable and prone to tautology, and makes the law of demand (需求定律) the single indispensable theory, one that already contains self-interest and substitution and rules out Giffen goods. Quantity demanded is an intention, not the observable volume of transactions, so the law yields testable implications only through specified test conditions; he reads demand through Smith's use value (用值) and exchange value (換值). He assumes tastes constant, finds price elasticity of little explanatory use, and holds that Alchian and Stigler's second law of demand is refuted by Hong Kong evidence.",
+    "key_claims": [
+      {"claim": "Utility is a number naming a ranking of options; because it cannot be observed and makes hypotheses too easy to rescue, it is best dropped, and non-money goods can be handled through substitution against priced goods.", "pages": [{"vol": 1, "page": 121}, {"vol": 1, "page": 130}, {"vol": 1, "page": 131}, {"vol": 1, "page": 132}]},
+      {"claim": "The law of demand is the one indispensable tool; it subsumes the maximizing postulate and the substitution theorem, making indifference analysis redundant, and its quantity demanded is an unobservable intention distinct from the volume traded.", "pages": [{"vol": 1, "page": 138}, {"vol": 1, "page": 139}, {"vol": 1, "page": 151}, {"vol": 1, "page": 152}]},
+      {"claim": "Explanations by changes in taste are near-tautologies; tastes should be held constant and observable changes, such as news of air crashes, named instead.", "pages": [{"vol": 1, "page": 146}, {"vol": 1, "page": 147}]},
+      {"claim": "The second law of demand, that elasticity rises with time after a price change, is refuted by Hong Kong taxi fares and tunnel tolls, where use first fell sharply and then recovered because known substitutes were tried and abandoned.", "pages": [{"vol": 1, "page": 165}, {"vol": 1, "page": 166}]},
+      {"claim": "Giffen goods can exist only in a one-person world: competition among people and the law of diminishing marginal product eliminate them, a better ground than the arbitrary dismissal by Alchian, Stigler and Coase.", "pages": [{"vol": 1, "page": 129}, {"vol": 1, "page": 130}]}
+    ]
+  },
+  "aa": {
+    "coverage": "main",
+    "chapters": [3, 4, 5, 8, 9],
+    "main_sections": ["ch03.s07", "ch04.s04", "ch05.s01", "ch05.s02", "ch05.s05", "ch05.s10", "ch08.s04", "ch08.s05", "ch09.s02", "ch09.s03"],
+    "position": "Alchian and Allen state a First Law of Demand (a higher price lowers the amount demanded) and a Second Law (elasticity grows with time after a price change), and interpret the demand schedule through 'personal worth', the most of other goods a person would give up, in place of utility. They distinguish quantity demanded from demand, treat the demanded amount as an average rate of purchase, compute elasticities while admitting they are rarely known, keep an indifference-curve appendix, and devote a chapter to direct and indirect implications of the laws, including the shipping-the-good-grapes-out effect, and to dismissing alleged exceptions.",
+    "key_claims": [
+      {"claim": "Under the First Law of Demand a higher price means a smaller amount demanded, and the whole schedule (demand) must not be confused with the amount demanded at one price.", "anchors": ["ch05.s01.p01", "ch05.s02.p01", "ch05.s02.s01.p02"]},
+      {"claim": "'Personal worth', the most a person would pay for a unit, is used instead of 'utility' because utility cannot be measured and suggests disputable reasons for wanting a good.", "anchors": ["ch03.s07.s03.p02", "ch04.s04.s01.p01", "ch05.s10.p02"]},
+      {"claim": "The Second Law of Demand: since adjustments become cheaper with time, price elasticity grows as more time passes after a price change, as with gasoline after the Middle East war.", "anchors": ["ch08.s05.p01", "ch08.s05.p02"]},
+      {"claim": "Adding the same shipping cost to high- and low-quality goods lowers the relative price of the high-quality good, so a larger share of good grapes is consumed in New York; no appeal to differences in taste is needed.", "anchors": ["ch09.s02.p02", "ch09.s02.p04", "ch09.s02.p05", "ch09.s02.p06"]},
+      {"claim": "'Needs', prestige goods and price-as-quality cases are not exceptions; the nearest real exception, a wealth effect for holders of a good, shifts the curve rather than reversing its slope.", "anchors": ["ch09.s01.p01", "ch09.s03.p01", "ch09.s03.p02", "ch09.s03.p03"]}
+    ]
+  },
+  "li": {
+    "coverage": "main",
+    "lectures": ["L08", "L10"],
+    "position": "Lecture 8 restates Cheung: the law of demand is economics' single axiom, prices are relative, quantity demanded is an intention not a purchase, and Cheung's three rules for which 'other things' may vary are taught with fresh cases (umbrellas in rain, Chengdu clothing priced up as a quality signal). Lecture 10 teaches standard consumer theory from the textbook (axioms, indifference curves, budget lines, income and substitution effects) only as a logical exercise, argues for Smith's use value over utility, rejects Giffen goods at three levels, and reports Cheung's refutation of the second law of demand.",
+    "key_claims": [
+      {"claim": "Price is relative, and quantity demanded describes an intention rather than an observed purchase; treating it as a fact would mean explaining facts with facts.", "anchors": ["L08.S1.P06", "L08.S1.P07"]},
+      {"claim": "Consumer theory needs two axioms, utility and indifference curves plus an extra assumption to exclude Giffen goods, so by Occam's razor the law of demand taken as an axiom is preferable.", "anchors": ["L10.S0.P02", "L10.S2.P02"]},
+      {"claim": "Giffen goods exist in the geometry, almost never in the real world because income effects are small, and not at all in a market with trade, the last point being Cheung's.", "anchors": ["L10.S6.P17", "L10.S6.P18", "L10.S6.P20"]},
+      {"claim": "Alchian's second law of demand is refuted by the Hong Kong tunnel tolls, and economics has a concept of elasticity but no theory of it.", "anchors": ["L10.S8.P15", "L10.S8.P16"]}
+    ]
+  },
+  "agreements": [
+    {"point": "Both avoid utility and read demand through an observable sacrifice: the most a person would give up for a unit (Alchian and Allen's personal worth, Cheung's use value 用值).", "cheung": [{"vol": 1, "page": 130}, {"vol": 1, "page": 148}], "aa": ["ch03.s07.s03.p02", "ch05.s05.s02.p04", "ch05.s10.p02"]},
+    {"point": "A fixed per-unit charge such as shipping cost lowers the relative price of the higher-quality grade, so better fruit is sent away from where it is grown; Cheung credits the hypothesis to Alchian and extends it to garment quotas.", "cheung": [{"vol": 1, "page": 181}, {"vol": 1, "page": 182}, {"vol": 1, "page": 185}], "aa": ["ch09.s02.p02", "ch09.s02.p04", "ch09.s02.p06"]},
+    {"point": "Apparent exceptions such as buying more at a high price because price signals quality are consistent with the law of demand once information is held constant, and explanations by differing tastes are unnecessary.", "cheung": [{"vol": 1, "page": 172}, {"vol": 1, "page": 173}, {"vol": 1, "page": 146}], "aa": ["ch09.s03.p02", "ch09.s02.p05"]},
+    {"point": "Actual elasticities of demand are generally not known.", "cheung": [{"vol": 1, "page": 163}], "aa": ["ch08.s04.s02.box02.s01.p01"]}
+  ],
+  "differences": [
+    {"point": "Alchian and Allen state a Second Law of Demand (elasticity rises with time after a price change); Cheung says Hong Kong taxi and tunnel price rises refute it, because known substitutes are tried at once and then abandoned.", "kind": "substance", "cheung": [{"vol": 1, "page": 165}, {"vol": 1, "page": 166}], "aa": ["ch08.s05.p01", "ch08.s05.p02", "ch08.s05.p04"]},
+    {"point": "Alchian and Allen treat the demanded amount as the average rate of purchase around which actual purchases fluctuate; Cheung insists quantity demanded is an unobservable intention that must never be equated with traded volume, so tests must link the two through chosen conditions.", "kind": "substance", "cheung": [{"vol": 1, "page": 63}, {"vol": 1, "page": 151}, {"vol": 1, "page": 152}, {"vol": 1, "page": 181}], "aa": ["ch08.s09.p01", "ch08.s09.p02"]},
+    {"point": "Though both concede elasticities are unknown, Alchian and Allen keep the concept as useful for pricing tactics, monopoly and tax analysis; Cheung judges it of little help in explaining behaviour, citing failed toll and tobacco-tax forecasts.", "kind": "emphasis", "cheung": [{"vol": 1, "page": 163}, {"vol": 1, "page": 164}], "aa": ["ch08.s04.s02.box02.s01.p01"]},
+    {"point": "Alchian and Allen explain the quality-shipping effect by comparing price ratios of whole grades; Cheung says that angle is mistaken and the analysis should price the quality attributes (such as sugar) carried by each fruit, his proxy quantity (委託量).", "kind": "method", "cheung": [{"vol": 1, "page": 183}, {"vol": 1, "page": 184}], "aa": ["ch09.s02.p04", "ch09.s02.p06"]},
+    {"point": "On Giffen goods, Alchian and Allen treat the wealth effect on holders as at most a shift of the curve; Cheung derives their impossibility from competition among people and diminishing marginal product, and faults Alchian, Stigler and Coase for excluding them by fiat.", "kind": "method", "cheung": [{"vol": 1, "page": 129}, {"vol": 1, "page": 130}], "aa": ["ch09.s03.p03"]}
+  ],
+  "column_use": "For the claim that 'need' arguments ignore the law of demand, use Alchian and Allen ch09.s01 and ch09.s03 with their worked numbers; cite Cheung 卷一 pp. 165-166 when someone invokes long-run elasticity, and 卷一 pp. 146-147 against explanations by taste; 李俊慧 L08 explains step by step what may and may not vary along a demand curve.",
+  "glossary_terms": ["需求定律", "需求量", "功用", "用值", "委託量"],
+  "status": "ok",
+  "note": "Cheung reports that Alchian personally argued for keeping utility (卷一 pp. 120, 130), whereas this textbook prefers 'personal worth' but keeps an indifference-curve appendix (ch03.app08); the two positions are not contradictory but a reader should not assume the textbook speaks for Alchian's view in that debate."
+},
+{
+  "code": "EXCHANGE",
+  "topic": "Gains from exchange, intermediaries and market demand",
+  "cheung": {
+    "coverage": "main",
+    "chapters": ["1.7", "2.1"],
+    "main_pages": [{"vol": 1, "from": 190, "to": 205}, {"vol": 2, "from": 12, "to": 26}],
+    "position": "Cheung explains exchange without production as trade driven by differing marginal use values (邊際用值), worked through a six-apple example, ending where every trader's marginal use value equals the market price. Each person is buyer or seller depending on price, so an individual's supply curve is his demand curve seen in a mirror; market demand is the horizontal sum of individual demands, and market price results from countless self-interested traders rather than from Marshall's scissors. He calls 'shortage' a fiction because other criteria supplement the money price, and argues that markets exist to reduce certain transaction costs (交易費用), so assuming those costs are zero contradicts the existence of a market.",
+    "key_claims": [
+      {"claim": "Trade pays because marginal use values differ; with competition each trader buys or sells until his marginal use value equals the market price, and the volume traded differs from the quantity demanded.", "pages": [{"vol": 1, "page": 195}, {"vol": 1, "page": 196}, {"vol": 2, "page": 17}]},
+      {"claim": "The market supply and demand curves intersect because individuals equate their marginal use values to price, not the reverse; Marshall's scissors cannot handle cases where price and marginal use value differ.", "pages": [{"vol": 1, "page": 199}, {"vol": 1, "page": 200}]},
+      {"claim": "Shortage and surplus are unobservable constructs; under a price ceiling other criteria such as queuing or connections add to the money price until total cost equals marginal use value, giving another equilibrium.", "pages": [{"vol": 1, "page": 201}, {"vol": 1, "page": 202}, {"vol": 1, "page": 203}]},
+      {"claim": "In a market without production a person's demand curve is also his supply curve, so the law of demand is also the law of supply.", "pages": [{"vol": 2, "page": 19}, {"vol": 2, "page": 20}]},
+      {"claim": "Markets exist to reduce some transaction costs, so with all transaction costs zero there would be no market; Coase's point that rights must be delimited is a precondition of exchange.", "pages": [{"vol": 1, "page": 204}, {"vol": 1, "page": 205}, {"vol": 2, "page": 18}]}
+    ]
+  },
+  "aa": {
+    "coverage": "main",
+    "chapters": [4, 6, 10],
+    "main_sections": ["ch04.s04", "ch04.s09", "ch06.s01", "ch06.s02", "ch06.s03", "ch06.s04", "ch10.s03", "ch10.s04", "ch10.s05", "ch10.s06", "ch10.s09"],
+    "position": "Alchian and Allen build exchange from a refugee-camp barter and a two-person egg trade: trade occurs when marginal personal worths differ and stops when they are equal, giving both consumer and seller surplus. They frame the market as demand against demand, explain market demand as the sum of individual demands, show that the final allocation does not depend on the initial one, and stress intermediaries, who lower the 'full price' by cutting transaction costs. Shortages and surpluses are attributed to legal limits on price.",
+    "key_claims": [
+      {"claim": "Mutually beneficial trade exists whenever marginal personal worths differ, and trade moves both parties along their demand curves until those worths are equal.", "anchors": ["ch06.s01.p02", "ch06.s01.s03.p01", "ch06.s02.s03.p03"]},
+      {"claim": "The supply of a good to one person depends on others' demands to keep it, so exchange is demand against demand; for durable goods the reservation demand to own can matter more than new production.", "anchors": ["ch06.s02.s02.p01", "ch10.s09.p01", "ch10.s09.p02"]},
+      {"claim": "Market demand is the sum of individual demands at each price, and competition brings goods to the same final allocation whatever the initial ownership.", "anchors": ["ch10.s04.p02", "ch10.s05.p03", "ch10.s05.p04"]},
+      {"claim": "Intermediaries reduce transaction costs, so although they widen the gap between buyer's and seller's money prices they lower the full price to buyers and raise the net price to sellers.", "anchors": ["ch06.s03.p02", "ch06.s03.p04", "ch06.s04.s03.p01", "ch06.s04.s03.p02"]},
+      {"claim": "Shortages are not caused by reduced supply but by restrictions on price, and surpluses by price floors.", "anchors": ["ch10.s06.p01", "ch10.s06.p02"]}
+    ]
+  },
+  "li": {
+    "coverage": "partial",
+    "lectures": ["L09"],
+    "position": "Li restates Cheung's view that without production the supply curve is a person's demand curve flipped at his initial holding, using Cheung's silver-hoarding brothers, and repeats his critique that 'shortage' rests on unobservable intentions, adding the key-money and contract-fee responses to rent control. He departs from Cheung by keeping the textbook story of price adjustment toward equilibrium as an imagined process and by asserting that the world is always in equilibrium once adjustment costs are counted.",
+    "key_claims": [
+      {"claim": "Without production, supply and demand are the same curve: whether a person buys or sells depends on price relative to his holding.", "anchors": ["L09.S1.P02", "L09.S1.P03"]},
+      {"claim": "The silver brothers failed because household silverware, a stock never traded, became supply at high prices, showing quantity demanded is not volume traded.", "anchors": ["L09.S1.P06"]},
+      {"claim": "Every moment is an equilibrium; apparent disequilibrium comes from ignoring the transaction costs of adjusting prices and quantities.", "anchors": ["L09.S2.P01", "L09.S2.P07"]},
+      {"claim": "The textbook 'shortage' under price control is not a fact, since quantities demanded and supplied cannot be observed, and landlords recover controlled rent through contract fees and key money.", "anchors": ["L09.S3.P09", "L09.S3.P10", "L09.S3.P11"]}
+    ]
+  },
+  "agreements": [
+    {"point": "Gains from exchange come from differences in marginal valuation (use value or personal worth), and trade continues until marginal valuations are equal to each other and to price; both show it with small numerical examples (apples, eggs).", "cheung": [{"vol": 1, "page": 195}, {"vol": 1, "page": 196}, {"vol": 2, "page": 17}], "aa": ["ch06.s01.p01", "ch06.s01.p02", "ch06.s02.s03.p03"]},
+    {"point": "Each holder is a potential seller: one person's supply is the reverse side of his own demand, so supply to me depends on others' demand to keep the good.", "cheung": [{"vol": 1, "page": 196}, {"vol": 2, "page": 19}, {"vol": 2, "page": 20}], "aa": ["ch06.s02.s02.p01", "ch10.s09.p01"]},
+    {"point": "Market demand is the horizontal sum of individual demands, and the market price is the outcome of individual traders' competing offers rather than something 'the market' sets.", "cheung": [{"vol": 1, "page": 197}, {"vol": 1, "page": 199}, {"vol": 1, "page": 200}], "aa": ["ch10.s03.p01", "ch10.s04.p02", "ch10.s04.p03"]},
+    {"point": "Voluntary exchange benefits both sides, bargaining only splits the gain, and much of market organization (middlemen, specialized trades) exists to reduce transaction costs.", "cheung": [{"vol": 2, "page": 17}, {"vol": 2, "page": 18}, {"vol": 1, "page": 204}], "aa": ["ch04.s09.p01", "ch04.s09.p02", "ch06.s03.p01", "ch06.s03.p04"]}
+  ],
+  "differences": [
+    {"point": "Alchian and Allen say price ceilings create shortages (and floors surpluses); Cheung calls shortage an unobservable fiction and says the gap is closed by non-price criteria, so a controlled market is in another equilibrium, not in shortage.", "kind": "substance", "cheung": [{"vol": 1, "page": 201}, {"vol": 1, "page": 202}, {"vol": 1, "page": 203}], "aa": ["ch10.s06.p01", "ch10.s06.p02"]},
+    {"point": "Alchian and Allen first analyse exchange with no search, information or transaction costs and then add intermediaries; Cheung holds that assuming zero transaction costs in a market is self-contradictory because markets exist only to reduce such costs.", "kind": "method", "cheung": [{"vol": 1, "page": 204}, {"vol": 1, "page": 205}, {"vol": 2, "page": 18}], "aa": ["ch06.s02.s01.p02", "ch06.s03.p01"]},
+    {"point": "Alchian and Allen describe the market-clearing price as an idealized equilibrium at which quantity demanded equals quantity supplied; Cheung treats both quantities as intentions and makes equality of marginal use values with price the equilibrium condition.", "kind": "emphasis", "cheung": [{"vol": 1, "page": 196}, {"vol": 1, "page": 201}], "aa": ["ch10.s01.p01", "ch10.s01.p02"]},
+    {"point": "Where Alchian and Allen say trade maximizes the parties' combined personal worth, Cheung renames the Pareto 'optimum' a Pareto condition (帕累托條件) to strip out any judgment of good.", "kind": "terminology", "cheung": [{"vol": 1, "page": 196}], "aa": ["ch06.s01.s03.p01"]}
+  ],
+  "column_use": "Use Alchian and Allen ch06.s03-s04 for the case for middlemen and the 'full price' arithmetic, and ch10.s05 for allocation independent of initial ownership; cite Cheung 卷一 pp. 201-203 when a writer speaks of 'shortage' under price control; 李俊慧 L09.S1 gives the clearest diagram of supply as reversed demand.",
+  "glossary_terms": ["邊際用值", "市場需求", "交易費用", "短缺", "帕累托條件"],
+  "status": "ok",
+  "note": "李俊慧 L07 (equilibrium and marginal analysis) touches this topic but was not read closely; only L09 is cited."
+},
+{
+  "code": "PUBLIC",
+  "topic": "Public goods, free riding and exclusion",
+  "cheung": {
+    "coverage": "main",
+    "chapters": ["1.8"],
+    "main_pages": [{"vol": 1, "from": 206, "to": 221}],
+    "position": "Cheung renames Samuelson's public goods as goods of concurrent use (共用品), as against private goods of exclusive use (私用品), and insists the Chinese rendering 'public' misleads: ownership is a separate matter. Market demand for such goods is the vertical sum of marginal use values, and the economic problem is the cost of excluding (隔離) non-payers, solved by ticketing, by tying the shared good to a private one, or by choosing only partial exclusion because unpriced enjoyment can still raise the producer's own value. He rejects Samuelson's argument that a zero marginal cost means a public good should not be charged for, and denies that crowding turns a public good into a private one.",
+    "key_claims": [
+      {"claim": "A public good is one many can use at the same time without interfering (a TV programme, an idea, Mozart's music); public toilets and beaches are publicly provided but private-use goods, and private goods can be publicly owned and public goods privately owned.", "pages": [{"vol": 1, "page": 209}, {"vol": 1, "page": 210}]},
+      {"claim": "Market demand for a public good adds individual marginal use values vertically; with differing values only price discrimination reaches the Pareto condition, and its cost is high.", "pages": [{"vol": 1, "page": 210}, {"vol": 1, "page": 211}]},
+      {"claim": "Samuelson's claim that a zero marginal cost means no charge should be made cannot explain markets; tying a shared good to a private one, as with his own textbook, excludes non-payers and cuts transaction costs.", "pages": [{"vol": 1, "page": 212}, {"vol": 1, "page": 213}, {"vol": 1, "page": 214}]},
+      {"claim": "Crowding shifts individual demand curves up or down but does not make a public good private; the same thing can be public in one aspect and private in another (a recital versus a seat, admiring versus wearing a diamond).", "pages": [{"vol": 1, "page": 214}, {"vol": 1, "page": 216}, {"vol": 1, "page": 217}]},
+      {"claim": "Because unpriced enjoyment of a public good can raise the producer's own value (a well-dressed woman, an author's lasting ideas), complete exclusion of non-payers is not optimal; sellers exclude only up to the margin.", "pages": [{"vol": 1, "page": 218}, {"vol": 1, "page": 219}, {"vol": 1, "page": 220}]}
+    ]
+  },
+  "aa": {
+    "coverage": "partial",
+    "chapters": [13],
+    "main_sections": ["ch13.s10", "ch13.s11", "ch13.s12", "ch13.s13"],
+    "position": "Alchian and Allen treat public goods in a few sections of the property-rights chapter: a good is public when more for one person does not mean less for another. The central problem is free riding, which shrinks investment in creating such goods; provision comes from taxation, from clubs whose members pay and can exclude outsiders, from community rules of use, and from private suppliers who finance the good by tie-ins such as advertising. They also note that public goods can become congested shared goods.",
+    "key_claims": [
+      {"claim": "For a public good, one person's benefit does not reduce what is available to others; examples include theorems, broadcasts, melodies, ideas, and in part police patrols, streets and national defense.", "anchors": ["ch13.s10.p01", "ch13.s10.p02"]},
+      {"claim": "Rewards for creating public goods are hard to collect, so they are supplied by taxation, by voluntary clubs, or by users agreeing on rules of use.", "anchors": ["ch13.s10.p04", "ch13.s12.p01"]},
+      {"claim": "A club is a firm whose investors are also its customers, and excludability is critical to it.", "anchors": ["ch13.s12.p02", "ch13.s12.p03"]},
+      {"claim": "Private suppliers can provide public goods profitably by tie-ins: broadcast audiences pay with the time spent watching advertisements.", "anchors": ["ch13.s13.p01", "ch13.s13.p02", "ch13.s13.p03"]},
+      {"claim": "Governments can use force against free riders, and a charge can ration access; yesterday's public good can become tomorrow's congested good.", "anchors": ["ch13.s11.p01", "ch13.s11.p02"]}
+    ]
+  },
+  "li": {
+    "coverage": "partial",
+    "lectures": ["L10", "L17"],
+    "position": "Li follows Cheung closely: he uses the term 共用品, rejects the rendering 公共品, sums public-good demand vertically, and treats the difficulty as one of protecting property rights in a non-excludable good. In the lecture on information costs he lists ways to collect payment (tying to a private good, learning ability as a natural barrier, indirect charging through advertisers, and government compulsion last) and calls the textbook claim that only governments can supply public goods nonsense. Lecture 24, listed for this topic, deals with externalities rather than public goods.",
+    "key_claims": [
+      {"claim": "Public goods are defined by non-exclusive concurrent use, not public ownership, so their market demand adds prices vertically rather than quantities horizontally.", "anchors": ["L10.S7.P04"]},
+      {"claim": "Non-excludability makes property rights in public goods, including information, costly to protect.", "anchors": ["L10.S7.P05", "L17.S1.P07"]},
+      {"claim": "Payment for public goods can be collected by bundling with private goods, by natural barriers such as learning ability, by indirect charges through advertisers, and only lastly by government compulsion.", "anchors": ["L17.S1.P08", "L17.S1.P10"]},
+      {"claim": "Even where compulsory charging is needed, supply can be franchised to private firms; supposedly free government provision is paid by taxpayers.", "anchors": ["L17.S1.P11"]}
+    ]
+  },
+  "agreements": [
+    {"point": "A public good is one whose use by one person does not reduce its availability to others; both give ideas, broadcast programmes and music as examples.", "cheung": [{"vol": 1, "page": 210}], "aa": ["ch13.s10.p01", "ch13.s10.p02"]},
+    {"point": "The economic difficulty is collecting payment from users who cannot easily be excluded, and private supply is possible.", "cheung": [{"vol": 1, "page": 211}, {"vol": 1, "page": 213}], "aa": ["ch13.s10.p04", "ch13.s13.p01"]},
+    {"point": "Tying the public good to something chargeable is a standard private solution: broadcasters sell viewers' time to advertisers (Alchian and Allen), and books, admission tickets or a diamond's carat weight carry the shared value (Cheung).", "cheung": [{"vol": 1, "page": 211}, {"vol": 1, "page": 214}, {"vol": 1, "page": 217}], "aa": ["ch13.s13.p02", "ch13.s13.p03"]},
+    {"point": "Exclusion is the key to charging; both note clubs or ticketed venues that keep out non-payers.", "cheung": [{"vol": 1, "page": 213}, {"vol": 1, "page": 214}], "aa": ["ch13.s12.p03"]}
+  ],
+  "differences": [
+    {"point": "Alchian and Allen say a public good can become a congested shared good as use grows; Cheung insists that as long as the quantity is unchanged, crowding only lowers or raises each user's demand curve and never turns a public good into a private one.", "kind": "substance", "cheung": [{"vol": 1, "page": 214}], "aa": ["ch13.s11.p02"]},
+    {"point": "Alchian and Allen count police patrols, streets and parts of national defense as public goods or as having public-good features, and group community 'commons' with them; Cheung calls policing a poor example, citing post-war Hong Kong guards who protected only paying shops, and says publicly accessible beaches and toilets are private-use goods.", "kind": "substance", "cheung": [{"vol": 1, "page": 210}, {"vol": 1, "page": 211}], "aa": ["ch13.s10.p02", "ch13.s10.p03"]},
+    {"point": "Alchian and Allen frame the issue around free riding that shrinks investment, met by taxation, clubs and tie-ins; Cheung frames it around the seller's choice of how far to exclude, arguing that full exclusion is not optimal because unpriced enjoyment can raise the producer's own value.", "kind": "emphasis", "cheung": [{"vol": 1, "page": 218}, {"vol": 1, "page": 220}], "aa": ["ch13.s10.p04", "ch13.s12.p01"]},
+    {"point": "Cheung develops the vertical summation of marginal use values and the price-discrimination requirement for the Pareto condition, and attacks Samuelson's zero-marginal-cost argument; Alchian and Allen work by examples and lists of provision methods without diagrams or a summation rule.", "kind": "method", "cheung": [{"vol": 1, "page": 210}, {"vol": 1, "page": 212}], "aa": ["ch13.s10.p02", "ch13.s10.p04"]}
+  ],
+  "column_use": "Cite Cheung 卷一 pp. 209-214 against the claim that public goods must be supplied free or by government, and pp. 218-220 for why sellers leave some users unexcluded; use Alchian and Allen ch13.s13 for a plain account of advertising as the price of 'free' broadcasting; 李俊慧 L17.S1.P10 lists the ways of charging in four steps.",
+  "glossary_terms": ["共用品", "私用品", "隔離理論", "捆綁銷售", "價格分歧"],
+  "status": "ok",
+  "note": "Alchian and Allen chapter 3 (listed for this topic) treats externalities, not public goods; the public-good material is in ch13.s10-s13."
+}
+]

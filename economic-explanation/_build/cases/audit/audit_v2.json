@@ -1,0 +1,103 @@
+[
+ {
+  "id": "2.1-05",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "2.3-20",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "2.3-35",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "2.4-13",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "2.5-14",
+  "verdict": "substantive",
+  "faults": [
+   {
+    "field": "kind",
+    "kind": "not a case",
+    "note": "The barren Pacific island is a made-up example Stigler put to him in 1968 (vol. 2 p. 131), not a real island or episode. It is used only to show that rent can also be seen as a cost, which is a point about how two concepts are defined. Like the hypothetical TV monopoly just before it (pp. 130-131), it illustrates a definition and argues about no real situation. Under the rules, a stylised example that only illustrates a definition is not a case. The page text itself is paraphrased accurately."
+   }
+  ],
+  "fixed": {
+   "drop": true
+  }
+ },
+ {
+  "id": "2.5-21",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "2.6-02",
+  "verdict": "substantive",
+  "faults": [
+   {
+    "field": "kind",
+    "kind": "not a case",
+    "note": "On vol. 2 p. 147 the one-square-metre rice field is a counterfactual thought experiment. He offers it to show that the law of diminishing marginal productivity (邊際產量下降定律) has never been refuted. It has no place, no people and nothing that happened; it only supports a theorem. The rules exclude a stylised example that only illustrates a theorem. The paraphrase itself matches the page."
+   }
+  ],
+  "fixed": {
+   "drop": true
+  }
+ },
+ {
+  "id": "2.6-11",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "2.7-13",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "2.7-14",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "2.8-08",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "2.8-14",
+  "verdict": "minor",
+  "faults": [
+   {
+    "field": "place_time",
+    "kind": "other",
+    "note": "The entry says the passage was 'taken up again after an evening in 2001'. On vol. 2 p. 209 he says the question it raised troubled him for nearly twenty years. Then one evening in 2001 he recalled Bottomley's 1963 article on Tripolitania, and that led him to the answer. He did not return to the 1982 passage itself after that evening. The wording is loose rather than wrong."
+   },
+   {
+    "field": "kind",
+    "kind": "other",
+    "note": "This is a borderline case. The zero-transaction-cost world (p. 208) is a hypothetical used to criticise Coase's 1960 claim. It is kept as a case because he uses it to argue about a real phenomenon, why markets exist (p. 209), and pairs it with the historical claim that central planning lost to the market (p. 209). I have not recommended dropping it."
+   }
+  ],
+  "fixed": {
+   "place_time": "Hypothetical; a passage from his 1982 book answering Coase's 1960 claim. The question it raised occupied him for nearly twenty years, until an evening in 2001 when Bottomley's 1963 article pointed him to the answer."
+  }
+ }
+]

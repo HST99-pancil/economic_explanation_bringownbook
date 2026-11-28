@@ -1,0 +1,395 @@
+[
+ {
+  "term": "科學方法",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "解釋",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_def": [
+    {
+     "vol": 1,
+     "page": 48
+    }
+   ],
+   "cheung_more": [
+    {
+     "vol": 1,
+     "page": 37
+    },
+    {
+     "vol": 1,
+     "page": 71
+    },
+    {
+     "vol": 5,
+     "page": 190
+    },
+    {
+     "vol": 5,
+     "page": 192
+    }
+   ],
+   "note": "Chapter 1.1 gives the meaning in the body: p. 48 (a phenomenon counts as explained when theory, under stated conditions, says it will occur) and p. 71 (explanation traces an observed phenomenon back to the change in constraints). p. 37 is the 原序, where he limits science to 'why' and prints 'scientific explanation' after Carnap. 卷五 pp. 190-192 separates explanation that can predict from after-the-fact accounts."
+  },
+  "reason": "The preface page (p. 37) names the word and sets its scope but does not say what explaining is; p. 48 in chapter 1.1 does, and p. 71 restates it. Preface moved to cheung_more. Anchor and gloss unchanged."
+ },
+ {
+  "term": "現象",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "理論",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "li_differs checked against L02.S1.P10 and L14.S3.P15 and pp. 49, 63."
+ },
+ {
+  "term": "假說",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "命题 is the right word in 李俊慧; his few uses of 假说 are Friedman's hypothesis and 張五常's own preface."
+ },
+ {
+  "term": "公理",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "li_differs checked: one assumption plus one axiom in L02.S1.P16 and L08.S0.P01; several axioms on pp. 84-87, 242 and 卷五 p. 191."
+ },
+ {
+  "term": "武斷假設",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "含意",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "驗證含意",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "驗證條件",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "前提条件 accepted as nearest: 验证条件 and the test-tube example do not occur in 李俊慧."
+ },
+ {
+  "term": "局限條件",
+  "verdict": "correct",
+  "fixed": {
+   "li": {
+    "term": "局限条件",
+    "anchor": "L03.S3.P08",
+    "def_kind": "defined",
+    "more": [
+     "L08.S5.P02",
+     "L08.S5.P04",
+     "L07.S3.P03"
+    ]
+   }
+  },
+  "reason": "李俊慧 defines the term, with its English, in L03.S3.P08 (objective limits on behaviour, which must be real facts); L08.S5.P02 is a later restatement."
+ },
+ {
+  "term": "可能被事實推翻",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "Headword change agreed: the list form has no hits."
+ },
+ {
+  "term": "證實",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "關鍵驗證",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "li null agreed; 李俊慧's one 判决性 experiment (L11.S4.P04) is not a test between rival hypotheses."
+ },
+ {
+  "term": "套套邏輯",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_more": [
+    {
+     "vol": 1,
+     "page": 53
+    },
+    {
+     "vol": 1,
+     "page": 54
+    },
+    {
+     "vol": 1,
+     "page": 55
+    },
+    {
+     "vol": 1,
+     "page": 88
+    }
+   ],
+   "note": "p. 55 treats the Coase theorem as a tautology made useful by adding constraints and sums up the two extremes; p. 88: self-interest without specified constraints becomes tautological."
+  },
+  "reason": "p. 146 (taste changes) does not use the term; the gloss's Coase-theorem point is on p. 55, which was not cited."
+ },
+ {
+  "term": "互相矛盾",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "Headword change agreed: 前言不對後語 occurs once (p. 61), 互相矛盾 is the heading and recurs; the printed English stands beside the variant, as the note says."
+ },
+ {
+  "term": "特殊理論",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "其他因素不變",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "Headword change agreed (list form is a fragment; this form has more hits than 其他不變量)."
+ },
+ {
+  "term": "必要但非充分",
+  "verdict": "drop",
+  "fixed": {},
+  "reason": "Not a term of his: the standard logic phrase occurs once (卷二 p. 52), in passing in an investment argument, with no definition or discussion; 必要條件 and 充分條件 do not occur at all. The entry's def_kind 'explained' is not supported by the page."
+ },
+ {
+  "term": "實證科學",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "實證經濟學",
+  "verdict": "correct",
+  "fixed": {
+   "gloss": "He never defines the phrase: it occurs once in his own voice and otherwise only in the title of Friedman's 1953 essay. In that one use it means economics as tested explanation, where inferring the competitive criterion from known constraints separates able analysts from weak.",
+   "cheung_more": [],
+   "note": "Three occurrences in all (卷一 pp. 109, 234; 卷四 p. 62); the last two are only the title of Friedman's essay. No definition anywhere; his idea is carried by 實證科學 and 解釋. Kept because 李俊慧 gives it a whole lecture."
+  },
+  "reason": "Keep, since he does use it and the second book treats it at length, but pp. 234 and 卷四 62 only cite an essay title (removed from cheung_more). Gloss corrected: on p. 109 the skill named is deducing the competition criterion from the constraints, not identifying the constraints."
+ },
+ {
+  "term": "規範經濟學",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": "Absence confirmed: no hit for 規範, 規範經濟學 or 'normative' in any volume; pp. 37, 106-107 and 236 say what the note reports. li_differs checked against L05.S2.P05 and L05.S3.P06."
+ },
+ {
+  "term": "價值觀",
+  "verdict": "correct",
+  "fixed": {
+   "li_differs": "Both place value judgements outside science; 李俊慧 adds that once a standard is stipulated in advance (e.g. lower cost is better) analysis can answer 'should' relative to it, a step 張五常 does not take."
+  },
+  "reason": "The draft overstated the contrast: 李俊慧 also says value judgements are not science (L05.S2.P05); the real difference is his stipulated-standard step (L05.S3.P04-P06)."
+ },
+ {
+  "term": "可以觀察",
+  "verdict": "correct",
+  "fixed": {
+   "li": {
+    "term": "可以观察到",
+    "anchor": "L08.S3.P05",
+    "def_kind": "explained",
+    "more": [
+     "L08.S3.P04",
+     "L07.S3.P03",
+     "L08.S4.P08"
+    ]
+   }
+  },
+  "reason": "L08.S4.P08 is only the application to preferences. The general statement is L08.S3.P04-P05: mental factors cannot be checked by observation, so they must be tied to or replaced by observable constraints; L07.S3.P03 restates it."
+ },
+ {
+  "term": "概念",
+  "verdict": "correct",
+  "fixed": {
+   "li": {
+    "term": "概念",
+    "anchor": "L07.S1.P06",
+    "def_kind": "explained",
+    "more": [
+     "L07.S1.P08",
+     "L07.S1.P14"
+    ]
+   },
+   "note": "He never defines the word as such. 卷二 p. 24 calls useful economic concepts a kind of empirical law drawn from regularities of behaviour. 李俊慧's nearest passage (L07.S1.P06) makes the same point as p. 65: economic 均衡 is a concept, not an observable fact as in physics; P14 keeps it as a tool."
+  },
+  "reason": "L07.S1.P14 is weak (use of 非均衡 as a checking tool). L07.S1.P06 matches the cited page directly: equilibrium in economics is a borrowed concept, not a fact."
+ },
+ {
+  "term": "簡單",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_def": [
+    {
+     "vol": 1,
+     "page": 233
+    }
+   ],
+   "cheung_more": [
+    {
+     "vol": 1,
+     "page": 39
+    },
+    {
+     "vol": 1,
+     "page": 66
+    },
+    {
+     "vol": 1,
+     "page": 140
+    },
+    {
+     "vol": 4,
+     "page": 132
+    }
+   ],
+   "note": "p. 39 is the 原序, which only states the preference. Chapter 1.1 has a single sentence (p. 66: the simpler the reasoning and the implication, the more persuasive). The body statement matching the gloss is p. 233 (three-part structure, room for transaction costs; first said on p. 83). p. 140: theory is best kept simple. 卷四 p. 132: simple theory with complex variations, never both complex."
+  },
+  "reason": "Nothing better in chapter 1.1 than one sentence on p. 66, but the preface page does not carry the gloss's content (three foundations, room for transaction costs); p. 233 in chapter 1.9 does. Anchor 簡單的理論 also occurs on p. 233."
+ },
+ {
+  "term": "變量",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_more": [
+    {
+     "vol": 1,
+     "page": 72
+    },
+    {
+     "vol": 1,
+     "page": 139
+    },
+    {
+     "vol": 1,
+     "page": 140
+    },
+    {
+     "vol": 5,
+     "page": 207
+    }
+   ]
+  },
+  "reason": "The gloss's third class (observable in principle, marginal product) is on p. 140, not p. 139; added. Variant 變數 confirmed (卷一 pp. 132, 231)."
+ },
+ {
+  "term": "準確",
+  "verdict": "correct",
+  "fixed": {
+   "term": "精確性",
+   "variants": [
+    "精確",
+    "準確",
+    "準確性"
+   ],
+   "english": "precision (exactness)",
+   "def_kind": "defined",
+   "cheung_def": [
+    {
+     "vol": 1,
+     "page": 71
+    }
+   ],
+   "cheung_more": [
+    {
+     "vol": 1,
+     "page": 124
+    },
+    {
+     "vol": 1,
+     "page": 172
+    },
+    {
+     "vol": 2,
+     "page": 199
+    }
+   ],
+   "anchor": "精確性",
+   "note": "Group list form 準確 is used only in the everyday sense (p. 171: 準確性 of the banknote example). Every explicit statement uses 精確性: p. 71 (first, in chapter 1.1), p. 124, p. 172 and 卷二 p. 199, each saying precision rests on observers' agreement, not on the detail of the numbers. p. 171 prints 'not an exact science' for the critics' view."
+  },
+  "reason": "Keep, but under his word. The definition is stated with 精確性, first on p. 71 in chapter 1.1, earlier than pp. 171-172; 準確 itself is never defined."
+ },
+ {
+  "term": "否決前事的謬誤",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "模糊不清",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "非事實",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "無限制",
+  "verdict": "correct",
+  "fixed": {
+   "li": {
+    "term": "无限制",
+    "anchor": "L02.S1.P08",
+    "def_kind": "explained",
+    "more": [
+     "L02.S1.P04",
+     "L09.S3.P13"
+    ]
+   },
+   "li_differs": "In L02 李俊慧 states it as an endless list of joint consequences that can never all be tested, whereas 張五常 means open-ended alternative outcomes that no observation can deny; 李俊慧's price-control passage (L09.S3.P13) uses it in 張五常's sense."
+  },
+  "reason": "The claim that 李俊慧 gives no example is wrong: L09.S3.P13 applies 无限制 to the non-price criteria under price control, as 張五常 does on p. 64. The and/or contrast in L02 is real and kept."
+ },
+ {
+  "term": "推測",
+  "verdict": "correct",
+  "fixed": {
+   "def_kind": "defined",
+   "cheung_def": [
+    {
+     "vol": 1,
+     "page": 71
+    }
+   ],
+   "cheung_more": [
+    {
+     "vol": 1,
+     "page": 48
+    },
+    {
+     "vol": 1,
+     "page": 56
+    },
+    {
+     "vol": 5,
+     "page": 192
+    }
+   ],
+   "note": "p. 71 says in so many words what 推測 and 解釋 each are and notes his 1981 forecast for China depended on the constraint change staying stable. p. 48 first marks 推測 as distinct from 預測 (forecast) and equates it with explanation."
+  },
+  "reason": "p. 48 only asserts that prediction and explanation are the same; the definition the gloss paraphrases (seeing a change in constraints first and inferring what follows) is on p. 71."
+ }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "name_zh": "吉芬反論：麵包",
+    "name_en": "Giffen paradox: bread",
+    "kind": "others-work",
+    "place_time": "Place not stated; example Giffen put to Marshall, printed in the third edition (1895) of Marshall's book",
+    "phenomenon": "Bread is a staple. If its price falls sharply, consumers' purchasing power rises, they eat more meat and so buy less bread: price falls and quantity demanded falls. Such a good is called a Giffen good (吉芬物品), an inferior good (貧窮物品) pushed to the extreme.",
+    "constraint": "Competition between people for the good: a Giffen good can have no transaction price (成交價), so it could not be traded in a market or allocated by any non-market rule. Also, bread is a factor of production and so is bound by the law of diminishing marginal product (邊際產量下降定律).",
+    "conclusion": "The Giffen good would contradict the law of demand (需求定律), but he rules it out on logical grounds: it could exist only in a one-person Robinson Crusoe world, since competition between people eliminates it, and the law of diminishing marginal product also rules it out. He says Alchian, Stigler and Coase dismissed Giffen goods arbitrarily while leaving inferior goods standing, which he finds logically inconsistent, so he prefers his own two grounds.",
+    "problem_types": ["competition-criteria", "method-testing"],
+    "terms_zh": ["吉芬物品", "貧窮物品", "需求定律", "邊際產量下降定律", "成交價"],
+    "pages": [{"vol": 1, "from": 129, "to": 130}],
+    "anchor_terms": ["麵包", "吉芬", "魯濱遜"],
+    "source": "吉芬 (Sir Robert Giffen), as reported by 馬歇爾 (A. Marshall)",
+    "uncertain": ""
+  },
+  {
+    "name_zh": "修改《經濟解釋》減少關懷子女",
+    "name_en": "Revising the book cuts time spent on his children",
+    "kind": "observed",
+    "place_time": "The author himself, while revising 經濟解釋; date not stated",
+    "phenomenon": "While he is heavily revising 經濟解釋, the time cost he can measure in money goes up, and he spends less time asking after his children. He reads this as a fall in his care for them, which is a non-pecuniary good (非金錢物品).",
+    "constraint": "The higher time cost (代價) of his work, a pecuniary good that can be substituted for the non-pecuniary one.",
+    "conclusion": "In reply to Alchian, who wanted to keep utility because goods such as friendship and reputation cannot be measured in money: goods with no market price can still be handled through cost. By the substitution postulate (替換定理), price changes of pecuniary goods (金錢物品) can be used to predict choices about non-pecuniary goods, so utility is not needed.",
+    "problem_types": ["method-testing"],
+    "terms_zh": ["非金錢物品", "金錢物品", "替換定理", "代價", "功用"],
+    "pages": [{"vol": 1, "from": 131, "to": 131}],
+    "anchor_terms": ["子女們", "非金錢物品", "割愛"],
+    "source": "own",
+    "uncertain": ""
+  }
+]

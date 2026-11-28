@@ -1,0 +1,258 @@
+[
+ {
+  "term": "市場",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "受價",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "覓價",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "壟斷",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "自然壟斷",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "價格分歧",
+  "verdict": "correct",
+  "fixed": {
+   "gloss": "Selling the same good, in the same quantity, at different prices, where the price is the one tied directly to quantity. He sets aside the demand-elasticity explanation as hard to observe and contradicted by cases, explaining it by information costs together with idle resources (資源空置)."
+  },
+  "reason": "Gloss said he calls the elasticity account untestable; vol 3 pp.213, 278 and 282 say it is hard to observe and fails against the facts. Pages, English and 李俊慧 anchor check out."
+ },
+ {
+  "term": "無瑕價格分歧",
+  "verdict": "correct",
+  "fixed": {
+   "english": "perfect price discrimination"
+  },
+  "reason": "english_printed is set, so the English must be as printed on vol 3 p.211; the draft inserted '(first-degree)'. The page does also print 'first degree' for the Chinese variant."
+ },
+ {
+  "term": "捆綁銷售",
+  "verdict": "correct",
+  "fixed": {
+   "gloss": "Requiring buyers of one good to take another that common sense says would be sold separately. He rejects monopoly-leverage and price-discrimination readings of IBM's punch cards, explaining them as a use-related maintenance charge; bundling a public good with a private one also excludes non-payers.",
+   "li_differs": "李俊慧 treats bundling chiefly as a way to protect property in public goods and discusses Microsoft's IE; 張五常's IBM metering-and-maintenance analysis is not taken up."
+  },
+  "reason": "Gloss made variable proportion part of the meaning; vol 3 pp.219 and 228 count fixed-ratio full-line forcing as a tie-in too, and the varying ratio is a detail of the IBM case (p.220). li_differs reworded without a pronoun."
+ },
+ {
+  "term": "全線逼銷",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "一次性收費",
+  "verdict": "correct",
+  "fixed": {
+   "english": "lump-sum"
+  },
+  "reason": "Vol 3 p.123 prints only 'lump-sum' beside the term; with english_printed set the English should be as printed ('fee' is the reader's addition). 李俊慧 L16.S8.P02 is an approximate match (membership or entry fee) and li_differs says so correctly."
+ },
+ {
+  "term": "反托拉斯",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "掠奪性減價",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "零售價管制",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_more": [
+    {
+     "vol": 3,
+     "page": 151
+    }
+   ]
+  },
+  "reason": "Vol 3 p.152 only says the topic is dull and defers it to chapter 8; it adds nothing to the meaning. p.151 kept as the one place the noun form and the English are printed. No 李俊慧 treatment found (searched 零售價, 轉售價格, 限價)."
+ },
+ {
+  "term": "轉移算價",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "發明專利",
+  "verdict": "correct",
+  "fixed": {
+   "li_differs": "李俊慧 presents patents as a deserved entry barrier that rewards R&D; 張五常's argument that patents define research rights and limit rent dissipation is not taken up."
+  },
+  "reason": "Content confirmed on every page; li_differs reworded only to drop the pronoun, which the pages do not support."
+ },
+ {
+  "term": "商業秘密",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "知識資產",
+  "verdict": "correct",
+  "fixed": {
+   "gloss": "Knowledge viewed as wealth: he calls it today's most valuable store of accumulated wealth and a public good. Human knowledge cannot be valued by a transfer price, though patents and trade secrets can be traded; protection (patents, secrets, trademarks, copyright) raises exclusion and monopoly problems."
+  },
+  "reason": "Gloss said knowledge cannot be valued by sale; vol 2 p.105 limits that to knowledge embodied in people and says patent and trade-secret knowledge can be bought and sold. 李俊慧 match (information as an asset earning rent, L17.S1.P05) is approximate but the nearest."
+ },
+ {
+  "term": "名牌",
+  "verdict": "correct",
+  "fixed": {
+   "li": {
+    "term": "品牌",
+    "anchor": "L17.S2.P02",
+    "def_kind": "explained",
+    "more": [
+     "L13.S3.P04",
+     "L16.S4.P05"
+    ]
+   }
+  },
+  "reason": "L17.S2.P02 explains what a brand does (lets buyers recognise quality at lower information cost, with the trademark-ban example); L13.S3.P04 only lists brand building among ways to raise overhead rent. Vol 3 p.285 does carry the meaning (quality guarantee), so avoiding flagged p.284 is sound."
+ },
+ {
+  "term": "玉石定律",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "英式拍賣",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "荷式拍賣",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_more": []
+  },
+  "reason": "Vol 3 p.79 only uses the word as a speed comparison for futures trading. Headword and variant are right: the English sits beside the one-off form on p.78, the headword form is used on pp.77-79. No 李俊慧 treatment (L16.S7.P09 discusses auctions in general only)."
+ },
+ {
+  "term": "討價還價",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "擠迫",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "公用事業",
+  "verdict": "correct",
+  "fixed": {
+   "cheung_def": [
+    {
+     "vol": 3,
+     "page": 107
+    },
+    {
+     "vol": 3,
+     "page": 108
+    }
+   ],
+   "anchor": "公用事業",
+   "english_printed": {
+    "vol": 3,
+    "page": 103
+   },
+   "cheung_more": [
+    {
+     "vol": 1,
+     "page": 213
+    },
+    {
+     "vol": 1,
+     "page": 216
+    },
+    {
+     "vol": 2,
+     "page": 180
+    },
+    {
+     "vol": 3,
+     "page": 103
+    }
+   ],
+   "li_differs": "李俊慧 concludes these industries do need government monopoly operation because of easements; 張五常 says supply can be, and often is, privately run, with government needed only to handle the easements.",
+   "note": "Headword is the form he uses most (vol 3 pp.103-108). The earlier form 公共行業 (vol 1 pp.213, 216; vol 2 p.180) is printed with the same English but those pages give only the conventional falling-cost rationale; his own easement explanation is at vol 3 pp.107-108. English beside the headword is on vol 3 p.103."
+  },
+  "reason": "Vol 1 p.213 names the industries under the variant form and reports the textbook rationale; the gloss's main claim (easements) is on vol 3 pp.107-108, where the headword itself is printed. Definition moved there so headword, anchor and page agree; earlier pages kept in cheung_more. Added a real difference from 李俊慧 (note to L16.S4.P03)."
+ },
+ {
+  "term": "訊息費用",
+  "verdict": "correct",
+  "fixed": {
+   "def_kind": "explained"
+  },
+  "reason": "Vol 3 p.247 places the term (part of transaction costs, yet present for Crusoe) but does not say in so many words what it is; the nearest to a definition is the later remark on p.266, already in cheung_more. No earlier definition in vols 1-2 (checked vol 1 p.173, vol 2 pp.32, 68)."
+ },
+ {
+  "term": "專利集用",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "特許",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "造價",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "成本定律",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "類聚定律",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ },
+ {
+  "term": "攤數定律",
+  "verdict": "confirm",
+  "fixed": {},
+  "reason": ""
+ }
+]

@@ -1,0 +1,613 @@
+[
+ {
+  "code": "SELF",
+  "fixed": {
+   "agreements": [
+    {
+     "point": "The individual is the unit of analysis: firms, unions and governments do not choose, the people in them do.",
+     "cheung": [
+      {
+       "vol": 1,
+       "page": 85
+      },
+      {
+       "vol": 1,
+       "page": 86
+      }
+     ],
+     "aa": [
+      "ch03.s06.s01.p01",
+      "ch02.s15.p01"
+     ]
+    },
+    {
+     "point": "Self-interest in economics is not a moral charge and is compatible with serving others; both cite Smith's butcher, brewer and baker to show exchange for one's own gain benefits others.",
+     "cheung": [
+      {
+       "vol": 1,
+       "page": 78
+      },
+      {
+       "vol": 1,
+       "page": 91
+      }
+     ],
+     "aa": [
+      "ch01.s03.p01",
+      "ch01.s03.p02",
+      "ch01.s03.p04"
+     ]
+    },
+    {
+     "point": "Charity is explained from the same self-interest premise as other conduct rather than treated as a breach of it (though Alchian and Allen add that the market is not where charity is to be expected).",
+     "cheung": [
+      {
+       "vol": 1,
+       "page": 84
+      },
+      {
+       "vol": 1,
+       "page": 89
+      }
+     ],
+     "aa": [
+      "ch03.s07.s03.s03.p01"
+     ]
+    },
+    {
+     "point": "The theory is about behaviour, not about what people think or truly are: Cheung says the truth about human nature does not matter, only what is assumed, and Alchian and Allen say demand theory assumes actions, not thought processes.",
+     "cheung": [
+      {
+       "vol": 1,
+       "page": 88
+      },
+      {
+       "vol": 1,
+       "page": 90
+      }
+     ],
+     "aa": [
+      "ch05.s05.p01"
+     ]
+    }
+   ]
+  },
+  "why": "Agreement 1: add p.85 where the individual is stated as the first postulate. Agreement 3: A&A place charity outside the market, so reword. Agreement 4: drop the fused survival half (Alchian 1950 on market phenomena vs. honesty as a survival trait are different points).",
+  "source": "audit 2026-11-24"
+ },
+ {
+  "code": "METHOD",
+  "fixed": {
+   "agreements": [
+    {
+     "point": "A theory is not to be judged as true or false in itself but by whether its implications serve to explain or predict; abstraction and simplification do not by themselves weaken a theory.",
+     "cheung": [
+      {
+       "vol": 1,
+       "page": 56
+      },
+      {
+       "vol": 1,
+       "page": 66
+      },
+      {
+       "vol": 1,
+       "page": 67
+      }
+     ],
+     "aa": [
+      "ch02.s13.p01",
+      "ch02.s13.p02",
+      "ch05.s01.p03"
+     ]
+    },
+    {
+     "point": "Theory need not describe what goes on in people's heads: behaviour can conform to the theory's implications without the actors knowing it (Cheung's idiots who survive by building petrol stations beside roads; Alchian and Allen's rocks that obey physics).",
+     "cheung": [
+      {
+       "vol": 1,
+       "page": 58
+      }
+     ],
+     "aa": [
+      "ch05.s05.p01"
+     ]
+    },
+    {
+     "point": "A prediction that permits any outcome is empty and cannot be refuted (Cheung's 'unrestricted' implications, Alchian and Allen's 'may, might, could' statements). Both reach for price control to illustrate, but differently: Cheung to show that an open list of non-price criteria (queues, connections, force) is unrestricted, Alchian and Allen to show a useful statement that controls raise the probability of shortage and discrimination.",
+     "cheung": [
+      {
+       "vol": 1,
+       "page": 64
+      }
+     ],
+     "aa": [
+      "ch02.s09.p01",
+      "ch02.s09.p02"
+     ]
+    },
+    {
+     "point": "Analysis must be kept apart from the economist's own values; economists are human and often let preference pass as science.",
+     "cheung": [
+      {
+       "vol": 1,
+       "page": 45
+      },
+      {
+       "vol": 1,
+       "page": 46
+      }
+     ],
+     "aa": [
+      "ch02.s08.p01",
+      "ch02.s12.p01"
+     ]
+    }
+   ],
+   "differences": [
+    {
+     "point": "Cheung builds a full apparatus for refutability (tautology, four other untestable forms, modus tollens, the fallacy of denying the antecedent, test conditions that must be realistic), whereas Alchian and Allen give the subject a few paragraphs on deduction, reliability and empty 'may' statements.",
+     "kind": "emphasis",
+     "cheung": [
+      {
+       "vol": 1,
+       "page": 52
+      },
+      {
+       "vol": 1,
+       "page": 57
+      },
+      {
+       "vol": 1,
+       "page": 62
+      },
+      {
+       "vol": 1,
+       "page": 64
+      }
+     ],
+     "aa": [
+      "ch02.s07.p02",
+      "ch02.s09.p01"
+     ]
+    },
+    {
+     "point": "Cheung insists a theory is never established, only exposed to refutation and so far unrefuted, and may fall tomorrow; Alchian and Allen, answering the charge that theory is merely 'theoretical', call economic principles powerful, proven and reliable, though they also grant that every theory is wrong in some respects. The contrast is mainly one of wording and emphasis, since Cheung too calls an unrefuted implication 'confirmed'.",
+     "kind": "emphasis",
+     "cheung": [
+      {
+       "vol": 1,
+       "page": 56
+      },
+      {
+       "vol": 1,
+       "page": 72
+      }
+     ],
+     "aa": [
+      "ch02.s06.s02.p03",
+      "ch02.s13.p01",
+      "ch02.s13.p02"
+     ]
+    },
+    {
+     "point": "Alchian and Allen frame useful predictions as statements about raised or lowered probabilities; Cheung frames them as deterministic implications from a change in constraints (A implies B, tested by not-B implies not-A).",
+     "kind": "method",
+     "cheung": [
+      {
+       "vol": 1,
+       "page": 57
+      },
+      {
+       "vol": 1,
+       "page": 71
+      }
+     ],
+     "aa": [
+      "ch02.s09.p02"
+     ]
+    }
+   ]
+  },
+  "why": "Agreement 3: price control is used for opposite purposes, not shared. Difference 2: overstated; Cheung also calls surviving implications confirmed and A&A concede every theory is wrong somewhere; added ch02.s13.p02.",
+  "source": "audit 2026-11-24"
+ },
+ {
+  "code": "COST",
+  "fixed": {
+   "differences": [
+    {
+     "point": "On why cost rises with faster production, Alchian & Allen cite reserve equipment and diminishing marginal returns; 張五常 accepts those but stresses transaction costs and repeated set-up and trial-run costs as further causes.",
+     "kind": "emphasis",
+     "cheung": [
+      {
+       "vol": 2,
+       "page": 159
+      },
+      {
+       "vol": 2,
+       "page": 160
+      }
+     ],
+     "aa": [
+      "ch14.s17.p01"
+     ]
+    },
+    {
+     "point": "Alchian & Allen teach marginal reasoning through numbered tables of totals, marginals and averages and a token-allocation exercise; 張五常's cost chapter argues through everyday cases (a free film, a haircut, a backyard pool, a camera lens) with no tables.",
+     "kind": "method",
+     "cheung": [
+      {
+       "vol": 2,
+       "page": 116
+      },
+      {
+       "vol": 2,
+       "page": 117
+      },
+      {
+       "vol": 2,
+       "page": 118
+      },
+      {
+       "vol": 2,
+       "page": 119
+      }
+     ],
+     "aa": [
+      "ch07.s02.p01",
+      "ch07.s06.s01.p05"
+     ]
+    },
+    {
+     "point": "Both say a used asset is to be valued at what it could fetch now, not at its purchase price, but they develop the point differently: Alchian and Allen work out depreciation from current value with numbers (a car found to have belonged to a celebrity), while 張五常 tells how he himself underpriced a used camera lens by depreciating from what he paid, and draws the lesson that historical cost misleads only when information is lacking.",
+     "kind": "emphasis",
+     "cheung": [
+      {
+       "vol": 2,
+       "page": 119
+      }
+     ],
+     "aa": [
+      "ch03.s03.s06.p02"
+     ]
+    },
+    {
+     "point": "張五常 drops the labels short run and long run for cost, following Alchian: every input can be adjusted, what matters is the cost of adjusting faster, and after investment the distinction that counts is direct cost versus overhead. Alchian & Allen keep the two labels as a convenient shorthand, but ground them the same way (things are 'fixed' because faster change costs too much; the short run lasts until replacement investment) and use them for separate shutdown and entry thresholds. His target is the Marshallian one-input-variable construction, which Alchian & Allen do not teach.",
+     "kind": "terminology",
+     "cheung": [
+      {
+       "vol": 2,
+       "page": 152
+      },
+      {
+       "vol": 2,
+       "page": 157
+      }
+     ],
+     "aa": [
+      "ch08.s05.s01.p02",
+      "ch16.s14.p01",
+      "ch16.s16.p01"
+     ]
+    }
+   ],
+   "li": {
+    "coverage": "main",
+    "lectures": [
+     "L11"
+    ],
+    "position": "Lecture 11 restates 張五常's concept of cost as the highest forgone income, quoting his maxim that what has been spent is not cost, and works it through simple numbered choice tables. It elaborates two points he states only briefly: when forgone options are added (given up jointly) rather than compared (mutually exclusive), which he touches on p.116, and an information-cost account of why people still reckon with historical cost, which he draws from his camera-lens story (p.119).",
+    "key_claims": [
+     {
+      "claim": "Economic cost is the highest income forgone among the alternatives, unlike the accounting, historical or money-outlay sense used in daily life.",
+      "anchors": [
+       "L11.S1.P03",
+       "L11.S1.P07"
+      ]
+     },
+     {
+      "claim": "Options that are mutually exclusive are compared and only the highest counts, while options that must be given up together are summed, as with a student's tuition plus forgone wages.",
+      "anchors": [
+       "L11.S1.P11"
+      ]
+     },
+     {
+      "claim": "Historical cost is not cost because the past cannot be chosen again, and sunk cost is the same thing under another name; the 2003 SARS mask price rise shows sellers pricing by opportunity cost, not purchase cost.",
+      "anchors": [
+       "L11.S2.P03",
+       "L11.S2.P14"
+      ]
+     },
+     {
+      "claim": "People lean on historical cost because forgone income is costly to learn, so it serves as a rough estimate under high information costs.",
+      "anchors": [
+       "L11.S3.P01"
+      ]
+     }
+    ]
+   }
+  },
+  "why": "Difference 3 was not a contrast (Cheung's lens is an example of the error A&A warn against); reframed. Li's two 'extensions' are elaborations of points Cheung makes on p.116 and p.119.",
+  "source": "audit 2026-11-24"
+ },
+ {
+  "code": "INFO",
+  "fixed": {
+   "agreements": [
+    {
+     "point": "A brand name is a costly-to-maintain guarantee of quality whose value lies in lowering buyers' costs of judging what they buy.",
+     "cheung": [
+      {
+       "vol": 3,
+       "page": 284
+      },
+      {
+       "vol": 3,
+       "page": 285
+      }
+     ],
+     "aa": [
+      "ch25.s01.p01",
+      "ch25.s02.p01"
+     ]
+    },
+    {
+     "point": "Information is costly to get and to supply, and markets respond with arrangements that lower the cost: experts and dealers who inspect and guarantee in 張五常, advertising and brand names in Alchian and Allen.",
+     "cheung": [
+      {
+       "vol": 3,
+       "page": 255
+      },
+      {
+       "vol": 3,
+       "page": 266
+      }
+     ],
+     "aa": [
+      "ch25.s06.p01",
+      "ch25.s06.p02"
+     ]
+    },
+    {
+     "point": "Markets meet costly quality information with sorting arrangements rather than simply collapsing: dealers' checks and warranties keep used cars trading (張五常), and insurers classify risks by observable proxies (Alchian and Allen). The shared ground is the response, not the mechanism: Alchian and Allen accept that without classification adverse selection would undermine insurance, while 張五常 denies that hidden quality drives good used cars out.",
+     "cheung": [
+      {
+       "vol": 3,
+       "page": 255
+      }
+     ],
+     "aa": [
+      "ch34.s03.s04.p02",
+      "ch34.s03.s04.p03"
+     ]
+    }
+   ],
+   "differences": [
+    {
+     "point": "Alchian and Allen explain a manufacturer's minimum retail price as protection against discounters who free ride on full-service retailers' presale demonstration and fitting, with the guaranteed margin also serving as a penalty for cheating. This is the account 張五常 attributes to Telser (the textbook does not name him) and rejects: Hong Kong watch distributors fixed retail prices though watches need no demonstration, and he explains the practice as saving bargaining costs. He adds that Alchian shared his disagreement with Telser, so the contrast is with the textbook as written, not with Alchian's view as 張五常 reports it.",
+     "kind": "substance",
+     "cheung": [
+      {
+       "vol": 3,
+       "page": 282
+      }
+     ],
+     "aa": [
+      "ch24.s10.p05",
+      "ch24.s10.p06",
+      "ch24.s10.p08",
+      "ch24.s10.p09"
+     ]
+    },
+    {
+     "point": "Both hold that a single announced price saves transaction costs. Alchian and Allen, in a short passage on not charging separately for each customer's use of a clerk's time, treat one price for all as what rivalry among several sellers produces; 張五常 argues that among competing shops with idle staff and costly information the shop that refuses to haggle is eliminated first, so that one price holds where trade is brisk, where the owner is absent, or where a brand guards its quality image.",
+     "kind": "substance",
+     "cheung": [
+      {
+       "vol": 3,
+       "page": 280
+      },
+      {
+       "vol": 3,
+       "page": 281
+      },
+      {
+       "vol": 3,
+       "page": 282
+      },
+      {
+       "vol": 3,
+       "page": 285
+      }
+     ],
+     "aa": [
+      "ch25.s14.p01",
+      "ch25.s14.p02"
+     ]
+    },
+    {
+     "point": "Alchian and Allen apply asymmetric information and adverse selection to insurance and add in one sentence that the problem is present in every kind of exchange; 張五常 holds that starting from what each person knows yields little, analyses information costs through the features of goods instead, and reaches the opposite of the lemons conclusion (the goods whose quality is costliest to judge relative to price go first, so good used cars drive out bad), while expressly leaving adverse selection in insurance aside.",
+     "kind": "substance",
+     "cheung": [
+      {
+       "vol": 3,
+       "page": 252
+      },
+      {
+       "vol": 3,
+       "page": 253
+      },
+      {
+       "vol": 3,
+       "page": 256
+      }
+     ],
+     "aa": [
+      "ch34.s03.s04.p01",
+      "ch34.s03.s04.p02"
+     ]
+    },
+    {
+     "point": "For heterogeneous gems, Alchian and Allen stress selling arrangements that economize on inspection (De Beers' take-it-or-leave-it boxes); 張五常 stresses deliberate concealment by jade sellers and buyers, which raises information costs and is one reason a body of paid experts exists.",
+     "kind": "emphasis",
+     "cheung": [
+      {
+       "vol": 3,
+       "page": 264
+      },
+      {
+       "vol": 3,
+       "page": 267
+      },
+      {
+       "vol": 3,
+       "page": 268
+      }
+     ],
+     "aa": [
+      "ch25.s15.box01.p03",
+      "ch25.s15.box01.p04"
+     ]
+    }
+   ]
+  },
+  "why": "Agreement 3 hid that A&A accept the adverse-selection mechanism Cheung denies for used cars; difference 3 is a clash of conclusions (A&A: problem in all exchanges; Cheung: lemons reversed), so substance rather than method.",
+  "source": "audit 2026-11-24"
+ },
+ {
+  "code": "MONEY",
+  "fixed": {
+   "agreements": [
+    {
+     "point": "Money is there to serve trade as a measure of value, so what matters most is that its value stays stable. Alchian and Allen spell out the cost of instability as false price and interest-rate signals; 張五常 puts it as money existing to assist exchange.",
+     "cheung": [
+      {
+       "vol": 5,
+       "page": 154
+      },
+      {
+       "vol": 5,
+       "page": 160
+      }
+     ],
+     "aa": [
+      "ch42.s01.p01",
+      "ch42.s01.p05",
+      "ch42.s04.p07"
+     ]
+    },
+    {
+     "point": "Creating money to raise prices is a disguised tax that governments find convenient.",
+     "cheung": [
+      {
+       "vol": 5,
+       "page": 164
+      }
+     ],
+     "aa": [
+      "ch42.s02.p11",
+      "ch42.s05.p01"
+     ]
+    },
+    {
+     "point": "Interest rates rise with expected inflation, so the real rate is the money rate less expected (not realised) inflation; Alchian and Allen draw the corollary that inflation shifts wealth between creditors and debtors only to the extent that it was not anticipated.",
+     "cheung": [
+      {
+       "vol": 2,
+       "page": 31
+      }
+     ],
+     "aa": [
+      "ch42.s04.p06",
+      "ch42.s11.p03"
+     ]
+    }
+   ]
+  },
+  "why": "Agreement 3: Cheung vol.2 p.31 says only that rates embody expected inflation; the creditor/debtor corollary is A&A's alone, so attribute it to them.",
+  "source": "audit 2026-11-24"
+ },
+ {
+  "code": "DEMAND",
+  "fixed": {
+   "agreements": [
+    {
+     "point": "Both books set utility aside and read demand through the most a person would give up for a unit: Alchian and Allen's personal worth, Cheung's use value (用值).",
+     "cheung": [
+      {
+       "vol": 1,
+       "page": 130
+      },
+      {
+       "vol": 1,
+       "page": 148
+      }
+     ],
+     "aa": [
+      "ch03.s07.s03.p02",
+      "ch05.s05.s02.p04",
+      "ch05.s10.p02"
+     ]
+    },
+    {
+     "point": "A fixed per-unit charge such as shipping cost lowers the relative price of the higher-quality grade, so better fruit is sent away from where it is grown; Cheung credits the hypothesis to Alchian and extends it to garment quotas.",
+     "cheung": [
+      {
+       "vol": 1,
+       "page": 181
+      },
+      {
+       "vol": 1,
+       "page": 182
+      },
+      {
+       "vol": 1,
+       "page": 185
+      }
+     ],
+     "aa": [
+      "ch09.s02.p02",
+      "ch09.s02.p04",
+      "ch09.s02.p06"
+     ]
+    },
+    {
+     "point": "Apparent exceptions such as buying more at a high price because price signals quality are consistent with the law of demand once information is held constant, and explanations by differing tastes are unnecessary.",
+     "cheung": [
+      {
+       "vol": 1,
+       "page": 172
+      },
+      {
+       "vol": 1,
+       "page": 173
+      },
+      {
+       "vol": 1,
+       "page": 146
+      }
+     ],
+     "aa": [
+      "ch09.s03.p02",
+      "ch09.s02.p05"
+     ]
+    },
+    {
+     "point": "Actual elasticities of demand are generally not known.",
+     "cheung": [
+      {
+       "vol": 1,
+       "page": 163
+      }
+     ],
+     "aa": [
+      "ch08.s04.s02.box02.s01.p01"
+     ]
+    }
+   ]
+  },
+  "why": "Cheung's book is not a textbook",
+  "source": "review 2026-11-24"
+ }
+]

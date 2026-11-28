@@ -1,0 +1,56 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "ok", "reason": ""},
+    {"index": 1, "verdict": "ok", "reason": ""},
+    {"index": 2, "verdict": "ok", "reason": ""},
+    {"index": 3, "verdict": "ok", "reason": ""},
+    {"index": 4, "verdict": "ok", "reason": ""},
+    {"index": 5, "verdict": "ok", "reason": ""},
+    {"index": 6, "verdict": "ok", "reason": ""},
+    {"index": 7, "verdict": "ok", "reason": ""},
+    {"index": 8, "verdict": "ok", "reason": ""},
+    {
+      "index": 9,
+      "verdict": "fix",
+      "reason": "The phenomenon is worded correctly as an inference, but the uncertain note covers only the union. On p. 204 the government limit on licence numbers is equally something the analysis led him to think of; the only thing stated as fact is that licences have a market price. With kind set to observed, the note should say so.",
+      "fixed": {
+        "uncertain": "Both the membership-limiting union and the government limit on licence numbers are given as what the fishery analysis led him to expect, not as reported observations; the only thing stated as fact is that boat licences carry a market price."
+      }
+    },
+    {"index": 10, "verdict": "ok", "reason": ""},
+    {"index": 11, "verdict": "ok", "reason": ""},
+    {"index": 12, "verdict": "ok", "reason": ""},
+    {"index": 13, "verdict": "ok", "reason": ""},
+    {"index": 14, "verdict": "ok", "reason": ""},
+    {"index": 15, "verdict": "ok", "reason": ""},
+    {"index": 16, "verdict": "ok", "reason": ""},
+    {"index": 17, "verdict": "ok", "reason": ""},
+    {"index": 18, "verdict": "ok", "reason": ""},
+    {"index": 19, "verdict": "ok", "reason": ""},
+    {
+      "index": 20,
+      "verdict": "fix",
+      "reason": "Timing misstated: p. 219 says the bomb fell in 1945 and that thirty years later the weapons developed and built were reportedly enough to destroy mankind several times; it does not say this was reached within thirty years. The place_time field already has it right.",
+      "fixed": {
+        "phenomenon": "The twentieth century saw several man-made catastrophes. The people's communes cost countless lives, beside which Hong Kong's rent control was a small matter. An atomic bomb exploded over Japan in 1945, and thirty years later the nuclear weapons that had been developed and built were reportedly enough to destroy mankind several times over."
+      }
+    }
+  ],
+  "missed": [
+    {
+      "name_zh": "交易費用是零的世界：不需要市場",
+      "name_en": "A world of zero transaction costs needs no market",
+      "kind": "stylised",
+      "place_time": "Hypothetical; a passage from his 1982 book answering Coase's 1960 claim, taken up again after an evening in 2001",
+      "phenomenon": "He imagines transaction costs in the broad sense truly at zero: what consumers want would be known exactly for free, information would be gathered and sorted for free, labour and other inputs would be steered for free into just the output wanted, and an arbitrator would settle each person's income for free under whatever sharing rule all had agreed to. Coase's result would then come about with no market price at all. He adds that much writing in the first half of the twentieth century held that central direction under socialism would be more efficient than the market, a view that later history overturned.",
+      "constraint": "Transaction costs assumed to be zero in the broad sense, where Coase had assumed clearly delineated rights together with zero transaction costs.",
+      "conclusion": "The gain from exchange cannot by itself explain why markets exist: at zero transaction costs a larger gain could be had without a market, so the existence of markets shows that transaction or institution costs (制度費用) exist. Since the costs of delineating rights, passing on information, setting prices, measuring and contracting all arise because of the market, the puzzle is which costs the market saves; it took him nearly twenty years, and his answer at the end of the section is rent dissipation (租值消散). He reports that Coase and Arrow later agreed with the passage.",
+      "problem_types": ["externality-social-cost", "institutional-change"],
+      "terms_zh": ["交易費用", "制度費用", "市價", "租值消散"],
+      "pages": [{"vol": 2, "from": 208, "to": 209}, {"vol": 2, "from": 211, "to": 211}],
+      "anchor_terms": ["拍賣官", "仲裁者", "社會主義"],
+      "source": "own",
+      "uncertain": "The same question is printed as the chapter epigraph on p. 189, a page flagged for checking against the scan; the entry relies on pp. 208-209 and 211 only."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "ok", "reason": ""},
+    {"index": 1, "verdict": "ok", "reason": "Checked against pp. 207-208, 216 and the appendix pp. 235-238: numbers (about 200 pots, cost 40, average 55, range 20-80, 8 pm to 3:30 am, 5 a pot the year before, 10 February 1984) all as printed."},
+    {"index": 2, "verdict": "ok", "reason": ""},
+    {"index": 3, "verdict": "ok", "reason": "Short but a real market practice used to draw the cost-difference line; meets the definition."},
+    {"index": 4, "verdict": "fix", "reason": "Text says the high-rent shop 'may' charge more, not that it does; and the last observation is of an identical good with a definitely higher cost selling for less, with no 'outlet' mentioned. He also says such cases are not without explanation.",
+     "fixed": {"phenomenon": "An identical, genuine watch of the same model is sold in shops paying very different rents, and the high-rent shop may charge more. Yet price gaps are often out of step with rent gaps, and sometimes a good that is certainly identical and certainly has the higher cost sells at the lower price."}},
+    {"index": 5, "verdict": "fix", "reason": "The page gives a reason (space and service) only for the air fare. For the hospital ward it just says 'likewise not discrimination'; the stated ward reason was supplied by the reader.",
+     "fixed": {"constraint": "For the air fare: a first-class seat takes more than twice the space of an economy seat and the service is far better. For the hospital ward no reason is stated."}},
+    {"index": 6, "verdict": "ok", "reason": ""},
+    {"index": 7, "verdict": "ok", "reason": ""},
+    {"index": 8, "verdict": "ok", "reason": "Short but a distinct situation with Alchian's claim and Cheung's rebuttal; not a duplicate of the coupon or stamp entries."},
+    {"index": 9, "verdict": "ok", "reason": "Distinct from the credit-card and stamp entries; keep."},
+    {"index": 10, "verdict": "ok", "reason": ""},
+    {"index": 11, "verdict": "ok", "reason": "p. 229 (outside this half) read for this entry; the ticket-booklet detail and the Burstein comparison are there as stated."},
+    {"index": 12, "verdict": "ok", "reason": "Short but a real pricing practice used to illustrate second-degree discrimination."},
+    {"index": 13, "verdict": "fix", "reason": "The final clause of the conclusion ('so the case does not need differing elasticities') is not on the page: he questions the usual elasticity account of cheap exports, then reports the rebate finding, without drawing the inference in words. The uncertain note is accurate and claims nothing beyond a marked presumption.",
+     "fixed": {"conclusion": "On inquiry he found the lower price is due to the mainland's export tax rebate. He sets this beside the common view that exports are cheaper because export demand is more elastic, which he has just questioned; he does not spell out the inference further."}},
+    {"index": 14, "verdict": "fix", "reason": "'Although rents and wages in Japan were much higher' reverses the sense. The text says the camera cost more in Japan, BUT Japan's rents and wages were then much higher, i.e. a cost difference that could account for the gap; the grey imports are then offered as the clearer evidence. Also 'sometimes' the agent's boss knowingly looks away, and the price is sometimes below historical cost.",
+     "fixed": {"phenomenon": "The same brand and model of Japanese camera cost more in Japan than in Hong Kong, but he notes that Japan's rents and wages were then much higher than Hong Kong's. The clearer sign was the repeated appearance in Hong Kong of grey imports (水貨): genuine goods, much cheaper, not brought in through the official agent and without the agent's warranty, though the maker still honoured repairs. When a new model was due and old stock was too large, Japanese makers did not sell it off cheaply at home, to protect image and the home market, but sent it abroad, sometimes below historical cost and not openly, to avoid complaints from agents; it often passed through the agents' own firms, with the boss sometimes knowingly looking away while staff earned extra. The same grey goods never lasted long."}},
+    {"index": 15, "verdict": "ok", "reason": ""},
+    {"index": 16, "verdict": "ok", "reason": ""},
+    {"index": 17, "verdict": "fix", "reason": "Conclusion garbles the discount range: the page says discounting from 10% off down to 90% off (九折 to 一折) so that the cabin fills earns more than any single price.",
+     "fixed": {"conclusion": "Seat vacancy causes price discrimination: with marginal cost unknowable the airline takes whatever it can get, and a spread of discounts from 10% off down to 90% off that fills the cabin yields more than any single price, which would in any case be hard to estimate. Cancelling or merging thin flights raises crowding and narrows the discount range, so a rising cancellation rate together with shrinking discounts is evidence for the vacancy explanation."}},
+    {"index": 18, "verdict": "ok", "reason": "p. 242 (outside this half) read for this entry; figures (50 to 200 pounds, two shows, half an hour) as printed."},
+    {"index": 19, "verdict": "fix", "reason": "Range pp. 220-223 and 225 is right (p. 224 only contrasts other cases with the cards). One supplied detail: 'mechanical' meters. The page says only that metering devices of the time were not advanced, hard to apply to computers, and reportedly could be turned back by outsiders. Note also the book calls the leased machines computers (電腦) throughout; 'machines' is the reader's wording.",
+     "fixed": {"constraint": "Use intensity, and hence maintenance needs, varied greatly among users paying the same rent; metering devices of the time were not advanced, hard to apply to the computers, and reportedly could be turned back by outsiders; charging for repair by staff time would invite disputes over hours and parts prices, and periodic maintenance contracts would draw complaints from light users"}},
+    {"index": 20, "verdict": "fix", "reason": "Place supplied: the page does not say where the eyelet machine or the mimeograph tie-ins were. The United States appears only as where he was writing in the 1960s, when stencils could be bought freely.",
+     "fixed": {"place_time": "Place of the two tie-ins not stated; raised by colleagues when he studied the IBM case. By the 1960s, when he was writing in the United States, mimeograph stencils were no longer tied"}},
+    {"index": 21, "verdict": "ok", "reason": "p. 226 (just outside this half) read for this entry. Mainland China is mentioned on p. 224 (empty cartridges shipped there), so the marked presumption is reasonable."}
+  ],
+  "missed": [
+    {
+      "name_zh": "商場攤檔的名牌假貨討價還價",
+      "name_en": "Bargaining for identical fake branded goods at mall stalls",
+      "kind": "observed",
+      "place_time": "",
+      "phenomenon": "In one shopping mall different stalls sell the same fake branded goods, and sometimes a single stall sells the same item; after bargaining, different customers end up paying very different prices.",
+      "constraint": "not stated",
+      "conclusion": "Bargaining cannot occur without price discrimination, and without price discrimination there would be no bargaining; he defers the analysis to chapter 8.",
+      "problem_types": ["price-discrimination", "pricing-arrangement"],
+      "terms_zh": ["討價還價", "價格分歧", "名牌假貨"],
+      "pages": [{"vol": 3, "from": 208, "to": 208}],
+      "anchor_terms": ["攤檔", "名牌假貨"],
+      "source": "own",
+      "uncertain": ""
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+ {
+  "id": "3.6-06",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "3.7-06",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "3.7-13",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "3.7-36",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "3.7-39",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "3.8-11",
+  "verdict": "minor",
+  "faults": [
+   {
+    "field": "phenomenon",
+    "kind": "wrong person",
+    "note": "The entry has Arrow pointing out that the insured become less careful, 'for example taking less care against fire'. On p. 256 the fire-insurance example (and the arsonist case) is the author's own gloss defining moral hazard (道德風險) in general; the page also says the idea did not originate with Arrow, he only made it popular. Arrow's own point, as reported, concerns medical insurance (less attention to health, seeing doctors more readily) and the rise in US medical costs."
+   }
+  ],
+  "fixed": {
+   "phenomenon": "Arrow raised two information asymmetries in medical insurance. First, buyers know their own health better than the insurer, so insurers draw customers who lean towards poor health: adverse selection (不利的選擇). Second, moral hazard (道德風險), an idea not his own but one he made popular: once insured, people may pay less attention to their health or see doctors more readily (the author glosses the general idea with someone who buys fire insurance and takes less care against fire). Arrow noted that American medical costs rose sharply as government pushed medical insurance."
+  }
+ },
+ {
+  "id": "3.8-12",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "3.8-25",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "3.8-40",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "3.8-46",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "3.8-51",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "3.8-59",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ }
+]

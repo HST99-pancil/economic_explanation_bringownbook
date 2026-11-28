@@ -1,0 +1,48 @@
+{
+  "entries": [
+    {
+      "index": 22,
+      "verdict": "fix",
+      "reason": "The uncertain note can be settled from p. 226: the HK$1,300 is a flat monthly charge that covers the first 10,000 copies, since he adds that a user printing fewer than 10,000 pays more than 12 fen a page, and that copies beyond 10,000 cost 6 fen. The constraint (the meter 'makes per-page charging possible') and the conclusion's 'price is again set first' are the reader's inferences; the page only mentions the meter and says the cost again comes to about 12 fen a page.",
+      "fixed": {
+        "phenomenon": "The maker supplies the machine free for a flat HK$1,300 a month and fits a meter that outsiders cannot turn back. The flat charge covers up to 10,000 copies a month with no further fee, which he reckons at about RMB 0.12 a page again; a user printing fewer than 10,000 therefore pays more than that per page, and copies beyond 10,000 are charged at half the per-page price (6 fen). The customer buys the paper; the supplier provides all maintenance, toner and drums. These fast, durable machines are mainly for shops in the copying business.",
+        "constraint": "not stated; the text only notes the meter that outsiders cannot reset",
+        "conclusion": "The cost per page again comes out at about RMB 0.12, the same figure as for small printers. Halving the price above 10,000 copies is meant to encourage heavier use, and even at 6 fen a page the maker still collects a sizeable rent (租值).",
+        "uncertain": ""
+      }
+    },
+    {
+      "index": 23,
+      "verdict": "fix",
+      "reason": "The last clause of the conclusion ('as the tie-in law requires') is not on pp. 226-227; the page stops at the finding about software and other makers' inks, and links the case to the printers only through the section heading.",
+      "fixed": {
+        "conclusion": "His investigation found that the makers' advantage lies in the printer's software, not in the ink as they claim; he presents the case as a tie-in of the same kind as the printers and toner."
+      }
+    },
+    {"index": 24, "verdict": "ok", "reason": ""},
+    {"index": 25, "verdict": "ok", "reason": ""},
+    {"index": 26, "verdict": "ok", "reason": ""},
+    {"index": 27, "verdict": "ok", "reason": ""},
+    {"index": 28, "verdict": "ok", "reason": ""},
+    {"index": 29, "verdict": "ok", "reason": ""},
+    {
+      "index": 30,
+      "verdict": "fix",
+      "reason": "The page gives both the practice and its cause conditionally (hearsay, then 'if so'). The conclusion keeps the condition but the constraint states the price swings as fact. The information-cost tag has no support in this passage.",
+      "fixed": {
+        "constraint": "Conditional on the hearsay being right: large and frequent swings in the relative prices of different metal raw materials, which would leave metal products often hot or slow-moving",
+        "problem_types": ["pricing-arrangement"]
+      }
+    },
+    {"index": 31, "verdict": "ok", "reason": ""},
+    {"index": 32, "verdict": "ok", "reason": ""},
+    {"index": 33, "verdict": "ok", "reason": "Kept separate from the nickel entry: different traders and goods, and the text presents it as the practice his father's shop copied."},
+    {"index": 34, "verdict": "ok", "reason": ""},
+    {"index": 35, "verdict": "ok", "reason": ""},
+    {"index": 36, "verdict": "ok", "reason": ""},
+    {"index": 37, "verdict": "ok", "reason": ""},
+    {"index": 38, "verdict": "ok", "reason": ""},
+    {"index": 39, "verdict": "ok", "reason": ""}
+  ],
+  "missed": []
+}

@@ -1,0 +1,500 @@
+[
+  {
+    "name_zh": "有線電視節目收費",
+    "name_en": "Pricing a cable television programme",
+    "kind": "stylised",
+    "place_time": "",
+    "phenomenon": "Two viewers watch the same cable programme without disturbing each other and value it at 2 and 3 yuan. A single price of 2 collects 4 in total; a price of 3 collects only 3 because one viewer drops out. Collecting the summed 5 would require charging each viewer a different price.",
+    "constraint": "Price discrimination (價格分歧) is very costly because the station cannot easily learn each viewer's marginal use value (邊際用值); charging for a public good also requires excluding nonpayers.",
+    "conclusion": "Without discrimination the programme's output is cut back; for a public good (共用品), whose market demand is summed vertically (向上直加), a uniform price cannot meet the old Pareto condition unless all demanders are identical. He adds that free-to-air TV charges indirectly through the viewing time spent on advertisements, and that when transaction costs are low enough public goods will be sold with price discrimination.",
+    "problem_types": [
+      "public-goods",
+      "pricing-arrangement",
+      "information-cost"
+    ],
+    "terms_zh": [
+      "共用品",
+      "價格分歧",
+      "邊際用值",
+      "向上直加",
+      "帕累托條件"
+    ],
+    "pages": [
+      {
+        "vol": 1,
+        "from": 210,
+        "to": 211
+      }
+    ],
+    "anchor_terms": [
+      "電視節目",
+      "電視台",
+      "無線的電視"
+    ],
+    "source": "own",
+    "uncertain": ""
+  },
+  {
+    "name_zh": "公廁與海灘",
+    "name_en": "Public toilets and beaches",
+    "kind": "observed",
+    "place_time": "Hong Kong; an unnamed economist's newspaper article some twenty-odd years before the writing",
+    "phenomenon": "An economist writing in a Hong Kong newspaper gave public toilets as an example of a public good. Cheung notes that toilets are government-built, free and for public use, but cannot be used concurrently; a beach is open to the public, yet one person lying in the sun keeps others off that spot.",
+    "constraint": "not stated; the distinction he draws is between concurrent use (同用) and exclusive use (獨用), not who owns or provides the good.",
+    "conclusion": "Both are private goods (私用品). Private goods can be publicly owned and public goods privately owned; public provision does not make something a public good.",
+    "problem_types": [
+      "public-goods"
+    ],
+    "terms_zh": [
+      "私用品",
+      "共用品",
+      "同用",
+      "獨用"
+    ],
+    "pages": [
+      {
+        "vol": 1,
+        "from": 210,
+        "to": 210
+      }
+    ],
+    "anchor_terms": [
+      "公廁",
+      "海灘"
+    ],
+    "source": "某經濟學者 (unnamed)",
+    "uncertain": ""
+  },
+  {
+    "name_zh": "密爾的燈塔與薩繆爾森的零邊際費用",
+    "name_en": "Mill's lighthouse and Samuelson's zero marginal cost",
+    "kind": "others-work",
+    "place_time": "Lighthouse at sea; Mill (1848), followed by Sidgwick, Pigou and Samuelson",
+    "phenomenon": "Mill's lighthouse guides ships past rocks at night, but the ships then sail away without paying, so Mill judged private lighthouses unprofitable and wanted government help to enforce charges; Sidgwick and Pigou wanted government to build lighthouses and offer them free. Samuelson added that even if charging were easy it should not be done, since serving one more ship costs nothing and a charge would make some ships change course.",
+    "constraint": "Difficulty of collecting from ships once served (Mill); zero marginal cost of serving an extra ship (Samuelson).",
+    "conclusion": "Cheung says the literature holds two contradictory views of charging for public goods: full price discrimination to reach the Pareto condition, versus charging nothing because marginal cost is zero. He grants that pricing below average cost means private losses and pricing at or above it exceeds marginal cost, but calls the no-charge, subsidise-and-regulate prescription a value judgment that cannot explain market phenomena, though it can explain the behaviour of some politicians and economists.",
+    "problem_types": [
+      "public-goods",
+      "government-regulation"
+    ],
+    "terms_zh": [
+      "燈塔",
+      "邊際費用",
+      "共用品",
+      "帕累托條件"
+    ],
+    "pages": [
+      {
+        "vol": 1,
+        "from": 211,
+        "to": 212
+      }
+    ],
+    "anchor_terms": [
+      "燈塔",
+      "密爾",
+      "薩繆爾森"
+    ],
+    "source": "J. S. Mill; P. A. Samuelson",
+    "uncertain": ""
+  },
+  {
+    "name_zh": "戰後香港商店護衛與廣州保安",
+    "name_en": "Private guards for shops in postwar Hong Kong and security in Guangzhou",
+    "kind": "historical",
+    "place_time": "Hong Kong shortly after World War II; Guangzhou, 1947",
+    "phenomenon": "With public order poor and government policing inadequate in postwar Hong Kong, his father's shop and several neighbouring shops jointly hired guards; some shops did not pay, and when robberies happened the guards did not protect them. In Guangzhou in 1947 wealthy households commonly subsidised the government's security personnel, and poor households went unprotected.",
+    "constraint": "Protection could be withheld from those who did not pay, so nonpayers were excluded.",
+    "conclusion": "Public security, Lindahl's example of a public good, is not a good one: in these cases it became a private good of the rich.",
+    "problem_types": [
+      "public-goods"
+    ],
+    "terms_zh": [
+      "公安服務",
+      "共用品",
+      "私用品"
+    ],
+    "pages": [
+      {
+        "vol": 1,
+        "from": 211,
+        "to": 211
+      }
+    ],
+    "anchor_terms": [
+      "護衛",
+      "廣州",
+      "保安人員"
+    ],
+    "source": "own",
+    "uncertain": ""
+  },
+  {
+    "name_zh": "香港海底隧道與公共行業",
+    "name_en": "Hong Kong cross-harbour tunnel and public utilities",
+    "kind": "observed",
+    "place_time": "Hong Kong cross-harbour tunnel; public utilities generally, at the time of writing",
+    "phenomenon": "On Samuelson's reasoning an uncongested tunnel should be free because one more car costs almost nothing, which leaves government to build it. The same reasoning puts electricity, gas and telephones, industries whose average cost falls as output rises, under government operation or price regulation, and most such public utilities (公共行業) are regulated today.",
+    "constraint": "Near-zero marginal cost of serving another user, and average cost falling as output rises.",
+    "conclusion": "He calls the argument economists' nonsense that suits power-hungry governments. Industries whose average cost keeps falling with output often have a public-good aspect when viewed by number of users, since cost per user falls as users increase.",
+    "problem_types": [
+      "public-goods",
+      "government-regulation"
+    ],
+    "terms_zh": [
+      "公共行業",
+      "平均成本",
+      "邊際費用",
+      "共用品"
+    ],
+    "pages": [
+      {
+        "vol": 1,
+        "from": 212,
+        "to": 213
+      }
+    ],
+    "anchor_terms": [
+      "海底隧道",
+      "公共行業",
+      "煤氣"
+    ],
+    "source": "own",
+    "uncertain": ""
+  },
+  {
+    "name_zh": "鋼琴演奏與演奏廳座位",
+    "name_en": "Piano recital and concert-hall seats",
+    "kind": "stylised",
+    "place_time": "A pianist performing in a concert hall; no date",
+    "phenomenon": "A pianist is paid through a manager, and that income is why he practises daily; his music is a public good and tickets exclude nonpayers. With seats of equal quality the promoter sets the single price he expects to maximise total revenue, so buyers pay alike though their marginal values differ and the hall may not fill; with low enough transaction costs he would price-discriminate, raising revenue and filling the hall given enough demand. Seats, however, are private goods: at one price for equal seats, equalising marginal values would need some buyers to buy several seats (one person taking three and sitting in the middle), whereas different prices for different-quality seats bring buyers' values closer and are not price discrimination.",
+    "constraint": "Cost of excluding nonpayers (tickets) and the transaction cost of price discrimination (價格分歧).",
+    "conclusion": "Public goods can be produced privately, so there is no case for government to fund pianists, and unequal marginal values across users are not peculiar to public goods. The same performance is a public good from one angle (demand summed vertically, 向上直加) and a private good from another (seats summed horizontally, 向右橫加); which to use depends on the behaviour being explained. Equal marginal values across buyers would require equal prices for equal seats plus repeated identical performances.",
+    "problem_types": [
+      "public-goods",
+      "pricing-arrangement"
+    ],
+    "terms_zh": [
+      "隔離",
+      "價格分歧",
+      "向上直加",
+      "向右橫加",
+      "邊際用值"
+    ],
+    "pages": [
+      {
+        "vol": 1,
+        "from": 213,
+        "to": 213
+      },
+      {
+        "vol": 1,
+        "from": 215,
+        "to": 216
+      }
+    ],
+    "anchor_terms": [
+      "鋼琴",
+      "演奏廳",
+      "座位"
+    ],
+    "source": "own",
+    "uncertain": ""
+  },
+  {
+    "name_zh": "薩繆爾森課本的捆綁銷售",
+    "name_en": "Samuelson's textbook as a bundled sale",
+    "kind": "observed",
+    "place_time": "Samuelson's textbook Economics, a worldwide bestseller in its day",
+    "phenomenon": "Each copy of Samuelson's textbook is a private good while the ideas in it are public; by selling his ideas tied to the books he grew rich, and then won the Nobel prize partly for arguing against private production of public goods.",
+    "constraint": "Ideas alone cannot easily be fenced off from nonpayers; tying them to a private good makes exclusion cheap.",
+    "conclusion": "Bundling a public good with a private good is a good way to keep nonpayers out and lowers transaction costs (交易費用); he uses the case, with irony, against Samuelson's own position.",
+    "problem_types": [
+      "public-goods",
+      "pricing-arrangement"
+    ],
+    "terms_zh": [
+      "捆綁銷售",
+      "隔離",
+      "共用品",
+      "交易費用"
+    ],
+    "pages": [
+      {
+        "vol": 1,
+        "from": 213,
+        "to": 214
+      }
+    ],
+    "anchor_terms": [
+      "課本",
+      "捆綁"
+    ],
+    "source": "own",
+    "uncertain": ""
+  },
+  {
+    "name_zh": "火車空位",
+    "name_en": "The last empty seat on a train",
+    "kind": "stylised",
+    "place_time": "",
+    "phenomenon": "A train is almost full with one empty seat, and carrying one more passenger costs almost nothing. Tickets are sold in advance, so price discrimination is hard; a near-zero fare would bring heavy losses, while a fare that avoids loss is far above marginal cost and breaks the traditional Pareto condition. Several eminent economists therefore said fares must be regulated or the railway run by government, and this is said to be why utilities such as water, electricity and gas face heavy intervention.",
+    "constraint": "Near-zero marginal cost of an extra passenger; advance ticket sales make price discrimination difficult.",
+    "conclusion": "He asks whether this is a reason or an excuse. Moving from demand for the train to demand for individual seats shifts from a public good to a private good, from vertical to horizontal summation, and marginal supply cost then falls fast; he defers natural monopoly (自然壟斷) and uses the case only to expose a misleading argument.",
+    "problem_types": [
+      "public-goods",
+      "government-regulation"
+    ],
+    "terms_zh": [
+      "邊際成本",
+      "自然壟斷",
+      "公共行業",
+      "價格分歧"
+    ],
+    "pages": [
+      {
+        "vol": 1,
+        "from": 216,
+        "to": 216
+      }
+    ],
+    "anchor_terms": [
+      "火車",
+      "空位",
+      "車票"
+    ],
+    "source": "好些大師 (unnamed)",
+    "uncertain": ""
+  },
+  {
+    "name_zh": "鑽石與蘋果：以私用特質作價",
+    "name_en": "Diamonds and apples: pricing by the private attribute",
+    "kind": "stylised",
+    "place_time": "",
+    "phenomenon": "Admiring a diamond is shared use while wearing it is exclusive use, so a diamond sale is in effect a bundled sale; the market prices diamonds by carat, with the value of being admired counted in that price. Likewise an apple can be eaten (private) or looked at (shared); the market prices the eating, and the looking side is worth little and economists have ignored it.",
+    "constraint": "Cost of excluding nonpayers: pricing by the private attribute excludes them easily, unlike a recital that needs ticket checkers at the door.",
+    "conclusion": "Markets usually price by the private attribute to save transaction costs, so the demand law for private goods can tacitly include public-good benefits or harms, provided their quality and quantity are held constant. Where valuable shared aspects cannot be measured or nonpayers cannot be excluded, there may be no market transaction at all. The traditional horizontal summing of demand reflects exclusion costs, not a scarcity of public goods.",
+    "problem_types": [
+      "public-goods",
+      "pricing-arrangement"
+    ],
+    "terms_zh": [
+      "捆綁銷售",
+      "隔離",
+      "私用品",
+      "共用品",
+      "需求定律"
+    ],
+    "pages": [
+      {
+        "vol": 1,
+        "from": 217,
+        "to": 218
+      }
+    ],
+    "anchor_terms": [
+      "鑽石",
+      "克拉",
+      "蘋果"
+    ],
+    "source": "own",
+    "uncertain": ""
+  },
+  {
+    "name_zh": "美人打扮與隔離收費",
+    "name_en": "The dressed-up beauty who charges by exclusion",
+    "kind": "stylised",
+    "place_time": "",
+    "phenomenon": "A beautiful woman spends heavily on dressing up although she cannot charge the passers-by who enjoy looking at her. When she walks hand in hand with one man, others can still see her beauty and neither can charge them, but the value of her looks passes to the hand he holds: he takes her to a dinner that is no hamburger. Tomorrow she may hold another man's hand and charge him instead.",
+    "constraint": "Her beauty cannot be fenced off from onlookers, so she ties it to something from which others can be excluded.",
+    "conclusion": "By tying the public good to herself she raises her own value (身價), just as a diamond with more brilliance is worth more; such exclusion-and-charging arrangements are everywhere in daily life.",
+    "problem_types": [
+      "public-goods",
+      "pricing-arrangement"
+    ],
+    "terms_zh": [
+      "隔離收費",
+      "身價",
+      "捆綁",
+      "共用品"
+    ],
+    "pages": [
+      {
+        "vol": 1,
+        "from": 217,
+        "to": 218
+      }
+    ],
+    "anchor_terms": [
+      "美人",
+      "打扮",
+      "漢堡包"
+    ],
+    "source": "own",
+    "uncertain": ""
+  },
+  {
+    "name_zh": "美人打扮與工廠污染的不對稱",
+    "name_en": "Asymmetry between a beauty's adornment and factory pollution",
+    "kind": "stylised",
+    "place_time": "",
+    "phenomenon": "A bejewelled woman pleases people in the street without charging them, yet much of that value is captured in her own standing, which rewards her spending. A factory polluting its neighbours also produces a shared effect, a negative one, but pays them nothing, and the neighbours quarrel and call for government intervention.",
+    "constraint": "The beauty's outlay is compensated through a rise in her own value, while the factory's harm brings it no automatic fall in value.",
+    "conclusion": "The reward and penalty effects of public goods are asymmetric (賞罰不對稱). Because a public good touches many, even countless, people, a producer who does not charge often still gains, whereas a private good such as an apple eaten alone yields no such return; asking government to subsidise a beauty's voluntary free supply would be a joke.",
+    "problem_types": [
+      "externality-social-cost",
+      "public-goods"
+    ],
+    "terms_zh": [
+      "賞罰不對稱",
+      "共用品",
+      "身價",
+      "私用品"
+    ],
+    "pages": [
+      {
+        "vol": 1,
+        "from": 218,
+        "to": 219
+      }
+    ],
+    "anchor_terms": [
+      "工廠",
+      "污染",
+      "身價"
+    ],
+    "source": "own",
+    "uncertain": ""
+  },
+  {
+    "name_zh": "蜜蜂與果園",
+    "name_en": "Bees and orchards",
+    "kind": "others-work",
+    "place_time": "Economists before Cheung; no place or date given on the page",
+    "phenomenon": "Economists argued that since beekeepers pay nothing for nectar, government should tax beekeepers and subsidise orchard owners, and since beekeepers are paid nothing for pollination, it should tax orchard owners and subsidise beekeepers.",
+    "constraint": "The supposed absence of payment between beekeepers and orchard owners, which Cheung says was what earlier economists believed rather than fact.",
+    "conclusion": "He says he once showed the bee-and-orchard example to be a myth, but the logic is symmetric (one side taxed, the other subsidised), treating these as private-good effects; he uses it to contrast with the asymmetric beauty-versus-factory case.",
+    "problem_types": [
+      "externality-social-cost",
+      "government-regulation"
+    ],
+    "terms_zh": [
+      "蜜蜂",
+      "果園",
+      "對稱",
+      "神話"
+    ],
+    "pages": [
+      {
+        "vol": 1,
+        "from": 218,
+        "to": 218
+      }
+    ],
+    "anchor_terms": [
+      "蜜蜂",
+      "果園",
+      "蜂主"
+    ],
+    "source": "economists before Cheung (unnamed); his own verification",
+    "uncertain": ""
+  },
+  {
+    "name_zh": "《佃農理論》的版稅與傳世",
+    "name_en": "Royalties and lasting value of The Theory of Share Tenancy",
+    "kind": "observed",
+    "place_time": "Written 1967, published 1969 by the University of Chicago; online prices at the time of writing",
+    "phenomenon": "Total royalties from his book would not pay for a meal with a few friends; the book once sold for a few US dollars and is now offered online for over a thousand, money he does not receive, but which he reads as a sign the work will last over a century.",
+    "constraint": "He cannot sell his surviving ideas in the market; ideas are a public good that cannot be fenced off and sold.",
+    "conclusion": "To him, ideas that endure are worth a great deal, and he would not have chosen idea creation if ideas were not public goods. Many individual choices are made outside markets, even at zero transaction cost, and substitute for market choices, so economists overrate the market; he also laments, as his own value judgment, that China today neglects idea creation.",
+    "problem_types": [
+      "public-goods",
+      "patents-knowledge"
+    ],
+    "terms_zh": [
+      "思想傳世",
+      "共用品",
+      "佃農理論",
+      "交易費用"
+    ],
+    "pages": [
+      {
+        "vol": 1,
+        "from": 219,
+        "to": 219
+      }
+    ],
+    "anchor_terms": [
+      "佃農理論",
+      "版稅",
+      "芝加哥大學"
+    ],
+    "source": "own",
+    "uncertain": ""
+  },
+  {
+    "name_zh": "蘇東坡《赤壁賦》",
+    "name_en": "Su Dongpo's Red Cliff rhapsody",
+    "kind": "historical",
+    "place_time": "China, over nine hundred years ago",
+    "phenomenon": "Having written the piece, Su Dongpo did not dare show it to anyone but recited it each night in his back garden, until the old woman next door knew it by heart. Cheung says he would gladly trade his own share-tenancy book for it.",
+    "constraint": "not stated",
+    "conclusion": "A public good can be worth an immense amount to its producer even if it cannot buy a bowl of rice, and for society a public good that cannot be sold may be priceless.",
+    "problem_types": [
+      "public-goods",
+      "patents-knowledge"
+    ],
+    "terms_zh": [
+      "共用品",
+      "思想傳世",
+      "赤壁賦"
+    ],
+    "pages": [
+      {
+        "vol": 1,
+        "from": 220,
+        "to": 220
+      }
+    ],
+    "anchor_terms": [
+      "赤壁賦",
+      "蘇東坡",
+      "鄰居老婦"
+    ],
+    "source": "own",
+    "uncertain": ""
+  },
+  {
+    "name_zh": "場外大銀幕與贈送門票",
+    "name_en": "Big screens outside the venue and free tickets",
+    "kind": "observed",
+    "place_time": "Some ball games and singing performances; no place or date given",
+    "phenomenon": "Some ball games and concerts charge for entry yet set up big screens outside for people who have not paid. Some shows give away tickets selectively; because recipients' intentions are hard to predict, many good seats are empty during the performance.",
+    "constraint": "Exclusion is costly (ticket sales and checks at the gate), and leaving some users unexcluded brings indirect gains of the kind seen with the beauty's adornment or lasting ideas.",
+    "conclusion": "Excluding all nonpayers is not optimal for a seller of a public good; he excludes to some degree and lets others enjoy free. Equilibrium is at the margin where direct revenue from exclusion, less the indirect revenue lost by excluding, equals the cost of enforcement.",
+    "problem_types": [
+      "public-goods",
+      "pricing-arrangement"
+    ],
+    "terms_zh": [
+      "隔離理論",
+      "隔離收費",
+      "共用品",
+      "邊際"
+    ],
+    "pages": [
+      {
+        "vol": 1,
+        "from": 220,
+        "to": 221
+      }
+    ],
+    "anchor_terms": [
+      "大銀幕",
+      "贈送門票",
+      "佳座"
+    ],
+    "source": "own",
+    "uncertain": "The equilibrium sentence on p. 220 is compressed; the sign convention (direct revenue minus indirect revenue from not excluding) is paraphrased as printed and may be read either way."
+  }
+]

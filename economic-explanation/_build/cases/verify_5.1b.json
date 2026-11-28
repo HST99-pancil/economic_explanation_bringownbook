@@ -1,0 +1,35 @@
+{
+  "entries": [
+    {"index": 27, "verdict": "ok", "reason": ""},
+    {"index": 28, "verdict": "ok", "reason": ""},
+    {"index": 29, "verdict": "ok", "reason": ""},
+    {"index": 30, "verdict": "ok", "reason": ""},
+    {"index": 31, "verdict": "ok", "reason": ""},
+    {"index": 32, "verdict": "ok", "reason": "The zero-base remark is on p. 54 and the link to falling transaction costs is the preceding paragraph on p. 53; both inside the cited range."},
+    {"index": 33, "verdict": "ok", "reason": ""},
+    {"index": 34, "verdict": "fix", "reason": "The page says only that the three levies are fixed; that the household keeps the remainder is not stated. The second half of the conclusion (farm contracting already on the road of private property, 1986 postscript) is on p. 52, which the pages omit.",
+     "fixed": {
+       "phenomenon": "Household output contracting (包產到戶) spread in farming around 1980-1981 but was confused and kept changing. Only in 1983, with 包乾到戶, did the contract take a clear form; the 乾 refers to three government levies, which are fixed. Transfers of these contracts to other parties (轉包) also appeared.",
+       "pages": [{"vol": 5, "from": 52, "to": 52}, {"vol": 5, "from": 57, "to": 57}]
+     }},
+    {"index": 35, "verdict": "ok", "reason": ""},
+    {"index": 36, "verdict": "ok", "reason": "Minor: the research money came from a private donor to the university, with the Shenzhen government choosing the assistants; the entry's wording can be read either way but is not wrong."},
+    {"index": 37, "verdict": "ok", "reason": ""},
+    {"index": 38, "verdict": "ok", "reason": ""},
+    {"index": 39, "verdict": "ok", "reason": "Tiebout's article is only named; the snack-shop argument is the author's own. Kind and source are defensible as recorded."},
+    {"index": 40, "verdict": "ok", "reason": "All figures (cost per mu in 2007, county share above half of sale price, 17 per cent, one quarter, 4.25 per cent) match p. 62. The 1994 start in place_time is supported by p. 20 of the same chapter, not by the cited pages."},
+    {"index": 41, "verdict": "ok", "reason": "Thin (one paragraph on p. 62) but it is a concrete practice with people, a rule and an outcome, so it meets the definition. All details match the page."},
+    {"index": 43, "verdict": "ok", "reason": ""},
+    {"index": 44, "verdict": "ok", "reason": ""},
+    {"index": 45, "verdict": "ok", "reason": "The text names the law but does not say how it works; the entry's uncertain field already says so."},
+    {"index": 46, "verdict": "ok", "reason": "Thin (the end of p. 67 and three lines of p. 68) but it is a concrete comparison of two procedures with stated durations, used as the first of three arguments; it meets the definition."},
+    {"index": 47, "verdict": "ok", "reason": ""},
+    {"index": 48, "verdict": "ok", "reason": "Figures (one fifth, one third, 33 days against 14, over six hundred component makers) match p. 69. The visit date in place_time comes from p. 66, outside the cited pages."},
+    {"index": 49, "verdict": "ok", "reason": ""},
+    {"index": 50, "verdict": "ok", "reason": ""},
+    {"index": 51, "verdict": "ok", "reason": "Checked the flagged p. 73 against the scan image: the four lines of body text match the index, and the entry takes no numbers from that page."},
+    {"index": 52, "verdict": "ok", "reason": "Thin (one paragraph on p. 71) but it is a named historical episode in two countries used to argue that wealth can disperse quickly; it meets the definition. Dates and the statement that the mechanism is not explained match the page."},
+    {"index": 53, "verdict": "ok", "reason": ""}
+  ],
+  "missed": []
+}

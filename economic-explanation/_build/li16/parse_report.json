@@ -1,0 +1,27 @@
+{
+ "files": 142,
+ "skipped_files": [
+  "text00000.html",
+  "text00001.html",
+  "text00141.html"
+ ],
+ "unplaced_footnotes": [],
+ "figures": 60,
+ "footnotes": 75,
+ "summaries": 156,
+ "summaries_unknown_ids": [],
+ "paragraphs": 1700,
+ "sections": 156,
+ "lectures": 28,
+ "kinds": {
+  "body": 1392,
+  "figure": 60,
+  "reading": 59,
+  "caption": 59,
+  "quote": 53,
+  "label": 45,
+  "exercise": 28,
+  "source": 4
+ },
+ "chars": 363183
+}

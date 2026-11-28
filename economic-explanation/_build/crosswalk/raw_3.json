@@ -1,0 +1,1890 @@
+[
+ {
+  "code": "DISCRIM",
+  "topic": "Price discrimination, tie-ins and other pricing tactics",
+  "cheung": {
+   "coverage": "main",
+   "chapters": [
+    "3.7"
+   ],
+   "main_pages": [
+    {
+     "vol": 3,
+     "from": 207,
+     "to": 242
+    }
+   ],
+   "position": "價格分歧 (price discrimination) means different prices for the same good in the same quantity, where the price must be the one attached directly to quantity; on that test many textbook cases (coupons, trading stamps, credit cards, per-bite reckoning) do not qualify. He grants the elasticity explanation is logically sound but calls it untested and at odds with cases, and explains price discrimination instead by idle capacity (資源空置) together with information costs. 捆綁銷售 (tie-in sales) and 全線逼銷 (full-line forcing) are treated through field cases (IBM cards, printer cartridges, a lighter wholesaler) and contract reasoning, not as monopoly leverage or surplus extraction.",
+   "key_claims": [
+    {
+     "claim": "Only a price tied directly to quantity counts, so per-bite costs of an apple, restaurant coupons, trading stamps and credit-card terms are not price discrimination, contrary to what his teacher Alchian argued.",
+     "pages": [
+      {
+       "vol": 3,
+       "page": 209
+      },
+      {
+       "vol": 3,
+       "page": 210
+      },
+      {
+       "vol": 3,
+       "page": 211
+      }
+     ]
+    },
+    {
+     "claim": "The textbook explanation by differing demand elasticities is logically tidy but untested, since elasticities are hard to observe, and export, parallel-import and luxury-goods prices do not support it.",
+     "pages": [
+      {
+       "vol": 3,
+       "page": 213
+      },
+      {
+       "vol": 3,
+       "page": 214
+      },
+      {
+       "vol": 3,
+       "page": 215
+      }
+     ]
+    },
+    {
+     "claim": "Price discrimination appears where there is idle capacity (empty hotel rooms and plane seats make marginal cost impossible to compute) combined with information costs, and it shrinks as crowding rises.",
+     "pages": [
+      {
+       "vol": 3,
+       "page": 216
+      },
+      {
+       "vol": 3,
+       "page": 217
+      },
+      {
+       "vol": 3,
+       "page": 218
+      }
+     ]
+    },
+    {
+     "claim": "IBM's card tie-in could not extend a monopoly; the cards metered use intensity, but since all users paid the same rent and card price it was not price discrimination, and he reads the small card markup as a usage-related maintenance charge.",
+     "pages": [
+      {
+       "vol": 3,
+       "page": 221
+      },
+      {
+       "vol": 3,
+       "page": 222
+      },
+      {
+       "vol": 3,
+       "page": 223
+      }
+     ]
+    }
+   ]
+  },
+  "aa": {
+   "coverage": "main",
+   "chapters": [
+    20,
+    21
+   ],
+   "main_sections": [
+    "ch20.s01",
+    "ch20.s03",
+    "ch20.s04",
+    "ch20.s06",
+    "ch20.s07",
+    "ch20.s08",
+    "ch21.s01"
+   ],
+   "position": "Alchian and Allen treat price discrimination as a price-searcher's way of equalizing marginal revenue across buyers whose demands differ, and prefer to call it marginal revenue equalization; resale must be blocked. Coupons, free services, scholarships and dumping are read as devices to cut price only to the more price-sensitive buyers. Tie-ins are explained mainly as metering devices that let a seller charge heavy users more, with leverage of monopoly into the tied good rejected.",
+   "key_claims": [
+    {
+     "claim": "With two buyers of differing demand, shifting units from the low to the high marginal-revenue buyer raises revenue until marginal revenues are equal, which is what is called price discrimination and requires that resale be prevented.",
+     "anchors": [
+      "ch20.s01.p05",
+      "ch20.s01.p06",
+      "ch20.s03.p01"
+     ]
+    },
+    {
+     "claim": "Dumping abroad at a lower price is not selling below cost but equalizing marginal revenue across markets.",
+     "anchors": [
+      "ch20.s04.p01",
+      "ch20.s03.p03"
+     ]
+    },
+    {
+     "claim": "Discount coupons split customers into more and less price-sensitive groups so that only the sensitive ones get the lower price.",
+     "anchors": [
+      "ch20.s06.p01",
+      "ch20.s06.p02"
+     ]
+    },
+    {
+     "claim": "A copier-paper tie-in is a way to discriminate by metering how much each buyer values the machine, not a way to monopolize paper.",
+     "anchors": [
+      "ch21.s01.s01.p01",
+      "ch21.s01.s04.p01",
+      "ch21.s01.s09.p01"
+     ]
+    }
+   ]
+  },
+  "li": {
+   "coverage": "partial",
+   "lectures": [
+    "L16",
+    "L17"
+   ],
+   "position": "Li handles the topic inside his lecture on price searchers, as ways a monopolist recovers the textbook deadweight triangle: pricing along the demand curve, block pricing, entry fees and all-or-nothing offers. Following and sharpening 張五常, he insists these are extraction of consumer surplus, not price discrimination, which he reserves for charging different persons different prices at equal cost; he applies information costs to bargaining at tourist stalls. Tie-ins as such are not analysed.",
+   "key_claims": [
+    {
+     "claim": "Pricing along the demand curve or by blocks leaves no deadweight loss and should be called extracting consumer surplus, not perfect or imperfect price discrimination.",
+     "anchors": [
+      "L16.S7.P07",
+      "L16.S7.P10",
+      "L16.S7.P17"
+     ]
+    },
+    {
+     "claim": "Entry or membership fees and all-or-nothing quantity offers are further ways to recover the triangle, used when the extra transaction costs are worth it.",
+     "anchors": [
+      "L16.S8.P02",
+      "L16.S8.P03",
+      "L16.S8.P05"
+     ]
+    },
+    {
+     "claim": "Bargaining at tourist stalls is price discrimination by how much each buyer knows, caused by information costs.",
+     "anchors": [
+      "L17.S4.P03",
+      "L17.S4.P05"
+     ]
+    }
+   ]
+  },
+  "agreements": [
+   {
+    "point": "Price differences that reflect different products or costs, such as better service or peak-hour telephone capacity, are not price discrimination.",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 208
+     },
+     {
+      "vol": 3,
+      "page": 209
+     }
+    ],
+    "aa": [
+     "ch20.s08.p01",
+     "ch20.s08.p02"
+    ]
+   },
+   {
+    "point": "The leverage theory, that a tie-in extends a monopoly from the tying good into the tied good, is wrong.",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 221
+     }
+    ],
+    "aa": [
+     "ch21.s01.s04.p01"
+    ]
+   },
+   {
+    "point": "A variable-proportion tie-in, from punch cards to printer cartridges, works as a meter of how intensively each user uses the machine.",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 221
+     },
+     {
+      "vol": 3,
+      "page": 224
+     }
+    ],
+    "aa": [
+     "ch21.s01.s01.p01",
+     "ch21.s01.s09.p02"
+    ]
+   },
+   {
+    "point": "Under rent control, landlords tie extra payments (key money, purchases of furnishings) to the lease to recover the controlled-away rent.",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 227
+     }
+    ],
+    "aa": [
+     "ch21.s01.s05.p03"
+    ]
+   }
+  ],
+  "differences": [
+   {
+    "point": "Alchian and Allen explain different prices across markets, including lower foreign prices, by differing elasticities and marginal revenues; 張五常 calls that theory untested and contradicted by cases and substitutes idle capacity plus information costs.",
+    "kind": "substance",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 213
+     },
+     {
+      "vol": 3,
+      "page": 215
+     },
+     {
+      "vol": 3,
+      "page": 216
+     }
+    ],
+    "aa": [
+     "ch20.s03.p03",
+     "ch21.s08.s02.p01"
+    ]
+   },
+   {
+    "point": "For Alchian and Allen a tie-in meters use in order to price discriminate; 張五常 accepts the metering but denies it is discrimination, since every user faced the same rent and tied-good price, and explains IBM's case by maintenance costs.",
+    "kind": "substance",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 221
+     },
+     {
+      "vol": 3,
+      "page": 222
+     },
+     {
+      "vol": 3,
+      "page": 223
+     }
+    ],
+    "aa": [
+     "ch21.s01.s01.p01",
+     "ch21.s01.s08.p03"
+    ]
+   },
+   {
+    "point": "Alchian and Allen count discount coupons as discrimination between price-sensitive and insensitive buyers; 張五常, naming Alchian's view, says coupons and trading stamps are not discrimination because all buyers face the same terms.",
+    "kind": "substance",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 209
+     },
+     {
+      "vol": 3,
+      "page": 210
+     }
+    ],
+    "aa": [
+     "ch20.s06.p01",
+     "ch20.s06.p02"
+    ]
+   },
+   {
+    "point": "Dumping is marginal revenue equalization for Alchian and Allen; 張五常 explains the cases he studied (Japanese cameras as parallel imports) as transient clearing of excess stock abroad, needing no elasticity argument.",
+    "kind": "substance",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 214
+     },
+     {
+      "vol": 3,
+      "page": 215
+     }
+    ],
+    "aa": [
+     "ch20.s04.p01"
+    ]
+   },
+   {
+    "point": "Alchian and Allen teach with constructed numbers (two buyers, a copier with Big and Small customers); 張五常 argues from field observation such as selling oranges on Hong Kong streets, airline discounts and printer-cartridge pricing.",
+    "kind": "method",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 207
+     },
+     {
+      "vol": 3,
+      "page": 217
+     },
+     {
+      "vol": 3,
+      "page": 224
+     }
+    ],
+    "aa": [
+     "ch20.s01.p03",
+     "ch21.s01.s02.p06",
+     "ch21.s01.s03.p01"
+    ]
+   }
+  ],
+  "column_use": "Cite 張五常 (vol. 3, pp. 207-226) for a sceptical test of whether a pricing practice is discrimination at all and for the idle-capacity explanation of airline and hotel discounts; use Alchian and Allen's copier table (ch21.s01) for a clean numerical tie-in example, and Li L16.S7-S8 for a step-by-step account of how sellers recover the deadweight triangle.",
+  "glossary_terms": [
+   "價格分歧",
+   "捆綁銷售",
+   "全線逼銷",
+   "訊息費用"
+  ],
+  "status": "ok",
+  "note": "Cheung's full-line forcing section (vol. 3, pp. 227-242) has no counterpart in Alchian and Allen (no hits for full-line or block booking), so it is not listed as a difference."
+ },
+ {
+  "code": "ANTITRUST",
+  "topic": "Antitrust and prohibited marketing practices",
+  "cheung": {
+   "coverage": "main",
+   "chapters": [
+    "3.5"
+   ],
+   "main_pages": [
+    {
+     "vol": 3,
+     "from": 149,
+     "to": 167
+    }
+   ],
+   "position": "張五常 calls 反托拉斯 (antitrust) a vague body of law that targets conduct thought to suppress competition rather than monopoly itself, and holds that it has hampered American industry by restricting free choice of contracts. He takes up its three remaining charges, predatory pricing (掠奪性減價, his 以本傷人), refusal to deal and conspiracy, and in each finds an efficiency or contract explanation, drawing on his own consulting work for AT&T and Standard Oil of California. Tie-ins and price discrimination, also antitrust offences, are deferred to chapter 3.7.",
+   "key_claims": [
+    {
+     "claim": "Antitrust does not oppose monopoly as such but loosely defined conduct; it is aimed at large firms and is used less under Republican administrations.",
+     "pages": [
+      {
+       "vol": 3,
+       "page": 149
+      }
+     ]
+    },
+    {
+     "claim": "He sides with economists who oppose antitrust and blames it for the decline of US industry over half a century, because it interferes with the free choice of contracts.",
+     "pages": [
+      {
+       "vol": 3,
+       "page": 151
+      }
+     ]
+    },
+    {
+     "claim": "In a price war that cuts into direct cost, the firm whose rent on 上頭成本 (overhead or sunk investment) is lower must quit first however rich it is, so predatory pricing to kill a rival is mostly imaginary; Apple Daily's price cuts show below-cost entry pricing, not predation.",
+     "pages": [
+      {
+       "vol": 3,
+       "page": 155
+      },
+      {
+       "vol": 3,
+       "page": 156
+      },
+      {
+       "vol": 3,
+       "page": 158
+      }
+     ]
+    },
+    {
+     "claim": "California's 'three-cut' crude-oil exchange contracts, charged as conspiracy, saved transport costs and let oil keep flowing without price negotiation; the litigation enriched lawyers and economists while consumers gained nothing.",
+     "pages": [
+      {
+       "vol": 3,
+       "page": 164
+      },
+      {
+       "vol": 3,
+       "page": 165
+      },
+      {
+       "vol": 3,
+       "page": 166
+      }
+     ]
+    }
+   ]
+  },
+  "aa": {
+   "coverage": "main",
+   "chapters": [
+    21,
+    26
+   ],
+   "main_sections": [
+    "ch26.s01",
+    "ch26.s05",
+    "ch26.s07",
+    "ch26.s09",
+    "ch26.s10",
+    "ch26.s12",
+    "ch26.s13",
+    "ch26.s15",
+    "ch21.s03"
+   ],
+   "position": "Alchian and Allen present antitrust law as a set of undefined prohibitions (restraint of trade, monopolizing) that courts apply through the rule of reason or per se rules, and they take maximized consumer worth as the economists' yardstick for judging an agreement. They warn that courts misread inter-firm contracts that secure dependent investments, that concentration ratios do not measure lack of competition, and that predatory pricing is rarely plausible; collusion is hard to sustain unless government enforces it.",
+   "key_claims": [
+    {
+     "claim": "The Sherman Act left restraint of trade and monopolizing undefined; in practice antitrust is aimed at agreements judged harmful, not at trusts.",
+     "anchors": [
+      "ch26.s01.p02",
+      "ch26.s01.p04"
+     ]
+    },
+    {
+     "claim": "The economists' criterion for antitrust is the total personal worth to consumers, which the enforcement agencies' actions mostly imply.",
+     "anchors": [
+      "ch26.s07.p01",
+      "ch26.s07.p02"
+     ]
+    },
+    {
+     "claim": "A charge of predatory pricing depends on recouping losses later without attracting entry, which is unlikely without barriers such as licensing.",
+     "anchors": [
+      "ch21.s03.p02",
+      "ch21.s03.p04"
+     ]
+    },
+    {
+     "claim": "High concentration ratios do not imply control of an industry or reduced competition, and the evidence rejects the presumption that concentration raises prices.",
+     "anchors": [
+      "ch26.s12.p06",
+      "ch26.s12.p11"
+     ]
+    }
+   ]
+  },
+  "li": {
+   "coverage": "partial",
+   "lectures": [
+    "L16"
+   ],
+   "position": "Li attacks antimonopoly law for judging monopoly by market share rather than by entry barriers, argues that monopoly earned through talent, technology or brands should not be opposed, and says the monopoly that should be opposed is administrative monopoly created by government licences, which such laws never touch. He also treats cartels as a myth because an agreement cannot create an entry barrier. This follows 張五常's view that antitrust is misguided but shifts the emphasis to China's licence-based monopolies.",
+   "key_claims": [
+    {
+     "claim": "Market share and number of firms are the wrong test of monopoly; what matters is whether there is an entry barrier and how high it is.",
+     "anchors": [
+      "L16.S4.P02",
+      "L16.S4.P03"
+     ]
+    },
+    {
+     "claim": "Monopoly not created by government is no reason for intervention, since rent from technology and brands rewards innovation.",
+     "anchors": [
+      "L16.S4.P05",
+      "L16.S4.P14"
+     ]
+    },
+    {
+     "claim": "Administrative monopoly is the one that should be opposed, but antimonopoly law, written by government, never reaches it.",
+     "anchors": [
+      "L16.S5.P08",
+      "L16.S5.P09"
+     ]
+    },
+    {
+     "claim": "Cartels fail because a written agreement cannot create an entry barrier, and durable unions succeed only as government-backed monopolies.",
+     "anchors": [
+      "L16.S10.P13",
+      "L16.S10.P14"
+     ]
+    }
+   ]
+  },
+  "agreements": [
+   {
+    "point": "Antitrust law has no clear definition of what it forbids and is in practice aimed at conduct, not at monopoly or trusts as such.",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 149
+     }
+    ],
+    "aa": [
+     "ch26.s01.p02",
+     "ch26.s01.p04"
+    ]
+   },
+   {
+    "point": "Predatory price cutting to drive out a rival is rarely a credible strategy, and price cuts that accompany entry are ordinary competition.",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 156
+     },
+     {
+      "vol": 3,
+      "page": 158
+     }
+    ],
+    "aa": [
+     "ch21.s03.p01",
+     "ch21.s03.p04"
+    ]
+   },
+   {
+    "point": "Contracts among firms that the courts treat as suspect usually serve production or transport needs; the oil exchange contracts and inter-firm reliability agreements are examples.",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 164
+     },
+     {
+      "vol": 3,
+      "page": 165
+     }
+    ],
+    "aa": [
+     "ch26.s05.p01",
+     "ch26.s05.p02"
+    ]
+   },
+   {
+    "point": "Ambiguous antitrust labels generate long, costly lawsuits whose main beneficiaries are lawyers and the economists hired as experts.",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 166
+     }
+    ],
+    "aa": [
+     "ch26.s10.p03"
+    ]
+   }
+  ],
+  "differences": [
+   {
+    "point": "張五常 condemns antitrust wholesale, siding with those who oppose all such laws and blaming it for US industrial decline; Alchian and Allen analyse it on its own terms, setting out the consumer-worth criterion, the rule of reason and per se rules without calling for repeal.",
+    "kind": "emphasis",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 151
+     },
+     {
+      "vol": 3,
+      "page": 166
+     }
+    ],
+    "aa": [
+     "ch26.s07.p01",
+     "ch26.s09.p01",
+     "ch26.s10.p01"
+    ]
+   },
+   {
+    "point": "On collusion, 張五常 stresses that apparent conspiracy is usually a misread efficient contract and doubts the evidence offered; Alchian and Allen grant that collusion reducing consumer worth occurs, especially against government buyers or under government enforcement, and list the obstacles it faces otherwise.",
+    "kind": "emphasis",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 161
+     },
+     {
+      "vol": 3,
+      "page": 165
+     }
+    ],
+    "aa": [
+     "ch26.s13.p02",
+     "ch26.s15.p01",
+     "ch26.s16.p01"
+    ]
+   },
+   {
+    "point": "Against predation 張五常 argues from the rent on overhead versus direct cost (the lower-rent firm exits first); Alchian and Allen argue from recoupment, which fails if entry is free.",
+    "kind": "method",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 155
+     }
+    ],
+    "aa": [
+     "ch21.s03.p02",
+     "ch21.s03.p03"
+    ]
+   },
+   {
+    "point": "張五常 builds his case on field and consulting cases (AT&T's refusal to sell telephones, Standard Oil of California's three-cut contracts, Hong Kong's Apple Daily); Alchian and Allen work from the statutes, legal doctrines and measures such as concentration ratios.",
+    "kind": "method",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 160
+     },
+     {
+      "vol": 3,
+      "page": 163
+     }
+    ],
+    "aa": [
+     "ch26.s01.p03",
+     "ch26.s12.p02"
+    ]
+   }
+  ],
+  "column_use": "For a column on an antitrust case, cite 張五常 (vol. 3, pp. 153-166) for the predation and conspiracy cases he worked on and his blunt verdict on who gains; use Alchian and Allen ch26 for a clear statement of legal criteria (rule of reason, per se, concentration ratios), and Li L16.S4-S5 for the argument that administrative monopoly is the real target in China.",
+  "glossary_terms": [
+   "反托拉斯",
+   "掠奪性減價",
+   "上頭成本",
+   "捆綁銷售"
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "code": "PATENT",
+  "topic": "Patents, trade secrets and knowledge as an asset",
+  "cheung": {
+   "coverage": "main",
+   "chapters": [
+    "3.4"
+   ],
+   "main_pages": [
+    {
+     "vol": 3,
+     "from": 111,
+     "to": 145
+    }
+   ],
+   "position": "張五常 treats an invention as a 共用品 (public good, open to concurrent use) whose owner can collect only if non-payers are excluded, by 發明專利 (patent) or 商業秘密 (trade secret). He answers Arrow by distinguishing patents, which must be disclosed and so can be licensed, from secrets, which are hard to sell and invite rent dissipation; and he answers Plant and Barzel by arguing that a single patent prize, given known differences in rivals' costs, also defines the right to do the research, so patent races dissipate little rent. He judges the patent system a transaction-cost-reducing institution and almost the only policy law he finds no harm in.",
+   "key_claims": [
+    {
+     "claim": "Because a patent is a single prize for a public good and research is costly, rivals who know their comparative cost positions will mostly stay out, so a patent in effect defines the research right and rent is not dissipated.",
+     "pages": [
+      {
+       "vol": 3,
+       "page": 111
+      },
+      {
+       "vol": 3,
+       "page": 136
+      },
+      {
+       "vol": 3,
+       "page": 137
+      }
+     ]
+    },
+    {
+     "claim": "Arrow's point that a buyer learns an idea before paying holds for trade secrets but not for patents, which are disclosed at registration; licence contracts with a lump sum plus falling per-unit royalties show that charging need not distort marginal use.",
+     "pages": [
+      {
+       "vol": 3,
+       "page": 123
+      },
+      {
+       "vol": 3,
+       "page": 124
+      }
+     ]
+    },
+    {
+     "claim": "Trade secrets are hard to license, as shown by the waivers (submission agreements) that firms demand before hearing one, and they invite rent dissipation through espionage and guessing.",
+     "pages": [
+      {
+       "vol": 3,
+       "page": 130
+      },
+      {
+       "vol": 3,
+       "page": 131
+      }
+     ]
+    },
+    {
+     "claim": "Patent pools, cross-licensing, routine patent searches and the roughly one per cent rate of interference proceedings are his evidence that patent races waste little.",
+     "pages": [
+      {
+       "vol": 3,
+       "page": 138
+      },
+      {
+       "vol": 3,
+       "page": 139
+      }
+     ]
+    }
+   ]
+  },
+  "aa": {
+   "coverage": "partial",
+   "chapters": [
+    13,
+    19,
+    21
+   ],
+   "main_sections": [
+    "ch21.s08",
+    "ch21.s08.s01",
+    "ch21.s08.s02",
+    "ch13.s10"
+   ],
+   "position": "Alchian and Allen treat patents briefly, as a constitutionally granted exclusive right that trades away some benefits of open markets for stronger incentives to invent, and list patents among contrived restrictions on rivals. Using new drugs, they argue that the price of a patented product must be judged against the whole cost of discovery, since the patent is the prize in a contest most entrants lose. Ideas appear among public goods whose creation is hindered because rewarding the creator is hard.",
+   "key_claims": [
+    {
+     "claim": "Patents and copyrights conflict with the general policy of open access, giving up some benefits of open markets to strengthen incentives to discover.",
+     "anchors": [
+      "ch21.s08.p01",
+      "ch21.s08.p02"
+     ]
+    },
+    {
+     "claim": "A patented drug's price should be compared with the cost of all the actions that produced it, including research, not just the cost of making a pill.",
+     "anchors": [
+      "ch21.s08.s01.p05",
+      "ch21.s08.s01.p06",
+      "ch21.s08.s01.p07"
+     ]
+    },
+    {
+     "claim": "The patent is a prize in a contest where most research fails, so the winner's expected profit must be large to induce the attempt.",
+     "anchors": [
+      "ch21.s08.s01.p08"
+     ]
+    },
+    {
+     "claim": "Ideas and technology are public goods, and their creation is hindered because a reward for creating them is hard and costly to provide.",
+     "anchors": [
+      "ch13.s10.p02",
+      "ch13.s10.p04"
+     ]
+    }
+   ]
+  },
+  "li": {
+   "coverage": "partial",
+   "lectures": [
+    "L16",
+    "L17"
+   ],
+   "position": "Li treats patents and intellectual property as man-made entry barriers that reward value-creating investment, contrasting them sharply with licence-based administrative monopoly that breeds rent-seeking. In the information lecture he explains why information, as a public good, is hard to sell and lists four ways its ownership is protected, including embodying it in a tangible good and tying it to a private good. This restates 張五常's public-good and exclusion framing; Li does not take up the patent-race or trade-secret dissipation arguments.",
+   "key_claims": [
+    {
+     "claim": "Technology is protected by capital requirements, by secrecy where chemical processes resist reverse engineering, and by patent law where physical designs can be copied.",
+     "anchors": [
+      "L16.S3.P02"
+     ]
+    },
+    {
+     "claim": "Patents and intellectual property reward wealth-creating research and differ in kind from administrative monopoly created by licences.",
+     "anchors": [
+      "L16.S3.P03",
+      "L16.S3.P04"
+     ]
+    },
+    {
+     "claim": "Information is a public good that is hard to trade, so it is protected by embodying it in tangible goods, by tying it to private goods, by indirect charging or by state compulsion.",
+     "anchors": [
+      "L17.S1.P07",
+      "L17.S1.P08",
+      "L17.S1.P10"
+     ]
+    }
+   ]
+  },
+  "agreements": [
+   {
+    "point": "Ideas and inventions are public goods usable by many at once, which is why their creators find it hard to collect a reward.",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 116
+     },
+     {
+      "vol": 3,
+      "page": 134
+     }
+    ],
+    "aa": [
+     "ch13.s10.p02",
+     "ch13.s10.p04"
+    ]
+   },
+   {
+    "point": "A patent works as a single prize in a contest for an invention, in which losers recover nothing of their research outlay.",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 121
+     },
+     {
+      "vol": 3,
+      "page": 137
+     }
+    ],
+    "aa": [
+     "ch21.s08.s01.p08"
+    ]
+   },
+   {
+    "point": "Without a patent or a secret that keeps imitators out, competition would push price to the cost of production and costly research would not be undertaken.",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 134
+     }
+    ],
+    "aa": [
+     "ch21.s08.s02.p03"
+    ]
+   },
+   {
+    "point": "Secrecy is an alternative protection that works where the product's formula or ingredients resist copying.",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 129
+     }
+    ],
+    "aa": [
+     "ch21.s08.s02.p03"
+    ]
+   }
+  ],
+  "differences": [
+   {
+    "point": "Alchian and Allen frame patents as a contrived restriction on rivals that gives up some benefits of open access in return for incentives; 張五常 frames the patent as a delineation of property in a public good that lowers transaction costs, and finds no clear social harm in patent law.",
+    "kind": "emphasis",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 140
+     }
+    ],
+    "aa": [
+     "ch19.s13.p03",
+     "ch21.s08.p02"
+    ]
+   },
+   {
+    "point": "張五常 develops at length the question whether a single patent prize dissipates rent through duplicated research, and argues it does not; Alchian and Allen note only that the winner's prize must be large because most research fails.",
+    "kind": "emphasis",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 135
+     },
+     {
+      "vol": 3,
+      "page": 136
+     },
+     {
+      "vol": 3,
+      "page": 137
+     }
+    ],
+    "aa": [
+     "ch21.s08.s01.p08"
+    ]
+   },
+   {
+    "point": "張五常 argues from fieldwork on hundreds of licence and submission agreements and patent-office records; Alchian and Allen use a constructed numerical example of a drug costing $1 a pill and sold at $20.",
+    "kind": "method",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 124
+     },
+     {
+      "vol": 3,
+      "page": 130
+     },
+     {
+      "vol": 3,
+      "page": 139
+     }
+    ],
+    "aa": [
+     "ch21.s08.s01.p02",
+     "ch21.s08.s01.p03"
+    ]
+   }
+  ],
+  "column_use": "For a column on patents, drug prices or IP theft, cite 張五常 (vol. 3, pp. 123-139) on why patents differ from secrets and why patent races waste little; use Alchian and Allen ch21.s08.s01 for the clean point that a drug's price must be set against the whole cost of discovery, and Li L16.S3 to separate patents from licence monopolies.",
+  "glossary_terms": [
+   "發明專利",
+   "商業秘密",
+   "共用品",
+   "租值消散"
+  ],
+  "status": "ok",
+  "note": "Alchian and Allen's treatment is a few sections; trade secrets are mentioned only in passing (secret ingredients, ch21.s08.s02.p03). The glossary gives 發明專利 a defining page of vol. 3 p. 99, outside chapter 3.4; not checked."
+ },
+ {
+  "code": "INFO",
+  "topic": "Information costs, brand names, reputation and quality assurance",
+  "cheung": {
+   "coverage": "main",
+   "chapters": [
+    "3.8"
+   ],
+   "main_pages": [
+    {
+     "vol": 3,
+     "from": 247,
+     "to": 293
+    }
+   ],
+   "position": "張五常 studies 訊息費用 (information costs) from the goods outward rather than from what each person knows, choosing markets where such costs are extreme: Burmese jade, antiques and art. The difficulty, he holds, lies in concealment and deception, and markets respond with experts, warranties, brand names and clustering by quality. He dismisses the person-centred 訊息不對稱 (information asymmetry) theory, reading Akerlof's lemons as a new version of 葛氏定律 (Gresham's law) and reversing its conclusion, and he explains haggling and retail price maintenance by information costs plus idle capacity.",
+   "key_claims": [
+    {
+     "claim": "Starting from the good rather than the person reverses the lemons result: the goods whose quality information costs most relative to price are eliminated first, so good used cars drive out bad, and dealers' checks and warranties keep the market alive.",
+     "pages": [
+      {
+       "vol": 3,
+       "page": 253
+      },
+      {
+       "vol": 3,
+       "page": 254
+      },
+      {
+       "vol": 3,
+       "page": 255
+      }
+     ]
+    },
+    {
+     "claim": "In jade, sellers leave rough stones uncut and buyers bid under a towel to hide what they know; concealing valuable information raises information costs and is one reason a body of paid experts exists.",
+     "pages": [
+      {
+       "vol": 3,
+       "page": 264
+      },
+      {
+       "vol": 3,
+       "page": 265
+      },
+      {
+       "vol": 3,
+       "page": 268
+      }
+     ]
+    },
+    {
+     "claim": "A brand name guarantees quality and so helps goods cluster by quality (his 類聚定律); famous brands favour a one-price, no-haggling policy to protect that image.",
+     "pages": [
+      {
+       "vol": 3,
+       "page": 284
+      },
+      {
+       "vol": 3,
+       "page": 285
+      }
+     ]
+    },
+    {
+     "claim": "Where staff sit idle and information is costly, a shop that refuses to haggle is eliminated first; manufacturers' retail price maintenance aims to save bargaining costs, not, as Telser argued, to make retailers demonstrate the product.",
+     "pages": [
+      {
+       "vol": 3,
+       "page": 280
+      },
+      {
+       "vol": 3,
+       "page": 282
+      }
+     ]
+    }
+   ]
+  },
+  "aa": {
+   "coverage": "main",
+   "chapters": [
+    24,
+    25
+   ],
+   "main_sections": [
+    "ch25.s01",
+    "ch25.s02",
+    "ch25.s03",
+    "ch25.s05",
+    "ch25.s06",
+    "ch25.s14",
+    "ch25.s15",
+    "ch24.s10",
+    "ch24.s11"
+   ],
+   "position": "Alchian and Allen frame information costs as part of the problem of protecting parties who depend on each other's future performance. Brand names, reputation, franchise hostages and retail price maintenance are self-enforcing devices that work because a cheater would lose more future value than he gains; advertising cuts search costs, and announced uniform prices and blind blocks economize on haggling, itemizing and repeated inspection. Asymmetric information and adverse selection appear in the insurance chapter as a general problem met by risk classification.",
+   "key_claims": [
+    {
+     "claim": "A brand name is worth most for goods that are hard to evaluate before purchase and whose defects would be costly, because it cuts buyers' costs of judging a supplier's reliability.",
+     "anchors": [
+      "ch25.s01.p01",
+      "ch25.s01.p02"
+     ]
+    },
+    {
+     "claim": "Reputation enforces reliability only if the seller's gain from short-lived cheating is smaller than the resulting loss of goodwill.",
+     "anchors": [
+      "ch25.s03.p01",
+      "ch24.s11.p03"
+     ]
+    },
+    {
+     "claim": "A minimum retail price stops discounters from free riding on the presale demonstrations and fitting that full-service retailers provide.",
+     "anchors": [
+      "ch24.s10.p05",
+      "ch24.s10.p06",
+      "ch24.s10.p08"
+     ]
+    },
+    {
+     "claim": "Selling randomly filled or pre-assembled blocks, as in De Beers' sights, avoids wasteful duplicative sorting and inspection by each buyer.",
+     "anchors": [
+      "ch25.s15.p03",
+      "ch25.s15.box01.p03",
+      "ch25.s15.box01.p04"
+     ]
+    }
+   ]
+  },
+  "li": {
+   "coverage": "main",
+   "lectures": [
+    "L17"
+   ],
+   "position": "Li's lecture on information costs follows 張五常 closely: information asymmetry is a social fact, so information costs are almost all transaction costs; brands, advertising and price-as-quality signals lower them, while concealment and faking raise them; and Akerlof's lemons is rejected with evidence from Beijing's luxury used-car market. He extends the method with his own cases (Apple's deliberate queues and below-cost launch prices as advertising) and proposes replacing the concept of risk by information cost. Unlike 張五常, he uses adverse selection and moral hazard as working categories for insurance.",
+   "key_claims": [
+    {
+     "claim": "Brands lower the cost of recognising quality, and the real entry barrier is the quality behind the brand; the Soviet ban on trademarks lowered quality.",
+     "anchors": [
+      "L17.S2.P02"
+     ]
+    },
+    {
+     "claim": "Underpricing that produces queues for a new phone, and launch prices below direct cost, are forms of advertising, not dissipation or predation.",
+     "anchors": [
+      "L17.S2.P03",
+      "L17.S2.P04",
+      "L17.S2.P05"
+     ]
+    },
+    {
+     "claim": "The lemons market describes a non-existent phenomenon: high-value used cars can best bear inspection costs, so luxury used-car markets thrive.",
+     "anchors": [
+      "L17.S7.P05",
+      "L17.S7.P06",
+      "L17.S7.P07"
+     ]
+    },
+    {
+     "claim": "Information cost should replace risk as an analytic concept because changes in risk cannot be observed.",
+     "anchors": [
+      "L17.S5.P01"
+     ]
+    }
+   ]
+  },
+  "agreements": [
+   {
+    "point": "A brand name is a costly-to-maintain guarantee of quality whose value lies in lowering buyers' costs of judging what they buy.",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 284
+     },
+     {
+      "vol": 3,
+      "page": 285
+     }
+    ],
+    "aa": [
+     "ch25.s01.p01",
+     "ch25.s02.p01"
+    ]
+   },
+   {
+    "point": "Information is not free to acquire or to supply, and market institutions such as experts, dealers and advertising arise to reduce its cost rather than signalling a failure.",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 255
+     },
+     {
+      "vol": 3,
+      "page": 266
+     }
+    ],
+    "aa": [
+     "ch25.s06.p01",
+     "ch25.s06.p02"
+    ]
+   },
+   {
+    "point": "Where buyers know less than sellers, markets develop ways to sort quality (dealers' checks and warranties for used cars; risk classes by observable proxies for insurance) rather than collapsing.",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 255
+     }
+    ],
+    "aa": [
+     "ch34.s03.s04.p02",
+     "ch34.s03.s04.p03"
+    ]
+   }
+  ],
+  "differences": [
+   {
+    "point": "Alchian and Allen explain retail price maintenance as protection against discounters free riding on retailers' presale demonstrations (Telser's argument); 張五常 rejects that explanation, noting that Hong Kong watch makers fixed retail prices though watches need no demonstration, and attributes it to saving bargaining costs.",
+    "kind": "substance",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 282
+     }
+    ],
+    "aa": [
+     "ch24.s10.p05",
+     "ch24.s10.p06"
+    ]
+   },
+   {
+    "point": "Alchian and Allen present one announced price for all customers as a cost-saving feature of competition among several sellers; 張五常 argues that with idle staff and costly information the no-haggling shop is the first to be eliminated, so fixed prices persist mainly for brands guarding a quality image.",
+    "kind": "substance",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 280
+     },
+     {
+      "vol": 3,
+      "page": 285
+     }
+    ],
+    "aa": [
+     "ch25.s14.p01",
+     "ch25.s14.p02"
+    ]
+   },
+   {
+    "point": "Alchian and Allen use asymmetric information and adverse selection as a general framework present in all exchanges; 張五常 finds the person-centred asymmetry framing of little explanatory use and analyses information costs through the features of goods.",
+    "kind": "method",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 252
+     },
+     {
+      "vol": 3,
+      "page": 253
+     }
+    ],
+    "aa": [
+     "ch34.s03.s04.p01",
+     "ch34.s03.s04.p02"
+    ]
+   },
+   {
+    "point": "For heterogeneous gems, Alchian and Allen stress selling arrangements that economize on inspection (De Beers' take-it-or-leave-it boxes); 張五常 stresses deliberate concealment by jade sellers and buyers, which raises information costs and creates the experts' rent.",
+    "kind": "emphasis",
+    "cheung": [
+     {
+      "vol": 3,
+      "page": 264
+     },
+     {
+      "vol": 3,
+      "page": 268
+     }
+    ],
+    "aa": [
+     "ch25.s15.box01.p03",
+     "ch25.s15.box01.p04"
+    ]
+   }
+  ],
+  "column_use": "For a column on fakes, brands or second-hand markets, cite 張五常 (vol. 3, pp. 253-255, 284-291) for the reversed lemons argument, quality clustering and why counterfeits can help the genuine brand; use Alchian and Allen ch24-ch25 for the hostage and reputation logic of franchising and RPM, and Li L17.S2 and S7 for step-by-step modern examples (Apple queues, Beijing luxury used cars).",
+  "glossary_terms": [
+   "訊息費用",
+   "訊息不對稱",
+   "名牌",
+   "類聚定律",
+   "葛氏定律"
+  ],
+  "status": "ok",
+  "note": "Cheung's counterfeit-brand argument (vol. 3, pp. 289-291) has no counterpart in Alchian and Allen and is not listed as a difference. Cheung reports that Alchian and he both disagreed with Telser (p. 282), yet the Alchian and Allen text (ch24.s10) adopts a Telser-style free-riding account; the difference is recorded as between the two books as written."
+ },
+ {
+  "code": "COASE",
+  "topic": "Property rights, social cost, externalities and the Coase theorem",
+  "cheung": {
+   "coverage": "main",
+   "chapters": [
+    "4.1",
+    "4.2",
+    "4.3"
+   ],
+   "main_pages": [
+    {
+     "vol": 4,
+     "from": 45,
+     "to": 68
+    },
+    {
+     "vol": 4,
+     "from": 77,
+     "to": 88
+    }
+   ],
+   "position": "張五常 reads 科斯定律 (the Coase theorem) in three versions: invariance of resource use under any clear assignment of rights, a Pareto reading, and the statement that delineated rights are a precondition of exchange, which he prefers to call 科斯條件 (the Coase condition). He praises Coase for putting transaction costs at the centre but calls the zero-transaction-cost assumption a major error, since with no such costs there would be no need for markets; markets exist to reduce rent dissipation, so transaction costs and dissipation are two views of one thing. He dismisses externality theory as endless classification and, with his bee study, shows that apparent missing markets are handled by contracts, custom and etiquette.",
+   "key_claims": [
+    {
+     "claim": "In Coase's cattle-and-wheat case, once rights are clearly assigned the fence ends up in the same place whoever is liable; the assignment changes who is richer, and wealth effects are a minor quibble.",
+     "pages": [
+      {
+       "vol": 4,
+       "page": 53
+      },
+      {
+       "vol": 4,
+       "page": 54
+      }
+     ]
+    },
+    {
+     "claim": "The version that rights must be delineated before goods can be traded is better called the Coase condition: exchange is a trade in rights, a point the classical exchange theorem left implicit.",
+     "pages": [
+      {
+       "vol": 4,
+       "page": 56
+      }
+     ]
+    },
+    {
+     "claim": "Assuming zero transaction costs is a serious error, because without them there would be no market at all; markets arise to cut the rent dissipation that non-market arrangements would cause.",
+     "pages": [
+      {
+       "vol": 4,
+       "page": 54
+      },
+      {
+       "vol": 4,
+       "page": 58
+      },
+      {
+       "vol": 4,
+       "page": 59
+      }
+     ]
+    },
+    {
+     "claim": "Externality theory is unending classification; contract terms, custom and etiquette handle mutual effects, and talk of externalities is no ground for government intervention.",
+     "pages": [
+      {
+       "vol": 4,
+       "page": 78
+      },
+      {
+       "vol": 4,
+       "page": 80
+      },
+      {
+       "vol": 4,
+       "page": 82
+      }
+     ]
+    },
+    {
+     "claim": "Meade's example of bees and orchards without a market was a myth: his 1972 Washington fieldwork found priced pollination contracts and nectar rents.",
+     "pages": [
+      {
+       "vol": 4,
+       "page": 84
+      },
+      {
+       "vol": 4,
+       "page": 85
+      }
+     ]
+    }
+   ]
+  },
+  "aa": {
+   "coverage": "main",
+   "chapters": [
+    2,
+    3,
+    13
+   ],
+   "main_sections": [
+    "ch02.s01",
+    "ch02.s02",
+    "ch03.s04",
+    "ch13.s02",
+    "ch13.s04",
+    "ch13.s09"
+   ],
+   "position": "Alchian and Allen build the economy on property rights: private property means exclusive rights to use, to transfer and to take the income, and rights are the rules of the game. Without naming Coase, they show with a view-blocking building that tradable rights send a resource to its highest-valued use whoever holds them initially, and they apply the same logic to a Los Angeles market in pollution rights. They keep the externality concept, defined as effects for which no agreed compensation is made, and attribute pollution and so-called market failures to the absence of private property rights.",
+   "key_claims": [
+    {
+     "claim": "Private property rights combine the right to decide use, the right to sell, and the right to the resulting income and loss; if any one is missing, the rights are not private.",
+     "anchors": [
+      "ch02.s02.p01"
+     ]
+    },
+    {
+     "claim": "Whether the neighbour holds the right to the view or the builder the right to build decides only who becomes richer, not whether the building goes up.",
+     "anchors": [
+      "ch13.p03",
+      "ch13.p04",
+      "ch13.p05",
+      "ch13.s02.p01"
+     ]
+    },
+    {
+     "claim": "Pollution is use of an unowned resource without compensation, and tradable pollution rights move emissions to their highest-valued uses for a given cap.",
+     "anchors": [
+      "ch03.s04.s01.p01",
+      "ch13.s02.s02.p03",
+      "ch13.s02.s02.p06"
+     ]
+    },
+    {
+     "claim": "Externalities are effects on others for which mutually agreed compensation is not made; trivial ones are tolerated, and etiquette, ostracism and law help internalize them.",
+     "anchors": [
+      "ch03.s04.p01",
+      "ch03.s04.p05",
+      "ch13.s09.p03"
+     ]
+    }
+   ]
+  },
+  "li": {
+   "coverage": "main",
+   "lectures": [
+    "L23",
+    "L24"
+   ],
+   "position": "Li presents 張五常's three versions of the Coase theorem, numbered in reverse order (his first is the delineation condition, his third the invariance result), and splits private property into use, income and transfer rights. He follows 張五常 in arguing that zero transaction costs would make markets and courts unnecessary, cites 張五常's earlier restatement with constant rather than zero transaction costs, and adds that people choose the assignment of rights with the lower transaction cost. On externalities he restates 張五常's bee study and contract view, sorting apparent externalities into three contractual causes.",
+   "key_claims": [
+    {
+     "claim": "The first version, delineation of rights as the prelude to exchange, is a special case of rules of the game supporting the price criterion.",
+     "anchors": [
+      "L23.S1.P03",
+      "L23.S1.P04"
+     ]
+    },
+    {
+     "claim": "With positive transaction costs the theorem does not fail; rights tend to be assigned where transaction costs are lower, as with air rights given to residents rather than to the factory.",
+     "anchors": [
+      "L23.S3.P12",
+      "L23.S3.P13"
+     ]
+    },
+    {
+     "claim": "If transaction costs were zero there would be no need for markets or legal rights, so the third version contains a contradiction, repaired by assuming constant transaction costs.",
+     "anchors": [
+      "L23.S3.P16",
+      "L23.S3.P17"
+     ]
+    },
+    {
+     "claim": "Apparent externalities arise because rights are undefined, contract terms are incomplete, or some margins are left unequal because equalizing them costs more than it gains.",
+     "anchors": [
+      "L24.S3.P01",
+      "L24.S3.P03"
+     ]
+    }
+   ]
+  },
+  "agreements": [
+   {
+    "point": "Property rights are the rules of the game that govern competition, and behaviour cannot be understood without knowing who holds what rights.",
+    "cheung": [
+     {
+      "vol": 1,
+      "page": 101
+     },
+     {
+      "vol": 1,
+      "page": 102
+     }
+    ],
+    "aa": [
+     "ch02.s01.p03",
+     "ch02.s01.p04"
+    ]
+   },
+   {
+    "point": "With clearly assigned, tradable rights, the initial assignment determines who is richer, not how the resource is used.",
+    "cheung": [
+     {
+      "vol": 4,
+      "page": 53
+     },
+     {
+      "vol": 4,
+      "page": 54
+     }
+    ],
+    "aa": [
+     "ch13.p03",
+     "ch13.s02.p01"
+    ]
+   },
+   {
+    "point": "Harmful effects such as pollution, and the phenomena called market failure, stem from resources without delineated property rights rather than from markets.",
+    "cheung": [
+     {
+      "vol": 4,
+      "page": 77
+     }
+    ],
+    "aa": [
+     "ch13.p02",
+     "ch03.s04.s01.p01"
+    ]
+   },
+   {
+    "point": "Custom, etiquette and social sanctions do much of the work of handling people's effects on one another where explicit prices would be too costly.",
+    "cheung": [
+     {
+      "vol": 4,
+      "page": 81
+     },
+     {
+      "vol": 4,
+      "page": 82
+     }
+    ],
+    "aa": [
+     "ch03.s04.p05",
+     "ch13.s09.p03"
+    ]
+   }
+  ],
+  "differences": [
+   {
+    "point": "Alchian and Allen keep externality as a working concept, positive and negative, physical and pecuniary, and note it as a reason for laws such as compulsory schooling; 張五常 rejects externality theory as endless classification that explains nothing and gives no ground for intervention.",
+    "kind": "substance",
+    "cheung": [
+     {
+      "vol": 4,
+      "page": 78
+     },
+     {
+      "vol": 4,
+      "page": 80
+     },
+     {
+      "vol": 4,
+      "page": 82
+     }
+    ],
+    "aa": [
+     "ch03.s04.p01",
+     "ch03.s04.s03.p01",
+     "ch13.s09.p04"
+    ]
+   },
+   {
+    "point": "Alchian and Allen state the invariance result without dwelling on transaction costs and, where negotiating with many parties is too costly, turn to government agencies; 張五常 makes the zero-transaction-cost premise the central flaw and argues that markets, rights and other institutions exist precisely because such costs are positive.",
+    "kind": "emphasis",
+    "cheung": [
+     {
+      "vol": 4,
+      "page": 58
+     },
+     {
+      "vol": 4,
+      "page": 59
+     }
+    ],
+    "aa": [
+     "ch13.p03",
+     "ch13.s02.p02"
+    ]
+   },
+   {
+    "point": "Alchian and Allen illustrate with constructed classroom cases (a building blocking a view, a two-firm pollution-rights trade); 張五常 argues from Coase's history and his own field study of bee-pollination contracts.",
+    "kind": "method",
+    "cheung": [
+     {
+      "vol": 4,
+      "page": 52
+     },
+     {
+      "vol": 4,
+      "page": 85
+     }
+    ],
+    "aa": [
+     "ch13.p04",
+     "ch13.s02.s02.p06"
+    ]
+   }
+  ],
+  "column_use": "For a column on pollution, neighbour disputes or 'market failure', cite 張五常 (vol. 4, pp. 52-59, 77-85) on the three versions of the Coase theorem, the zero-transaction-cost error and the bee myth; use Alchian and Allen ch13 for a clean worked example of invariance and tradable pollution rights, and Li L23-L24 for a step-by-step account (with the warning that Li numbers the three versions in reverse).",
+  "glossary_terms": [
+   "科斯定律",
+   "科斯條件",
+   "外部效應",
+   "產權",
+   "交易費用"
+  ],
+  "status": "ok",
+  "note": "Alchian and Allen never name Coase; the invariance argument in ch13 is unattributed. The first agreement cites 張五常 vol. 1 (rules of the game), outside the chapters listed for this topic. Li's numbering of the Coase versions is the reverse of 張五常's."
+ },
+ {
+  "code": "DISSIPATION",
+  "topic": "Rent dissipation, the commons, and price controls",
+  "cheung": {
+   "coverage": "main",
+   "chapters": [
+    "4.3",
+    "4.4"
+   ],
+   "main_pages": [
+    {
+     "vol": 4,
+     "from": 69,
+     "to": 127
+    },
+    {
+     "vol": 2,
+     "from": 205,
+     "to": 207
+    }
+   ],
+   "position": "租值消散 (rent dissipation) is the loss of part or all of a resource's value when people compete for it without delineated rights; it exists only in society, is a form of institution or transaction cost, and market price is the one competitive criterion that does not cause it. He corrects Gordon's open-fishery analysis (full dissipation needs infinitely many identical fishing units) and uses undissipated rent at the margin as a test that an analysis is wrong. 價格管制 (price control) leaves part of the income without an owner; non-price criteria replace price, and the theory's task is to predict which one, namely the criterion that dissipates least under the constraints, rather than to talk of shortage.",
+   "key_claims": [
+    {
+     "claim": "Rent dissipation arises only from competition among people where rights are not defined, counts as an institution or broad transaction cost, and market price alone among competitive criteria does not cause it.",
+     "pages": [
+      {
+       "vol": 4,
+       "page": 69
+      },
+      {
+       "vol": 4,
+       "page": 71
+      },
+      {
+       "vol": 4,
+       "page": 98
+      }
+     ]
+    },
+    {
+     "claim": "An analysis that leaves at the margin rent that ought to be dissipated must be wrong; he uses this as his working general-equilibrium check.",
+     "pages": [
+      {
+       "vol": 4,
+       "page": 90
+      }
+     ]
+    },
+    {
+     "claim": "In an open fishery each firm decides at the margin, so the rent is fully dissipated only if fishing units are infinitely many, extending Cournot's duopoly; Gordon's average-product reasoning was the flaw.",
+     "pages": [
+      {
+       "vol": 4,
+       "page": 98
+      },
+      {
+       "vol": 4,
+       "page": 99
+      },
+      {
+       "vol": 4,
+       "page": 100
+      }
+     ]
+    },
+    {
+     "claim": "Under price control the gap between market and controlled price has no defined owner; queues and other criteria replace price, 'shortage' and 'failure to clear' are untestable, and competitors adopt the least-dissipating criterion.",
+     "pages": [
+      {
+       "vol": 4,
+       "page": 120
+      },
+      {
+       "vol": 4,
+       "page": 121
+      },
+      {
+       "vol": 4,
+       "page": 122
+      },
+      {
+       "vol": 2,
+       "page": 205
+      }
+     ]
+    },
+    {
+     "claim": "Hong Kong's postwar rent control produced subletting chains and rooftop huts, contractual arrangements that reduced the dissipation.",
+     "pages": [
+      {
+       "vol": 4,
+       "page": 123
+      },
+      {
+       "vol": 4,
+       "page": 124
+      }
+     ]
+    }
+   ]
+  },
+  "aa": {
+   "coverage": "main",
+   "chapters": [
+    12,
+    22
+   ],
+   "main_sections": [
+    "ch12.s01",
+    "ch12.s02",
+    "ch12.s03",
+    "ch12.s10",
+    "ch22.s05.s09"
+   ],
+   "position": "Alchian and Allen analyse price ceilings as creating an excess of amount demanded at the controlled money price (misleadingly called a shortage), which shifts competition to non-money forms; the full price is not held down, only its composition changes, and costly forms of competition replace money transfers. They treat overuse of unowned resources as the tragedy of the commons, illustrated by an open-access communal fishing boat, and note that people devise customs and rules to limit it. Both problems are traced to unspecified or unenforced private property rights.",
+   "key_claims": [
+    {
+     "claim": "Holding rent below the market-clearing price leaves amount demanded above amount available, an excess that is perversely called a housing shortage.",
+     "anchors": [
+      "ch12.s01.p03"
+     ]
+    },
+    {
+     "claim": "Price controls do not hold down the full price; they shift competition to non-money forms and change how the price is paid.",
+     "anchors": [
+      "ch12.s02.p03",
+      "ch12.s02.p04",
+      "ch12.s10.p01"
+     ]
+    },
+    {
+     "claim": "Suppliers would rather receive money than have demanders compete in costly ways such as queues, which is why non-price competition is usually counted as waste.",
+     "anchors": [
+      "ch12.s03.p01",
+      "ch12.s03.p02"
+     ]
+    },
+    {
+     "claim": "With open access and equal sharing, a communal boat fills until each member's share equals what he could catch from shore, so the gain from the boat vanishes; this is the tragedy of the commons, which communities curb with customary rules.",
+     "anchors": [
+      "ch22.s05.s09.p04",
+      "ch22.s05.s09.p05",
+      "ch22.s05.s09.p06"
+     ]
+    }
+   ]
+  },
+  "li": {
+   "coverage": "main",
+   "lectures": [
+    "L09",
+    "L25"
+   ],
+   "position": "Li restates 張五常 almost point for point: price control infringes the seller's income right, the textbook shortage diagram is refuted by key money and signing fees, only the price criterion avoids dissipation, and competitors choose the non-price criterion that dissipates least. He adds his own worked example (a 1,000-yuan rent capped at 800, recovered by a signing fee), sorts dissipation into higher transaction costs and lower asset value, and uses the lake version of the commons from 張五常's earlier edition.",
+   "key_claims": [
+    {
+     "claim": "The textbook analysis of a price ceiling is refuted by landlords recovering the capped rent through signing fees, key money and 'shoe money'.",
+     "anchors": [
+      "L09.S3.P10",
+      "L09.S3.P11"
+     ]
+    },
+    {
+     "claim": "The price criterion causes no dissipation, while queues, force, seniority and allocation by superiors all do.",
+     "anchors": [
+      "L25.S2.P01",
+      "L25.S2.P02"
+     ]
+    },
+    {
+     "claim": "Dissipation under price control takes two forms, higher transaction costs and lower asset value, and people choose the criterion that minimizes both, as with the 1970s US petrol-and-lubricant tie.",
+     "anchors": [
+      "L25.S3.P05",
+      "L25.S3.P07",
+      "L25.S3.P08"
+     ]
+    },
+    {
+     "claim": "In reality dissipation is not total because people differ in time costs, skills and information, and licences limit entry.",
+     "anchors": [
+      "L25.S1.P06"
+     ]
+    }
+   ]
+  },
+  "agreements": [
+   {
+    "point": "A price ceiling does not abolish competition or lower the full price; buyers compete by other means such as queuing, and the controlled gap is paid in non-money forms.",
+    "cheung": [
+     {
+      "vol": 4,
+      "page": 120
+     },
+     {
+      "vol": 4,
+      "page": 121
+     }
+    ],
+    "aa": [
+     "ch12.s02.p04",
+     "ch12.s10.p01"
+    ]
+   },
+   {
+    "point": "Competing by price only transfers wealth, while competing by queues and similar means uses up resources, which is the waste.",
+    "cheung": [
+     {
+      "vol": 4,
+      "page": 120
+     },
+     {
+      "vol": 2,
+      "page": 205
+     }
+    ],
+    "aa": [
+     "ch12.s03.p01",
+     "ch12.s03.p02"
+    ]
+   },
+   {
+    "point": "The root of both price-control waste and the commons problem is that rights to the income or resource are not delineated as private property.",
+    "cheung": [
+     {
+      "vol": 4,
+      "page": 97
+     },
+     {
+      "vol": 4,
+      "page": 120
+     }
+    ],
+    "aa": [
+     "ch12.s10.p02",
+     "ch22.s05.s09.p05"
+    ]
+   },
+   {
+    "point": "A private owner's toll removes the excess congestion of an open road, and users of commons devise rules that limit entry.",
+    "cheung": [
+     {
+      "vol": 4,
+      "page": 92
+     },
+     {
+      "vol": 4,
+      "page": 97
+     }
+    ],
+    "aa": [
+     "ch22.s05.s09.p04",
+     "ch22.s05.s09.p06"
+    ]
+   }
+  ],
+  "differences": [
+   {
+    "point": "Alchian and Allen's communal boat loses all its rent because entrants share the pooled catch equally until the average equals the shore alternative; 張五常 argues that when each fisher decides at the margin, full dissipation needs infinitely many competitors, and he faults Gordon's reliance on average product.",
+    "kind": "substance",
+    "cheung": [
+     {
+      "vol": 4,
+      "page": 98
+     },
+     {
+      "vol": 4,
+      "page": 99
+     },
+     {
+      "vol": 4,
+      "page": 100
+     }
+    ],
+    "aa": [
+     "ch22.s05.s09.p03",
+     "ch22.s05.s09.p04"
+    ]
+   },
+   {
+    "point": "張五常 requires a price-control theory to predict which substitute criterion will be adopted (the least-dissipating one) and calls 'shortage' and 'not clearing' untestable; Alchian and Allen still describe excess amount demanded at the money price and list the consequences of controls without a rule for choosing among criteria.",
+    "kind": "method",
+    "cheung": [
+     {
+      "vol": 4,
+      "page": 121
+     },
+     {
+      "vol": 4,
+      "page": 122
+     },
+     {
+      "vol": 2,
+      "page": 206
+     }
+    ],
+    "aa": [
+     "ch12.s01.p03",
+     "ch12.s10.p01"
+    ]
+   },
+   {
+    "point": "The same phenomena go by different names: Alchian and Allen speak of non-price competition, full price and the tragedy of the commons; 張五常 of 租值消散 and of competitive criteria replacing market price.",
+    "kind": "terminology",
+    "cheung": [
+     {
+      "vol": 4,
+      "page": 71
+     },
+     {
+      "vol": 4,
+      "page": 120
+     }
+    ],
+    "aa": [
+     "ch12.s02.p01",
+     "ch22.s05.s09.p05"
+    ]
+   },
+   {
+    "point": "張五常 makes dissipation a general analytic tool, equating it with transaction cost and using undissipated marginal rent to detect errors; Alchian and Allen treat the waste of non-price competition as one consequence of controls and caution that waste is not necessarily wrong by all criteria.",
+    "kind": "emphasis",
+    "cheung": [
+     {
+      "vol": 4,
+      "page": 59
+     },
+     {
+      "vol": 4,
+      "page": 90
+     }
+    ],
+    "aa": [
+     "ch12.s03.p02"
+    ]
+   }
+  ],
+  "column_use": "For a column on rent caps, fuel-price controls or overfished commons, cite 張五常 (vol. 4, pp. 97-100 and 119-124; vol. 2, p. 205) for the least-dissipation principle and Hong Kong's rent-control cases; use Alchian and Allen ch12 for a clear supply-and-demand account of non-price competition and ch22's Codlandia boat for a numerical commons example, and Li L09.S3 and L25 for step-by-step worked cases (signing fees, petrol-and-lubricant ties).",
+  "glossary_terms": [
+   "租值消散",
+   "價格管制",
+   "公海漁業",
+   "收入權",
+   "交易費用"
+  ],
+  "status": "ok",
+  "note": "Alchian and Allen's commons example (ch22.s05.s09) assumes equal sharing of a pooled catch, which differs from the open-fishery setup 張五常 analyses; the first difference should be read with that in mind. The term 'rent dissipation' appears in Alchian and Allen only in passing (airline regulation, ch40.s10.s04), not checked further."
+ }
+]

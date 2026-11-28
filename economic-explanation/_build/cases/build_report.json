@@ -1,0 +1,226 @@
+{
+ "left_out": [],
+ "dropped_by_checker": [
+  {
+   "chapter": "1.1",
+   "name": "高山上物重減輕的溫度理論",
+   "why": "A made-up sequence of experiments whose only job is to define ad hoc theory (特殊理論) and the cost of rescuing a refuted theory; he does not use it to argue about any situation, so under the stylised rule it is an illustration of a rule of method, not a case. The details as listed do match pp. 50-52."
+  },
+  {
+   "chapter": "1.1",
+   "name": "價格管制下的競爭準則無限制",
+   "why": "A general claim with no situation attached: no place, good or episode, only a generic price ceiling used to clarify the term 'unlimited' (無限制) at a student's request, with a pointer to the full treatment in vol. 4 ch. 4 s. 3. It is a criticism of the traditional analysis, not a worked case. What the entry says does match p. 64."
+  },
+  {
+   "chapter": "1.2",
+   "name": "斯密論農地使用制度的演變",
+   "why": "Two sentences on p. 80 reporting Smith's inference and Cheung's verdict on it; the page gives no situation at all (no place, period, institutions or what Smith observed), so it is an assessment of another writer's view with no situation attached, cited as one supporting instance for the claim that the Wealth of Nations reasons from survival of the fittest. The entry's wording is accurate to the page, but there is no case here for a reader to look up."
+  },
+  {
+   "chapter": "1.2",
+   "name": "捐款免稅與捐錢行為",
+   "why": "Not a distinct situation: a single rhetorical question on p. 89 (no place, period or data), asked in reply to the anonymous-donor objection inside the Deng Pufang example. The page states no tax mechanism; the entry's constraint and conclusion are borrowed from the general statement on p. 88. Folded into entry 4."
+  },
+  {
+   "chapter": "1.2",
+   "name": "以改變自私為本的主義在中國失敗",
+   "why": "A general claim, not a case: p. 90 gives one conditional sentence and then says in a single short sentence that this was China's past experience. The ism, the policies, the period and what happened are not named, and he does not argue from it. The entry reports the page accurately, but there is no situation attached."
+  },
+  {
+   "chapter": "1.3",
+   "name": "市場被貶仍再出現",
+   "why": "A general claim in one sentence on p. 106 with no place, episode or people; it is the inference he draws from the rent-dissipation point, not a situation used as a case."
+  },
+  {
+   "chapter": "1.3",
+   "name": "立法會議員解釋法例",
+   "why": "Hypothetical on p. 111: it is framed as what legislators would say if asked about some unnamed law, with no particular law, occasion or reply. It is a criticism of lay explanations with no situation attached."
+  },
+  {
+   "chapter": "1.5",
+   "name": "農業大豐收與教育資助：弗里德曼分析的例外",
+   "why": "Stylised and not used to argue about a situation: two one-sentence hypotheticals (p. 142-143) offered as logical counterexamples to Friedman's general-equilibrium argument, i.e. a criticism of a theory. If kept, two details need correcting: the page says the people's real income rises in the harvest case (not 'farm-produce consumers'), and the remark that total social income does not rise is made only of the education subsidy."
+  },
+  {
+   "chapter": "1.5",
+   "name": "連天大雨與雨傘",
+   "why": "Stylised; pages and content are accurate (p. 143-144), but it only illustrates the distinction between demand and quantity demanded and the need to hold demand-side factors constant. No situation is argued about."
+  },
+  {
+   "chapter": "1.5",
+   "name": "飛機失事與機票需求",
+   "why": "Stylised; accurately reported (p. 144, 146-147), but it only illustrates the methodological rule that an observable change in information, not an unobservable change of taste, yields a testable implication. No situation is argued about."
+  },
+  {
+   "chapter": "1.5",
+   "name": "試聽古典音樂",
+   "why": "Stylised; accurately reported (p. 147), but it is a second illustration of the constant-taste assumption, not an argument about a situation."
+  },
+  {
+   "chapter": "1.5",
+   "name": "兩本教育與學術文集定價",
+   "why": "Duplicate of entry 17 after merging: the two price guesses are one paired case on p. 164. Its content (HK$100, double the usual price, no close substitute, sales still good) is folded into the fixed entry 17."
+  },
+  {
+   "chapter": "1.6",
+   "name": "飛巴黎度假叫較貴紅酒",
+   "why": "merged into entry 14: a one-sentence illustration with nothing said about it separately"
+  },
+  {
+   "chapter": "1.6",
+   "name": "自費補習與免費大學上課",
+   "why": "merged into entry 14: a one-sentence illustration with nothing said about it separately"
+  },
+  {
+   "chapter": "1.7",
+   "name": "價格管制下的補充準則",
+   "why": "Not a case under INSTRUCTIONS.md: a general argument against the shortage/disequilibrium reading of price control, with no place, date, good or people and nothing that happens. It is a criticism of the scissors analysis with no situation attached. Also p. 200 only mentions his 1974 paper in one sentence, and two of the three anchors occur on p. 202 only."
+  },
+  {
+   "chapter": "1.9",
+   "name": "長頸鹿與自然淘汰",
+   "why": "Facts and anchors check out (長頸鹿, 短頸, 達爾文 all on p. 239; the teacher is unnamed and the entry names no one), but this is a biology example used only for a point of method: that the idea of natural selection stays useful in economic explanation. He applies it to no economic situation on pp. 239-240, saying only that he will use it often for competitive behaviour later. Under the rule for stylised examples it is not a case."
+  },
+  {
+   "chapter": "2.2",
+   "name": "借蘋果還金山橙",
+   "why": "Illustrates the definition of interest and of a numeraire in a barter world (p. 33, checked against the scan); it is not used to argue about any situation. The page also does not say whether the example is Fisher's or the author's, so the credit to 費雪 was unsupported."
+  },
+  {
+   "chapter": "2.2",
+   "name": "果園的收入與財富",
+   "why": "The orchard on pp. 34-35 and 38 only unpacks Fisher's definitions of income, wealth and annuity income; no argument about a situation is made with it."
+  },
+  {
+   "chapter": "2.2",
+   "name": "馬耕田",
+   "why": "The ploughing-horse question on p. 39 illustrates the definition of capital asset against the textbook split of labour and assets; a classification point with no situation argued."
+  },
+  {
+   "chapter": "2.2",
+   "name": "財富一百萬的收入與儲蓄",
+   "why": "The 1 million at 8 per cent example on pp. 40-41 only illustrates the definition of income as maximum possible consumption and of saving and investment; no situation is argued."
+  },
+  {
+   "chapter": "2.2",
+   "name": "盡傾所有投資然後借錢花天酒地",
+   "why": "A theorem with a one-sentence illustration (pp. 52-53); the invest-everything-and-borrow line only restates the separation theorem and the transaction-cost remark is a qualification of it, not a situation argued."
+  },
+  {
+   "chapter": "2.4",
+   "name": "貨幣與銀行不是倉庫",
+   "why": "A general claim about money and banks with no situation attached: no place, no people, nothing that happens. The Friedman remark is a concession in one clause, not a case he uses."
+  },
+  {
+   "chapter": "2.4",
+   "name": "知識資產與求學",
+   "why": "General claims about knowledge as an asset and about study, with no situation in which something happens. His patents and trade-secrets study is mentioned on p. 108 without any finding, and the modern-home remark is a one-sentence aside."
+  },
+  {
+   "chapter": "2.6",
+   "name": "自然壟斷少見與競爭需要碗形成本",
+   "why": "a criticism of the traditional long-run cost curve with no concrete situation: no place, good or people, only the general remarks that mass production lowers average cost and that real instances of natural monopoly are hard to find (p. 156). The entry also misstates the argument: under the four traditional assumptions the page says the long-run curve would be flat, not continuously falling; and 'many producers of the same good compete' is put on the page as a condition, not as an observation. The concrete version of this conflict is the publishing entry (index 12)."
+  },
+  {
+   "chapter": "2.6",
+   "name": "赫舒拉發的草蜢例子",
+   "why": "one sentence on p. 155 reporting a classroom illustration by Hirshleifer; the author states no constraint, draws no conclusion from it and does not use it in the argument that follows, so it fails the definition of a case (same footing as the Viner and Y. K. Wong story, which was rightly left out). If kept it would also need kind 'others-work', not 'stylised'."
+  },
+  {
+   "chapter": "3.3",
+   "name": "完善競爭只限期貨類產品",
+   "why": "A general claim about the perfect-competition model with no situation attached: the goods are only named in a list, nothing is observed or happens, and the Shennong remark is a hypothetical. Fails the definition of a case."
+  },
+  {
+   "chapter": "3.5",
+   "name": "反托拉斯起訴的兩個規律",
+   "why": "Not a case under INSTRUCTIONS.md: two general regularities asserted in one paragraph (no small firm sued; fewer cases under Republicans) with no concrete situation, firm or episode attached. Also the second half of the recorded conclusion (the law has no clear definition) comes from the preceding paragraph, not from these regularities."
+  },
+  {
+   "chapter": "4.1",
+   "name": "戴維德的捆綁銷售與有結構的合約",
+   "why": "Not a case. Pages 27 and 42 give an account of where his idea of contract structure came from (Director's oral teaching on tie-in sales, Alchian on competition). No tie-in sale is described: there is no place, no good, no seller or buyer and nothing that happens. The statements in the entry are accurate to the page, but a reader looking up tie-in sales would find no worked case here."
+  },
+  {
+   "chapter": "5.2",
+   "name": "擲毫遊戲與運情",
+   "why": "A one-sentence invitation to students to design a coin-tossing game, with no numbers worked; it only illustrates the general probability claim that luck cannot polarise a populous society and is not applied to any situation. Pp. 82 and 84 repeat the probability claim but do not mention the game."
+  },
+  {
+   "chapter": "5.2",
+   "name": "通脹對富人損害較少",
+   "why": "A general claim (the second of his four sources of polarisation) with no situation attached; the only factual remark is that inflationary periods have outnumbered deflationary ones since the Second World War, which he does not develop into a case."
+  },
+  {
+   "chapter": "5.2",
+   "name": "貪污普及加重分化",
+   "why": "A general argument (the third source of polarisation) with no place, people or episode; the remark on developing countries is a wager he says needs no checking, not an observed situation."
+  },
+  {
+   "chapter": "5.2",
+   "name": "文化維繫中國數千年",
+   "why": "Not a case under INSTRUCTIONS.md: pp. 112-113 are the section's closing thesis (shared culture as a set of accepted contracts lowering institutional costs) plus a criticism of colleagues' and Friedman's approach, with no concrete situation beyond 'China across its history'. The fields are accurate to the page, but it is a general claim, and the 分久必合 material it leans on is at the top of p. 103, covered elsewhere."
+  },
+  {
+   "chapter": "5.5",
+   "name": "街頭賣花生與件工公司",
+   "why": "A hypothetical introduced with 'suppose' on p. 203, used only to show that the two-person diagram still holds once production is brought in and that product and factor markets are one market under different contract forms. It illustrates a theorem; no actual situation is argued about. The one use he makes of the piece-rate lens on a real case (Smith's pin factory, p. 204) is already entry 3. The content of the entry is accurate to the page; the fault is only that it is not a case."
+  },
+  {
+   "chapter": "5.5",
+   "name": "蜜蜂冬天採蜜",
+   "why": "One sentence on p. 208 illustrating a general methodological remark (regularities of living things are less stable than those of inanimate things). No place, no observation of his own, no constraint, and it is not used to argue about any situation. The entry's own constraint field concedes there is no economic constraint."
+  },
+  {
+   "chapter": "5.5",
+   "name": "華大的自由與中國大學制度",
+   "why": "Autobiography and opinion on pp. 211-213 about the prospects of his book. He applies no part of the theory to it: no constraint, cost, contract or competition analysis is named, and the contrast with mainland universities is asserted, not argued economically. The details recorded are accurate to the pages (三個月, 諾斯, 貝克曼, the Chicago remark), but it is not a case under the instructions; the reader's own 'uncertain' note says as much."
+  }
+ ],
+ "fixed_by_checker": 161,
+ "added_by_checker": 16,
+ "unknown_tags": {},
+ "unverified_chapters": [],
+ "terms_removed": [
+  [
+   "2.2",
+   "二〇〇八年金融危機與乘數效應",
+   "過渡性收入"
+  ],
+  [
+   "2.3",
+   "中國與日本的國民收入比較",
+   "國際比較"
+  ],
+  [
+   "3.1",
+   "街頭推銷的鑽石",
+   "需求與需求量"
+  ],
+  [
+   "3.7",
+   "左鞋右鞋分開訂價",
+   "固定比率"
+  ],
+  [
+   "3.8",
+   "假勞力士替真貨賣廣告",
+   "免費廣告"
+  ],
+  [
+   "4.3",
+   "公路應否收費：零成本與高成本",
+   "公路收費"
+  ],
+  [
+   "5.3",
+   "明清私營錢莊",
+   "私營貨幣"
+  ],
+  [
+   "5.3",
+   "國際戰亂有利美元",
+   "美元強勢"
+  ]
+ ]
+}

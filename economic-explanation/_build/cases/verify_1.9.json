@@ -1,0 +1,39 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "ok", "reason": "All three anchors are on the cited pages (價格分歧 on 237 and 238; 資源空置 and 全線逼銷 on 238). On bundling and full-line forcing the entry says only what p. 238 says: that street-level observation gave him explanations far from the textbook ones. The uncertain note correctly records that no detail is given here."},
+    {"index": 1, "verdict": "ok", "reason": "Anchors 香港, 跑工廠 and 需求曲線 are all on p. 240; the case runs onto p. 241. The three teachers, the mild mismatch with observed behaviour, the long period of supplementing price and quantity, and the survival-of-the-fittest framing are all on the page. The constraint field is rightly 'not stated'."},
+    {"index": 2, "verdict": "drop", "reason": "Facts and anchors check out (長頸鹿, 短頸, 達爾文 all on p. 239; the teacher is unnamed and the entry names no one), but this is a biology example used only for a point of method: that the idea of natural selection stays useful in economic explanation. He applies it to no economic situation on pp. 239-240, saying only that he will use it often for competitive behaviour later. Under the rule for stylised examples it is not a case."}
+  ],
+  "missed": [
+    {
+      "name_zh": "街頭賣花生的人與工廠件工",
+      "name_en": "The lone street peanut seller who joins a factory on piece rates",
+      "kind": "stylised",
+      "place_time": "",
+      "phenomenon": "A man grows peanuts, processes them and sells them on the street by himself, exchanging his own factors of production for other people's goods through the market. He then supposes the same man, to earn more, joins a factory and works with others under a manager's direction, contributing only a small part of the product.",
+      "constraint": "Once production is brought in, the law of diminishing marginal product (邊際產量下降定律) is added to the seller's own demand for his factors in shaping his marginal cost. In the factory the method of pay does the work: piece rates (件工) versus wages by time, where time serves as a proxy measure of each worker's contribution.",
+      "conclusion": "With production the analysis is basically unchanged: in equilibrium the seller's marginal cost of production equals the consumers' marginal use value (邊際用值). Seen through piece rates, the factory worker in effect sells his output to the manager, who combines it with other workers' parts into another product, so this is still a product market. Only when pay is by time do the product market and the factor market separate into two kinds of market, though equilibrium and the implications of competition stay the same in principle. He adds that diminishing marginal product makes a Giffen good (吉芬物品) logically even less possible, since Marshall's example, bread, is a factor of production as well as a consumer good.",
+      "problem_types": ["piece-rate-wages", "firm-organisation"],
+      "terms_zh": ["件工", "邊際產量下降定律", "自甘為奴", "時間工資", "吉芬物品"],
+      "pages": [{"vol": 1, "from": 229, "to": 230}],
+      "anchor_terms": ["花生", "件工", "經理人"],
+      "source": "own",
+      "uncertain": "A made-up extension of the 1971 two-person diagram, with no numbers. He defers the time-wage question to his later analysis of the firm."
+    },
+    {
+      "name_zh": "實驗經濟學的人造實驗室",
+      "name_en": "Experimental economists building their own laboratory",
+      "kind": "observed",
+      "place_time": "In recent years; no place given",
+      "phenomenon": "Some economists have tried to build a laboratory of their own, under the name experimental economics (實驗經濟學). They contrive a situation, put outsiders who do not know what is going on into it, and watch how they behave. He says he knows two of the leading figures, without naming them.",
+      "constraint": "The real world is too complicated to be controlled as a natural-science laboratory is, and economics has no man-made laboratory. The axioms or laws of economics are arrived at by working back from human behaviour, which varies in many complicated ways.",
+      "conclusion": "He grants that it can be done in principle but says it is far from easy: artificially controlled simplification readily produces something laughable, and experiments on contrived situations can at most test behaviour that has little variation.",
+      "problem_types": ["method-testing"],
+      "terms_zh": ["實驗經濟學", "實驗室", "炮製", "科學方法"],
+      "pages": [{"vol": 1, "from": 237, "to": 237}],
+      "anchor_terms": ["實驗經濟學", "炮製", "被驗者"],
+      "source": "own",
+      "uncertain": "A criticism of a research practice rather than a market situation; one paragraph. The two leading figures are not named."
+    }
+  ]
+}

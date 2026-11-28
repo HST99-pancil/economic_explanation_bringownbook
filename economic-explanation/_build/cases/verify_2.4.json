@@ -1,0 +1,60 @@
+{
+  "entries": [
+    {
+      "index": 0,
+      "verdict": "fix",
+      "reason": "Constraint stated more strongly than p. 96, which says property is possibly the safest route, not the safest. Everything else (2006, repeated suppression, more land as the answer to the bubble worry, the 23 March 2010 reply, the generalisation on pp. 104-105) is on the pages.",
+      "fixed": {
+        "constraint": "Policy that bars property investment, or that makes property investors lose, removes or damages what he says is possibly the safest way for ordinary people to accumulate wealth by investing in a fast-growing China; he says the bubble worry could instead be met by supplying more land for building."
+      }
+    },
+    {
+      "index": 1,
+      "verdict": "fix",
+      "reason": "Constraint says shareholders 'keep a claim'; p. 96 says only that while the institution exists they have a chance of winning back what they lost. Dates, place and the rest are as printed.",
+      "fixed": {
+        "constraint": "Whether a real asset with a use and a rent stands behind the recorded wealth: property whose price crashes still exists, can be used and earns rent; a crash in share wealth is somewhat worse, but while the institution concerned exists shareholders have a chance of recovering their losses."
+      }
+    },
+    {"index": 2, "verdict": "ok", "reason": ""},
+    {
+      "index": 3,
+      "verdict": "drop",
+      "reason": "A general claim about money and banks with no situation attached: no place, no people, nothing that happens. The Friedman remark is a concession in one clause, not a case he uses."
+    },
+    {
+      "index": 4,
+      "verdict": "fix",
+      "reason": "Pages too wide: pp. 108-110 are the general theory (the need for an uncapped store, the equal-returns equilibrium) and the 2010 auction, which is entry 12; the collectibles case itself is on pp. 98-100 and 104-105. The last sentence of the conclusion comes from p. 109 and belongs to the general theory. The phenomenon also states as fact what p. 99 gives as his simplifying assumption (that the pieces are held only to be stored, not enjoyed).",
+      "fixed": {
+        "phenomenon": "Art, antiques and relics whose quantity cannot grow, or whose makers are dead, produce no output or rent. To get a clean construction he assumes they are not hung up to be enjoyed but held only to be stored in the hope of appreciation. Many people who paid large sums for them had made no study of the pieces, and in China from 2000 they generally guessed right and quite a few made big gains.",
+        "conclusion": "His nothingness paradox (虛無悖論): a store for accumulated wealth need not yield output, need not be a company, a current product or a factor of production; buyers with money and a shared interest, backed by the four conditions, can form a sound and lasting store with no upper limit. Such holdings can also serve as collateral for borrowing to invest, or give the holder a security that encourages more productive investment. Prices can fall, but such a store, once soundly formed, has not historically broken the way the Dutch tulips did.",
+        "pages": [{"vol": 2, "from": 98, "to": 100}, {"vol": 2, "from": 104, "to": 105}]
+      }
+    },
+    {"index": 5, "verdict": "ok", "reason": ""},
+    {"index": 6, "verdict": "ok", "reason": ""},
+    {"index": 7, "verdict": "ok", "reason": ""},
+    {"index": 8, "verdict": "ok", "reason": ""},
+    {"index": 9, "verdict": "ok", "reason": ""},
+    {
+      "index": 10,
+      "verdict": "fix",
+      "reason": "Conclusion supplies a causal link ('which is why auction houses advertise heavily') that p. 102 does not state; the page only sets the two remarks side by side.",
+      "fixed": {
+        "conclusion": "Besides a suitable quantity, the more interested buyers there are the more it helps a store to form; he remarks in the same breath that auction houses like to publicise heavily. He adds that he mentions auction houses only as an illustration, since they handle a small part of all collectibles."
+      }
+    },
+    {"index": 11, "verdict": "ok", "reason": ""},
+    {"index": 12, "verdict": "ok", "reason": ""},
+    {"index": 13, "verdict": "ok", "reason": "Borderline: a rule illustrated by living artists' works, diamonds and jewellery rather than an episode, but the content is as printed on pp. 105-106."},
+    {"index": 14, "verdict": "ok", "reason": ""},
+    {"index": 15, "verdict": "ok", "reason": ""},
+    {
+      "index": 16,
+      "verdict": "drop",
+      "reason": "General claims about knowledge as an asset and about study, with no situation in which something happens. His patents and trade-secrets study is mentioned on p. 108 without any finding, and the modern-home remark is a one-sentence aside."
+    }
+  ],
+  "missed": []
+}

@@ -1,0 +1,38 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "ok", "reason": ""},
+    {"index": 1, "verdict": "ok", "reason": ""},
+    {"index": 2, "verdict": "ok", "reason": "All three ranges checked. pp. 179-180 return to time wages by name (clocking in and out, time as a proxy quantity, separation of factor and product markets, the manager as visible hand), so the later range belongs to this case."},
+    {"index": 3, "verdict": "ok", "reason": ""},
+    {"index": 4, "verdict": "ok", "reason": "Numbers (100/200 pieces, 2 yuan, 200/400, 0.2 yuan, 20/40) and the four steps on p. 166 agree with the pages. Source 'own' is acceptable because the numerical example is his; Robinson is named in the entry."},
+    {"index": 5, "verdict": "ok", "reason": ""},
+    {"index": 6, "verdict": "ok", "reason": ""},
+    {"index": 7, "verdict": "ok", "reason": "Dates 1733 and 1764 as printed on p. 167."},
+    {"index": 8, "verdict": "ok", "reason": ""},
+    {"index": 9, "verdict": "ok", "reason": "Later range checked: p. 177 (foot) to the first line of p. 179 is about the shirts, compared with bead-stringing."},
+    {"index": 10, "verdict": "ok", "reason": ""},
+    {"index": 11, "verdict": "ok", "reason": ""},
+    {"index": 12, "verdict": "ok", "reason": "Keep separate from 13 and 14: one shared explanation, but three distinct situations with different places, goods and mechanisms (fixed ten-dollar add-on, off-meter negotiation, a note passed to the manager)."},
+    {"index": 13, "verdict": "ok", "reason": "Distinct from 12: different city and signal, a negotiated instead of a fixed premium, and the hearsay about visitors paying more."},
+    {"index": 14, "verdict": "ok", "reason": "Distinct from the taxi cases. The entry rightly says the page does not tell which of the two stated causes applies to the restaurant."},
+    {"index": 15, "verdict": "ok", "reason": ""},
+    {"index": 16, "verdict": "ok", "reason": ""},
+    {"index": 17, "verdict": "ok", "reason": "Short, but a concrete situation (separate payment for coffee, borrowing from parents) used for an argument about custom; meets the definition."},
+    {"index": 18, "verdict": "ok", "reason": ""},
+    {"index": 19, "verdict": "ok", "reason": "Short, but it has people, a practice and an explanation he accepts; meets the definition. The explanation is correctly attributed to an unnamed friend."},
+    {"index": 20, "verdict": "ok", "reason": "Short, but meets the definition; the explanation is correctly marked as one he was given."},
+    {"index": 21, "verdict": "ok", "reason": "Percentages (10, 15, highest 18), the three uses and the 1997 association bargaining are as printed on pp. 172-173."},
+    {"index": 22, "verdict": "ok", "reason": ""},
+    {"index": 23, "verdict": "ok", "reason": ""},
+    {"index": 24, "verdict": "ok", "reason": ""},
+    {"index": 25, "verdict": "ok", "reason": "Later range checked: pp. 178, 179 and 180 each return to bead-stringing by name (price passed down from retail, the performance law applied to the agent, the agent as a limited visible hand). The 'section 5' cross-reference on p. 178 is as printed."},
+    {"index": 26, "verdict": "fix", "reason": "The second range (p. 180) is not about this case: the closing remarks there are a general statement and mention neither the estimate, Hong Kong goods nor US retail prices. The case is described on p. 176 only, where the stated consequence is the lead-in to Smith's division of labour. Pages narrowed and the conclusion reworded so the general remark is not presented as drawn from the estimate.",
+     "fixed": {
+       "pages": [{"vol": 4, "from": 176, "to": 176}],
+       "conclusion": "On the page he uses the figure to show how much of the retail price is transaction and transport cost, and says only that this leads to Smith's idea of division of labour. A general remark in the chapter's closing section (p. 180), which does not refer back to the estimate, says transaction costs are a large share of national income in an industrial and commercial economy but are more than covered by the gains from specialisation.",
+       "uncertain": "A rough estimate by his own description."
+     }},
+    {"index": 27, "verdict": "ok", "reason": "Figures (twenty, 4,800, 161 years, 1937) as printed on p. 177."}
+  ],
+  "missed": []
+}

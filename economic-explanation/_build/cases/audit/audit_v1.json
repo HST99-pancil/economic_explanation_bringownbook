@@ -1,0 +1,104 @@
+[
+ {
+  "id": "1.1-05",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "1.1-08",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "1.4-01",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "1.5-08",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "1.6-11",
+  "verdict": "minor",
+  "faults": [
+   {
+    "field": "conclusion",
+    "kind": "other",
+    "note": "The entry says he places Gould and Segall's fault in their counter-examples while their indifference-curve logic showed no visible error. That matches p. 182, where he describes why the dispute arose. But on the next page (p. 183) he states his own view that their analysis itself was wrong, because they put the wrong quantity (apples counted by number, a single-quality treatment) on the axes. Read alone, the entry suggests he accepts their logic, which his settled view on p. 183 does not."
+   },
+   {
+    "field": "pages",
+    "kind": "wrong pages",
+    "note": "To carry his verdict on their analysis, the range should run to p. 183."
+   }
+  ],
+  "fixed": {
+   "conclusion": "He holds that the two counter-examples do not stand, because lobster and vegetables are goods judged by freshness. On p. 182 he notes their indifference-curve (等優曲線) argument looked tight with no error to be seen on its face; on p. 183 he nonetheless judges their analysis wrong, because it treated apples as a single-quality good and measured the wrong quantity on the axes.",
+   "pages": [
+    {
+     "vol": 1,
+     "from": 182,
+     "to": 183
+    }
+   ]
+  }
+ },
+ {
+  "id": "1.8-01",
+  "verdict": "minor",
+  "faults": [
+   {
+    "field": "problem_types",
+    "kind": "other",
+    "note": "'pricing-arrangement' fits poorly: neither p. 209 nor p. 213 discusses any pricing arrangement for apples. On p. 213 the apple is used to question government intervention, so 'government-regulation' fits better."
+   },
+   {
+    "field": "kind",
+    "kind": "other",
+    "note": "Borderline case. The p. 209 half only illustrates the definition of horizontal summation for a private good, which is not a case under the rules. The entry stands only because on p. 213 he uses the apple to argue against the view that unequal marginal use values call for government provision. Kept, not dropped."
+   }
+  ],
+  "fixed": {
+   "problem_types": [
+    "public-goods",
+    "government-regulation"
+   ]
+  }
+ },
+ {
+  "id": "1.8-05",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "1.8-13",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "1.8-17",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "1.9-01",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "1.9-03",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ }
+]

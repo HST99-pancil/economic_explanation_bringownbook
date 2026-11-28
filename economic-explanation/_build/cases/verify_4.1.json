@@ -1,0 +1,37 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "ok", "reason": ""},
+    {"index": 1, "verdict": "ok", "reason": ""},
+    {"index": 2, "verdict": "ok", "reason": ""},
+    {"index": 3, "verdict": "ok", "reason": ""},
+    {
+      "index": 4,
+      "verdict": "fix",
+      "reason": "The Arrow point can be settled from the page: pp. 24-25 carry one sentence whose subject is Johnson's 1950 article, and the clause about working through equations with Arrow belongs to that same article; no separate work is mentioned. The page does not call Arrow a co-author, so the entry should say only what is printed. The conclusion added 'in the field', which this passage does not say (it says economists did not examine contract structure closely).",
+      "fixed": {
+        "phenomenon": "Henry Higgs surveyed a single sharecropping household in western France, whose share happened to be fifty-fifty. Marshall, as editor, gave the article first place in 1894 and, though he had heard that shares could vary, was led by it to accept Mill's view that the share is set by custom. D. Gale Johnson told Cheung in 1967 that the fifty-fifty custom story had done great harm: his own 1950 article on share tenancy was bound by it and, after working through equations together with Arrow, also arrived at an inefficiency result.",
+        "conclusion": "The missing link of contract analysis stayed unfilled mainly because economists did not look closely into contract structure. Had Marshall known that share rates in fact vary a great deal, Cheung thinks he would have found within half an hour the answer Cheung gave many years later.",
+        "uncertain": "The page ties the equation work with Arrow to Johnson's 1950 article in a single sentence and names no separate study; it does not say whether Arrow was a co-author or only helped."
+      }
+    },
+    {
+      "index": 5,
+      "verdict": "drop",
+      "reason": "Not a case. Pages 27 and 42 give an account of where his idea of contract structure came from (Director's oral teaching on tie-in sales, Alchian on competition). No tie-in sale is described: there is no place, no good, no seller or buyer and nothing that happens. The statements in the entry are accurate to the page, but a reader looking up tie-in sales would find no worked case here."
+    },
+    {"index": 6, "verdict": "ok", "reason": ""},
+    {"index": 7, "verdict": "ok", "reason": ""},
+    {"index": 8, "verdict": "ok", "reason": ""},
+    {"index": 9, "verdict": "ok", "reason": ""},
+    {
+      "index": 10,
+      "verdict": "fix",
+      "reason": "place_time supplies 'United States', which the pages do not state; they name only Standard Oil of California and the 1976 engagement.",
+      "fixed": {
+        "place_time": "Oil industry, country not stated; Cheung engaged by Standard Oil of California (加州標準石油) in 1976 over an antitrust suit about oil exchanges"
+      }
+    },
+    {"index": 11, "verdict": "ok", "reason": ""}
+  ],
+  "missed": []
+}

@@ -1,0 +1,443 @@
+[
+ {
+  "id": "2.1-05",
+  "chapter": "2.1",
+  "checked": true,
+  "name_zh": "擦鞋童與皮鞋光亮",
+  "name_en": "The shoeshine boy: buying labour or buying the shine?",
+  "kind": "stylised",
+  "place_time": "Hong Kong; question put in 1982, when he notes the trade was still allowed there",
+  "phenomenon": "A few weeks after returning to Hong Kong to work in 1982 he sat, as department head, on a committee reviewing a colleague's promotion. The colleague specialised in production functions, so he asked: if a shoeshine boy in the street polishes your shoes and you pay him two dollars, are the two dollars buying his labour or the shine on the shoes? The colleague could not answer.",
+  "constraint": "not stated",
+  "conclusion": "Both answers are right. The product market and the factor market cannot be separated; they are one market seen from two sides, and he says every production-function analysis runs into this embarrassment. He later sets the bead-stringing case beside it as the same thing with middlemen added.",
+  "source": "own",
+  "problem_types": [
+   "labour-market",
+   "contract-choice"
+  ],
+  "terms_zh": [
+   "擦鞋童",
+   "生產函數",
+   "產品市場",
+   "生產要素市場"
+  ],
+  "pages": [
+   {
+    "vol": 2,
+    "from": 21,
+    "to": 21
+   },
+   {
+    "vol": 2,
+    "from": 23,
+    "to": 23
+   }
+  ],
+  "anchor_terms": [
+   "擦鞋童",
+   "皮鞋",
+   "生產函數"
+  ],
+  "uncertain": "Kind is a judgment call: a hypothetical question, put at a real 1982 meeting."
+ },
+ {
+  "id": "2.3-20",
+  "chapter": "2.3",
+  "checked": true,
+  "name_zh": "通用汽車的租值被蠶食",
+  "name_en": "General Motors' rent eroded to zero",
+  "kind": "observed",
+  "place_time": "United States; by 2009",
+  "phenomenon": "General Motors, once the most successful and largest manufacturing firm on earth, saw its huge rent eroded to zero by 2009.",
+  "constraint": "Time wages price only a proxy quantity and so leave room for dispute, which invites interest groups to seek minimum wages, labour laws, unions, collective bargaining and strikes.",
+  "conclusion": "A firm's rent, from brand, equipment, R&D or superior management and the lifeblood of economic development, can be eaten away through the time-wage contract with interest groups' 'help'.",
+  "source": "own",
+  "problem_types": [
+   "labour-market",
+   "firm-organisation"
+  ],
+  "terms_zh": [
+   "租值",
+   "蠶食",
+   "工會",
+   "時間工資"
+  ],
+  "pages": [
+   {
+    "vol": 2,
+    "from": 76,
+    "to": 76
+   }
+  ],
+  "anchor_terms": [
+   "通用汽車",
+   "二〇〇九年"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "2.3-35",
+  "chapter": "2.3",
+  "checked": true,
+  "name_zh": "歐洲南部財赤風聲鶴唳",
+  "name_en": "Southern European deficit scare, 2010",
+  "kind": "observed",
+  "place_time": "Southern Europe, especially Greece, spring-summer 2010; China in 2010",
+  "phenomenon": "Several southern European countries, especially Greece, were repeatedly said to be near bankruptcy; commentators computed their deficits as shares of national income, their bonds plunged and new issues needed soaring interest rates. In the same year, with huge reserves, China's central deficit was no problem, but local-government debts were said to be enormous; asked his view, the author could not answer because he did not know the facts.",
+  "constraint": "Whether the social return on government spending exceeds the interest rate on its debt.",
+  "conclusion": "The traditional limit (tax revenue able to service interest) and the idea that deficits push debt onto the next generation are shallow; how much the government spends matters less than whether the social return covers it, though such social accounts have never been clear.",
+  "source": "own",
+  "problem_types": [
+   "money-macro"
+  ],
+  "terms_zh": [
+   "財政赤字",
+   "社會收益",
+   "社會成本"
+  ],
+  "pages": [
+   {
+    "vol": 2,
+    "from": 84,
+    "to": 84
+   }
+  ],
+  "anchor_terms": [
+   "希臘",
+   "地方政府"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "2.4-13",
+  "chapter": "2.4",
+  "checked": true,
+  "name_zh": "收藏品市值對國民收入敏感",
+  "name_en": "Collectible values and national income growth in China",
+  "kind": "observed",
+  "place_time": "China, from the mid-1980s to 2010, with a 2016 note",
+  "phenomenon": "From the mid-1980s the incomes of living Chinese artists rose fast, and after deflation ended in 2000 the value of collectibles whose quantity cannot grow rose at an astonishing pace; over 2000 to 2010 Chinese real estate and collectibles (including living artists' works) both rose very fast in value. In 2010 perhaps only a small part of China's 1.3-plus billion people were keen collectors.",
+  "constraint": "Non-producing collectibles cannot exist on their own: buyers pay for them out of income from productive assets such as land, so their market value is especially sensitive to national-income growth; how long the rise lasts also depends on interest rates and the value of the RMB.",
+  "conclusion": "The fast rise reflects impressive growth in wealth accumulation; data on other assets are lacking or hard to read (for example the stock market). He cannot tell whether the number of collectors has reached saturation or how much it will grow; collecting is contagious and, as history says, a pastime of the rich.",
+  "source": "own",
+  "problem_types": [
+   "growth-wealth-accumulation",
+   "money-macro"
+  ],
+  "terms_zh": [
+   "國民收入",
+   "財富累積",
+   "收藏品",
+   "通縮"
+  ],
+  "pages": [
+   {
+    "vol": 2,
+    "from": 106,
+    "to": 106
+   },
+   {
+    "vol": 2,
+    "from": 109,
+    "to": 109
+   }
+  ],
+  "anchor_terms": [
+   "通縮終結",
+   "十三億"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "2.5-14",
+  "chapter": "2.5",
+  "checked": true,
+  "name_zh": "太平洋荒島加油站",
+  "name_en": "Stigler's refuelling island in the Pacific",
+  "kind": "others-work",
+  "place_time": "A Pacific island; put to him by Stigler in 1968",
+  "phenomenon": "Discussing rent and cost with him in 1968, Stigler offered the example of a barren Pacific island usable only for planes to land and refuel, with no other use; its income is rent.",
+  "constraint": "Choices still open to the owner: selling the island aside, which runway to provide, which fuel supplier to use, and so on.",
+  "conclusion": "The income is also cost. It is wrong to say rent is not cost, but it is another kind of cost: one that ignores some variable choices of resource use. The value of rent (and quasi-rent) as a concept is to separate the margins of supply that can vary from those that do not.",
+  "source": "施蒂格勒",
+  "problem_types": [
+   "land",
+   "method-testing"
+  ],
+  "terms_zh": [
+   "租值",
+   "準租值",
+   "專利租值",
+   "成本"
+  ],
+  "pages": [
+   {
+    "vol": 2,
+    "from": 131,
+    "to": 131
+   }
+  ],
+  "anchor_terms": [
+   "荒島",
+   "加油",
+   "施蒂格勒"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "2.5-21",
+  "chapter": "2.5",
+  "checked": true,
+  "name_zh": "新勞動合同法與工會蠶食租值",
+  "name_en": "China's 2008 Labour Contract Law and unions eating into firms' rent",
+  "kind": "observed",
+  "place_time": "China, 2008; from his article of 25 November 2008",
+  "phenomenon": "Beijing introduced the new Labour Contract Law in January 2008. Some online readers still supported it because in some places and firms the minimum wage and labour laws had clearly raised employed workers' incomes. The factories that closed in large numbers in 2008 were, without exception, order-taking (接單) manufacturers with little rent.",
+  "constraint": "Rent (租值): the part of asset value whose resource use is not affected by price changes, such as heavy machinery worth little if sold, an established reputation, a valuable trademark or patents. Eating into it needs a union that blocks workers' free competition.",
+  "conclusion": "A firm with rent can have that rent eaten into (蠶食) by minimum-wage and labour laws plus a union, raising workers' pay, and can endure it for a long time, but when the market turns badly against it the rent is gone and its patents and brands become a problem. The 2008 closures were firms with little rent, which went under without any union being needed. Unions able to eat rent had not yet appeared in China, perhaps because few firms had much rent; the law may encourage them later, but bosses who foresee this will avoid investments that raise rent, such as research and international brands, which is what Beijing's talk of economic transformation needs.",
+  "source": "own",
+  "problem_types": [
+   "labour-market",
+   "government-regulation"
+  ],
+  "terms_zh": [
+   "蠶食租值",
+   "新勞動法",
+   "工會",
+   "最低工資",
+   "接單工業"
+  ],
+  "pages": [
+   {
+    "vol": 2,
+    "from": 139,
+    "to": 140
+   }
+  ],
+  "anchor_terms": [
+   "勞動合同法",
+   "接單工業",
+   "工會"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "2.6-02",
+  "chapter": "2.6",
+  "checked": true,
+  "name_zh": "一平方公尺種出全世界的米糧",
+  "name_en": "Feeding the world's rice from one square metre",
+  "kind": "stylised",
+  "place_time": "",
+  "phenomenon": "He asks what the world would look like if the law were false: one could keep adding labour, fertiliser and water to a single square metre of land and grow enough rice for everyone. Nothing like this has ever been observed.",
+  "constraint": "A fixed quantity of land with other inputs freely added.",
+  "conclusion": "Because the implied observation has plainly never occurred, the law of diminishing marginal productivity (邊際產量下降定律) has never been refuted; he offers the thought experiment to show the law must hold.",
+  "source": "own",
+  "problem_types": [
+   "method-testing"
+  ],
+  "terms_zh": [
+   "邊際產量下降定律",
+   "生產要素"
+  ],
+  "pages": [
+   {
+    "vol": 2,
+    "from": 147,
+    "to": 147
+   }
+  ],
+  "anchor_terms": [
+   "一平方公尺",
+   "米糧"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "2.6-11",
+  "chapter": "2.6",
+  "checked": true,
+  "name_zh": "出版行業的平均成本",
+  "name_en": "Average cost in publishing",
+  "kind": "observed",
+  "place_time": "Publishing and printing; place not stated",
+  "phenomenon": "The traditional view is that direct average cost in publishing keeps falling, yet both printing and publishing have many competitors.",
+  "constraint": "not stated here; the explanation is deferred to chapter 7, which looks at four levels of the industry's demand and supply.",
+  "conclusion": "Competition conflicts with continuously falling average cost; he states that, seen at the relevant levels, a continuously falling average cost curve does not exist in publishing.",
+  "source": "own",
+  "problem_types": [
+   "competition-criteria"
+  ],
+  "terms_zh": [
+   "出版行業",
+   "平均成本",
+   "上頭成本"
+  ],
+  "pages": [
+   {
+    "vol": 2,
+    "from": 166,
+    "to": 166
+   }
+  ],
+  "anchor_terms": [
+   "出版行業",
+   "平均成本"
+  ],
+  "uncertain": "Only a preview here; the full analysis is in chapter 7."
+ },
+ {
+  "id": "2.7-13",
+  "chapter": "2.7",
+  "checked": true,
+  "name_zh": "一九八一年推斷中國走市場經濟：交易費用與貧富",
+  "name_en": "His 1981 forecast for China: the transaction-cost share of national income",
+  "kind": "historical",
+  "place_time": "China; his 1981 forecast that it would move toward a market economy",
+  "phenomenon": "Comparing ways of organising specialised production, he says history shows that for the same output the market's transaction costs are much lower than under government assignment of work, which lacks market-price guidance and so incurs proportionally higher transaction (including information) costs. He roughly estimates market transaction costs at over half of prices, but the gains from specialisation and trade are so large that much remains. When forecasting in 1981 that China would take the market road, he argued the key to a society's wealth or poverty is the share of transaction costs in national income.",
+  "constraint": "Transaction costs, including information costs, as a share of national income; market arrangements also require the delimitation of rights.",
+  "conclusion": "A small fall in the transaction-cost share makes a society much richer and a small rise much poorer; markets are one arrangement, not the only one, for supporting specialisation, and they need defined rights, the theme of the Coase theorem taken up in Volume 4.",
+  "source": "own",
+  "problem_types": [
+   "institutional-change",
+   "growth-wealth-accumulation",
+   "information-cost"
+  ],
+  "terms_zh": [
+   "交易費用",
+   "專業生產",
+   "權利界定",
+   "科斯定律"
+  ],
+  "pages": [
+   {
+    "vol": 2,
+    "from": 186,
+    "to": 187
+   }
+  ],
+  "anchor_terms": [
+   "一九八一年",
+   "國民收入"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "2.7-14",
+  "chapter": "2.7",
+  "checked": true,
+  "name_zh": "香港無農業不愁食與禁運下的走私",
+  "name_en": "Hong Kong without farming, and smuggling under embargo",
+  "kind": "observed",
+  "place_time": "Hong Kong (time not stated); embargoes in general history",
+  "phenomenon": "Hong Kong has virtually no agriculture, yet its people have never worried that money could not buy food. When a country is sanctioned and goods are embargoed, history shows no case of profitable smuggling being stamped out.",
+  "constraint": "Suppliers' profit; smuggling persists because its cost is below the gains from specialised production.",
+  "conclusion": "No supply is more reliable than one that lets suppliers make money. Specialised producers cannot be self-sufficient and must trade, whether within a market, a province, a country or across countries; advocates of production diversification or protectionism cripple themselves, though they may protect privileged interests.",
+  "source": "own",
+  "problem_types": [
+   "growth-wealth-accumulation",
+   "government-regulation"
+  ],
+  "terms_zh": [
+   "專業生產",
+   "走私",
+   "保護主義"
+  ],
+  "pages": [
+   {
+    "vol": 2,
+    "from": 187,
+    "to": 187
+   }
+  ],
+  "anchor_terms": [
+   "走私",
+   "禁運",
+   "香港沒有農業"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "2.8-08",
+  "chapter": "2.8",
+  "checked": true,
+  "name_zh": "庇古的兩條公路與奈特的批評",
+  "name_en": "Pigou's two roads and Knight's reply",
+  "kind": "others-work",
+  "place_time": "Hypothetical roads between two cities; Pigou 1920, Knight 1924",
+  "phenomenon": "Two roads join the same two cities: a good one that is smooth but narrow and a bad one that is rough but wide. Drivers crowd onto the good road until it is congested and the travel time on both is the same. Pigou saw a gap between social and private cost and proposed a tax on the good road, which would move some cars to the bad road at no loss to anyone and give the government revenue.",
+  "constraint": "The good road is not private property, so nobody charges for its use.",
+  "conclusion": "Knight accepted Pigou's logic but showed that a private owner would charge a toll with exactly the effect of the ideal tax, so the inefficiency comes from the absence of private property and hence of a market, not from market failure. Pigou did not reply and dropped the example from a later edition, which Cheung thinks may have delayed property-rights economics by over thirty years.",
+  "source": "庇古（A. C. Pigou）；奈特（F. H. Knight）",
+  "problem_types": [
+   "externality-social-cost",
+   "commons-open-access",
+   "rent-dissipation"
+  ],
+  "terms_zh": [
+   "社會成本",
+   "私人成本",
+   "私產",
+   "租值消散"
+  ],
+  "pages": [
+   {
+    "vol": 2,
+    "from": 201,
+    "to": 202
+   },
+   {
+    "vol": 2,
+    "from": 220,
+    "to": 220
+   }
+  ],
+  "anchor_terms": [
+   "庇古",
+   "好路",
+   "奈特"
+  ],
+  "uncertain": ""
+ },
+ {
+  "id": "2.8-14",
+  "chapter": "2.8",
+  "checked": false,
+  "name_zh": "交易費用是零的世界：不需要市場",
+  "name_en": "A world of zero transaction costs needs no market",
+  "kind": "stylised",
+  "place_time": "Hypothetical; a passage from his 1982 book answering Coase's 1960 claim, taken up again after an evening in 2001",
+  "phenomenon": "He imagines transaction costs in the broad sense truly at zero: what consumers want would be known exactly for free, information would be gathered and sorted for free, labour and other inputs would be steered for free into just the output wanted, and an arbitrator would settle each person's income for free under whatever sharing rule all had agreed to. Coase's result would then come about with no market price at all. He adds that much writing in the first half of the twentieth century held that central direction under socialism would be more efficient than the market, a view that later history overturned.",
+  "constraint": "Transaction costs assumed to be zero in the broad sense, where Coase had assumed clearly delineated rights together with zero transaction costs.",
+  "conclusion": "The gain from exchange cannot by itself explain why markets exist: at zero transaction costs a larger gain could be had without a market, so the existence of markets shows that transaction or institution costs (制度費用) exist. Since the costs of delineating rights, passing on information, setting prices, measuring and contracting all arise because of the market, the puzzle is which costs the market saves; it took him nearly twenty years, and his answer at the end of the section is rent dissipation (租值消散). He reports that Coase and Arrow later agreed with the passage.",
+  "source": "own",
+  "problem_types": [
+   "externality-social-cost",
+   "institutional-change"
+  ],
+  "terms_zh": [
+   "交易費用",
+   "制度費用",
+   "市價",
+   "租值消散"
+  ],
+  "pages": [
+   {
+    "vol": 2,
+    "from": 208,
+    "to": 209
+   },
+   {
+    "vol": 2,
+    "from": 211,
+    "to": 211
+   }
+  ],
+  "anchor_terms": [
+   "拍賣官",
+   "仲裁者",
+   "社會主義"
+  ],
+  "uncertain": "The same question is printed as the chapter epigraph on p. 189, a page flagged for checking against the scan; the entry relies on pp. 208-209 and 211 only."
+ }
+]

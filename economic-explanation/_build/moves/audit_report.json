@@ -1,0 +1,560 @@
+{
+ "grades": [
+  {
+   "id": "M01",
+   "item": "stated_at 1",
+   "grade": "ok",
+   "finding": "卷五 p. 213 lists observability of terms and attention to phenomenon detail (first and third of five departures) as described."
+  },
+  {
+   "id": "M01",
+   "item": "stated_at 2",
+   "grade": "ok",
+   "finding": "卷五 p. 125 credits walking the streets and trusting his own eyes for detail, and calls explaining non-events the most foolish thing an economist does."
+  },
+  {
+   "id": "M01",
+   "item": "stated_at 3",
+   "grade": "ok",
+   "finding": "卷五 p. 35 says a phenomenon without detail is often a myth and detail shows which lines of reasoning are passable."
+  },
+  {
+   "id": "M01",
+   "item": "stated_at 4",
+   "grade": "ok",
+   "finding": "卷四 p. 64 agrees with Coase that we cannot explain what we do not know, rejects statistics and regressions as 'the real world', distrusts documents, and calls the real world the laboratory."
+  },
+  {
+   "id": "M01",
+   "item": "case 1",
+   "grade": "ok",
+   "finding": "Case 4.3-09 (卷四 pp. 83-86) matches: Meade's no-market example was a myth, a few days of fieldwork found contracts and prices, and detail variations yield many testable implications (p. 84-86)."
+  },
+  {
+   "id": "M01",
+   "item": "case 2",
+   "grade": "minor",
+   "finding": "Case 5.1-21 is the same bees study as case 1, and 卷五 p. 34 describes Pigou's footnoted claims as about farm institutions and social versus private cost, not sharecropping as such."
+  },
+  {
+   "id": "M01",
+   "item": "pitfall 1",
+   "grade": "ok",
+   "finding": "卷五 p. 34 describes an invented example turning into fact after a few rounds of footnotes."
+  },
+  {
+   "id": "M01",
+   "item": "pitfall 2",
+   "grade": "ok",
+   "finding": "卷四 p. 84 criticises economists who trust institutionally published numbers and regressions while lacking the phenomenon's detail."
+  },
+  {
+   "id": "M01",
+   "item": "aa",
+   "grade": "ok",
+   "finding": "ch02.s09.p02 asks for refutable implications and cites supporting evidence, but says nothing on field detail, so 'wider in emphasis' with the field-investigation addition is a fair relation."
+  },
+  {
+   "id": "M01",
+   "item": "move text",
+   "grade": "ok",
+   "finding": "Each sentence is supported by 卷五 pp. 35, 125 and 卷四 pp. 64, 84 (variation in detail yields more testable hypotheses)."
+  },
+  {
+   "id": "M01",
+   "item": "steps",
+   "grade": "minor",
+   "finding": "Step 3 (a stray exception in living behaviour does not refute a regularity) rests on 卷五 p. 208, which the entry does not cite, and needs his counterweight at 卷一 p. 89 that awkward facts must not be waved away as exceptions."
+  },
+  {
+   "id": "M01",
+   "item": "whole move",
+   "grade": "ok",
+   "finding": "A genuine recurring move: he returns to field detail and the reality of the phenomenon in 卷二, 卷四 and 卷五 and lists it among his five departures."
+  },
+  {
+   "id": "M02",
+   "item": "stated_at 1",
+   "grade": "ok",
+   "finding": "卷一 p. 56 names refutability the most important point of method and says theories are judged by explanatory use rather than right or wrong."
+  },
+  {
+   "id": "M02",
+   "item": "stated_at 2",
+   "grade": "ok",
+   "finding": "卷一 p. 57 sets out A implies B so not-B implies not-A and names the fallacy of denying the antecedent."
+  },
+  {
+   "id": "M02",
+   "item": "stated_at 3",
+   "grade": "ok",
+   "finding": "卷一 p. 54 says a tautology has no content but great generality and can gain content once constrained, with MV=PQ as the example."
+  },
+  {
+   "id": "M02",
+   "item": "stated_at 4",
+   "grade": "ok",
+   "finding": "卷一 p. 64 uses price control to show an unlimited list of outcomes is untestable and defines equilibrium as a constrained, refutable theory."
+  },
+  {
+   "id": "M02",
+   "item": "case 1",
+   "grade": "ok",
+   "finding": "Case 1.1-06 (卷一 pp. 57-58): Lester went from managers not thinking in marginal terms to rejecting the marginal productivity implication, which he classes as denying the antecedent."
+  },
+  {
+   "id": "M02",
+   "item": "case 2",
+   "grade": "ok",
+   "finding": "Case 1.1-04 (卷一 p. 53): testing whether profit-seeking firms minimise cost tests a definition that cannot be wrong."
+  },
+  {
+   "id": "M02",
+   "item": "case 3",
+   "grade": "minor",
+   "finding": "On 卷三 p. 27 finding underpriced good seats in Hong Kong without non-profit operation is B without A, which by his own p. 57 logic does not refute A implies B; it shows the explanation lacks generality, and his other objection (non-profit sellers could price high) is the one aimed at the implication."
+  },
+  {
+   "id": "M02",
+   "item": "pitfall 1",
+   "grade": "ok",
+   "finding": "卷一 p. 58 presents Lester's inference as the rain-without-clouds fallacy."
+  },
+  {
+   "id": "M02",
+   "item": "pitfall 2",
+   "grade": "ok",
+   "finding": "卷一 p. 58 gives the idiots-build-petrol-stations example: a false assumption can still predict correctly, so rejecting it for unrealism is a fallacy."
+  },
+  {
+   "id": "M02",
+   "item": "li 1",
+   "grade": "ok",
+   "finding": "L02.S1.P03 uses the four-legged-animals sentence to show a tautology cannot be wrong and so is not science."
+  },
+  {
+   "id": "M02",
+   "item": "li 2",
+   "grade": "ok",
+   "finding": "L02.S1.P08 explains testing through the contrapositive and the unlimited-implications problem."
+  },
+  {
+   "id": "M02",
+   "item": "aa",
+   "grade": "ok",
+   "finding": "ch02.s09.p01-p02 reject may/might statements and ask for what will happen or for shifted probabilities, so the 'same move, fuller apparatus, deterministic A-implies-B form' relation is fair."
+  },
+  {
+   "id": "M02",
+   "item": "move text",
+   "grade": "ok",
+   "finding": "Refutability, the contrapositive test, the five untestable forms (pp. 56, 59-64) and the two options after refutation (p. 56) are all stated as he does."
+  },
+  {
+   "id": "M02",
+   "item": "steps",
+   "grade": "minor",
+   "finding": "Step 5 says to prefer dropping the theory, but 卷一 pp. 50, 56 allow either abandoning or rescuing with added conditions, provided the rescue's price is not too high."
+  },
+  {
+   "id": "M02",
+   "item": "whole move",
+   "grade": "ok",
+   "finding": "Genuine and central: he calls it the single most important point of method and applies it throughout."
+  },
+  {
+   "id": "M08",
+   "item": "stated_at 1",
+   "grade": "ok",
+   "finding": "卷一 p. 105 lists queueing, points, age, force and the sled-dog race as wasteful criteria and names market price as the only one without waste because winning requires producing; p. 106 relabels the waste as rent dissipation."
+  },
+  {
+   "id": "M08",
+   "item": "stated_at 2",
+   "grade": "ok",
+   "finding": "卷二 p. 205 summarises the 1974 theory: the controlled-away gap has no defined owner, dissipates through queueing or other criteria, and the market adopts the least-dissipating criterion under the constraints."
+  },
+  {
+   "id": "M08",
+   "item": "stated_at 3",
+   "grade": "ok",
+   "finding": "卷四 p. 123 recounts the 1971 insight that the constraints on reducing dissipation decide which criteria replace price; the first proposition is correctly attributed to p. 124 (the second, on reducing dissipation, is on p. 125)."
+  },
+  {
+   "id": "M08",
+   "item": "stated_at 4",
+   "grade": "ok",
+   "finding": "卷五 p. 206 says markets arise to reduce dissipation, price being the only non-dissipating criterion, so visible transaction costs replace an invisible one."
+  },
+  {
+   "id": "M08",
+   "item": "case 1",
+   "grade": "ok",
+   "finding": "Case 1.3-04 (卷一 pp. 105-106): the daily race for claims made stronger sled dogs a wasteful investment, renamed rent dissipation on p. 106."
+  },
+  {
+   "id": "M08",
+   "item": "case 2",
+   "grade": "ok",
+   "finding": "Case 4.4-07 (卷四 pp. 123-124): layered subletting raised total rent per flat above the controlled level though below market, cutting dissipation through contract change."
+  },
+  {
+   "id": "M08",
+   "item": "case 3",
+   "grade": "ok",
+   "finding": "Case 2.8-13 (卷二 p. 205): resale, corruption and back-door dealing under 1980s controls are read as defining rights under the table to reduce dissipation."
+  },
+  {
+   "id": "M08",
+   "item": "pitfall 1",
+   "grade": "ok",
+   "finding": "卷二 p. 206 says the difficulty is not disequilibrium or 'shortage' but not knowing which criterion replaces price."
+  },
+  {
+   "id": "M08",
+   "item": "pitfall 2",
+   "grade": "ok",
+   "finding": "卷一 p. 64 uses the open list of queues, connections and force under price control as his example of an unrestricted, untestable implication."
+  },
+  {
+   "id": "M08",
+   "item": "li 1",
+   "grade": "ok",
+   "finding": "L04.S3.P06 says every non-price criterion wastes something, properly called rent dissipation, a form of transaction cost."
+  },
+  {
+   "id": "M08",
+   "item": "li 2",
+   "grade": "ok",
+   "finding": "L25.S3.P07 makes predicting which non-price criteria are used the core difficulty, answered by least dissipation under constraints."
+  },
+  {
+   "id": "M08",
+   "item": "aa",
+   "grade": "ok",
+   "finding": "ch01.s04.s04.p01, ch12.s02.p04 and ch12.s03.p01 show that first-come allocation has a competitive cost and that controls change the form of payment, so 'same starting point, he adds dissipation and the prediction of which criterion' is fair."
+  },
+  {
+   "id": "M08",
+   "item": "move text",
+   "grade": "ok",
+   "finding": "Every claim is on 卷一 pp. 105-106, 卷二 pp. 205-207 and 卷四 pp. 124-125."
+  },
+  {
+   "id": "M08",
+   "item": "steps",
+   "grade": "ok",
+   "finding": "Steps follow 卷二 pp. 205-207 (time-cost spread, least dissipation, under-the-table rights) and 卷四 pp. 123-125 (subletting)."
+  },
+  {
+   "id": "M08",
+   "item": "whole move",
+   "grade": "ok",
+   "finding": "A genuine recurring move, stated in 卷一, 卷二, 卷四 and 卷五 and applied to many controls and allocations."
+  },
+  {
+   "id": "M12",
+   "item": "stated_at 1",
+   "grade": "ok",
+   "finding": "卷四 p. 131 says unconstrained competition would destroy people through dissipation, lists four rights structures, and treats all as contracts, explicit or implicit, voluntary or forced."
+  },
+  {
+   "id": "M12",
+   "item": "stated_at 2",
+   "grade": "ok",
+   "finding": "卷四 p. 41 says ranking cuts dissipation without private property, reform moved from rank to assets, and all constraints can be viewed as contracts, which shows more directly what may be done."
+  },
+  {
+   "id": "M12",
+   "item": "stated_at 3",
+   "grade": "ok",
+   "finding": "卷二 p. 196 tells how equal production effects of three farm contracts raised contract choice, led him to read Coase's firm as contract choice, and to say contract replaces contract."
+  },
+  {
+   "id": "M12",
+   "item": "stated_at 4",
+   "grade": "ok",
+   "finding": "卷五 p. 213 fourth departure: contract structure seen as constraining competition, starting from piece rates to find sameness and adding constraint changes for differences."
+  },
+  {
+   "id": "M12",
+   "item": "case 1",
+   "grade": "ok",
+   "finding": "Case 2.8-03 (卷二 p. 196) matches."
+  },
+  {
+   "id": "M12",
+   "item": "case 2",
+   "grade": "ok",
+   "finding": "Case 1.9-01 (卷一 pp. 229-230) shows the piece-rate lens making a factory worker a seller of output, the 'find sameness' half of the routine; the time-wage difference is deferred, so it illustrates only half the move."
+  },
+  {
+   "id": "M12",
+   "item": "case 3",
+   "grade": "ok",
+   "finding": "Case 4.1-11 (卷四 pp. 40-41): Guangzhou 1979 ranking read as an arrangement constraining competition and cutting dissipation, and reform as rank to assets."
+  },
+  {
+   "id": "M12",
+   "item": "pitfall 1",
+   "grade": "ok",
+   "finding": "卷二 pp. 195-196 report the Demsetz-Alchian charge that Coase's firm explanation is tautological and his own warning that pushing puzzles onto transaction costs is tautology unless a refutable hypothesis follows."
+  },
+  {
+   "id": "M12",
+   "item": "pitfall 2",
+   "grade": "ok",
+   "finding": "卷四 p. 41 warns that property rights and the contract constraints they produce must not both be entered, as that double counts."
+  },
+  {
+   "id": "M12",
+   "item": "li",
+   "grade": "minor",
+   "finding": "Left empty, but L14.S4.P04 teaches the move directly: the firm replacing the market is one set of contracts replacing another, and choosing institutions is choosing contracts."
+  },
+  {
+   "id": "M12",
+   "item": "aa",
+   "grade": "minor",
+   "finding": "Fair on the shared Alchian root, but it omits that Alchian and Allen do explain firm organisation (team production, shirking, a monitoring boss, ch22.s04.p03, ch23.s02.p01), an account he rejects at 卷四 p. 192 for not knowing prices."
+  },
+  {
+   "id": "M12",
+   "item": "move text",
+   "grade": "minor",
+   "finding": "'What cannot be known in advance' is a loose gloss: he later drops risk and puts the weight on transaction costs including information costs (卷五 p. 45) and, for the firm, on prices being costly to know (卷四 p. 192)."
+  },
+  {
+   "id": "M12",
+   "item": "steps",
+   "grade": "minor",
+   "finding": "Step 4's 'what is unknown at signing' carries the same loose gloss; step 5 (ask why it exists, not whether it is good) rests on his fact/value separation at 卷一 p. 106, which is not cited but holds."
+  },
+  {
+   "id": "M12",
+   "item": "whole move",
+   "grade": "ok",
+   "finding": "Genuine: contract choice and constraints on competition as contracts run through 卷二, 卷四 and 卷五, and he lists it among his five departures."
+  },
+  {
+   "id": "M13",
+   "item": "stated_at 1",
+   "grade": "ok",
+   "finding": "卷四 p. 140 gives the two conditions (scarcity, competition between people) and announces four rights, named at the top of p. 141."
+  },
+  {
+   "id": "M13",
+   "item": "stated_at 2",
+   "grade": "ok",
+   "finding": "卷四 p. 141 says ownership matters little in economics, the use right is what Coase and the commons concern, and use can pass by contract via the transfer right."
+  },
+  {
+   "id": "M13",
+   "item": "stated_at 3",
+   "grade": "ok",
+   "finding": "卷四 p. 115 states that undefined use and undefined income rights dissipate alike, though by different behaviour, and gives the production theorem of rights assignment."
+  },
+  {
+   "id": "M13",
+   "item": "stated_at 4",
+   "grade": "ok",
+   "finding": "卷四 p. 116 gives the three marks distinguishing rent from tax and concludes rent defines income rights more clearly and dissipates less."
+  },
+  {
+   "id": "M13",
+   "item": "case 1",
+   "grade": "ok",
+   "finding": "Case 2.8-11 (卷二 pp. 204-205): Taiwan's share cap raised tenant labour, a partial dissipation, which a forced transfer of equity shares would have avoided."
+  },
+  {
+   "id": "M13",
+   "item": "case 2",
+   "grade": "ok",
+   "finding": "Case 4.4-04 (卷四 pp. 116, 118): the value-added levy on state land is read as rent because it attaches to a designated asset, defining income rights."
+  },
+  {
+   "id": "M13",
+   "item": "pitfall 1",
+   "grade": "ok",
+   "finding": "卷四 p. 119 says an efficient tax system cannot be used to redistribute income without blurring income rights and dissipating rent."
+  },
+  {
+   "id": "M13",
+   "item": "pitfall 2",
+   "grade": "ok",
+   "finding": "卷四 p. 141 says ownership is unimportant in economics; the warning that clear ownership does not cure unclear use rights is on p. 142, which could be added."
+  },
+  {
+   "id": "M13",
+   "item": "li 1",
+   "grade": "ok",
+   "finding": "L23.S1.P10 calls the income right the core of private property and says partial infringement, as under price control, leaves ownerless income that is dissipated."
+  },
+  {
+   "id": "M13",
+   "item": "li 2",
+   "grade": "ok",
+   "finding": "L09.S3.P04 treats ceilings as infringing the seller's income right and floors as in effect blocking the seller's transfer right."
+  },
+  {
+   "id": "M13",
+   "item": "aa",
+   "grade": "wrong",
+   "finding": "The relation credits him with adding the split into use, income and transfer rights, but Alchian and Allen make the same three-part split at ch02.s02.p01 (noted in the COASE crosswalk); his additions are the fourth right (ownership) dismissed as unimportant, partial non-definition of income dissipating like undefined use, and the rent-versus-tax test."
+  },
+  {
+   "id": "M13",
+   "item": "move text",
+   "grade": "ok",
+   "finding": "Each claim is on 卷四 pp. 115-116, 124, 140-142."
+  },
+  {
+   "id": "M13",
+   "item": "steps",
+   "grade": "ok",
+   "finding": "Steps follow 卷四 pp. 114-116 and 142; step 5 (transfer right a precondition of market contracts) is stated at 卷四 p. 143."
+  },
+  {
+   "id": "M13",
+   "item": "note",
+   "grade": "minor",
+   "finding": "name_zh comes from the title of section 4.4.1, not the chapter title (the chapter is titled on income rights and price control)."
+  },
+  {
+   "id": "M13",
+   "item": "whole move",
+   "grade": "ok",
+   "finding": "Genuine and recurring (Taiwan tenancy, price control, tax, China's land), though it overlaps M08 on undefined income dissipating; the rights-mapping and rent-versus-tax checks keep it distinct."
+  }
+ ],
+ "fixes": [
+  {
+   "id": "M01",
+   "fixed": {
+    "cases": [
+     {
+      "id": "4.3-09",
+      "how": "Meade's claim that nectar and pollination had no market was a myth; a few days of field work on Washington orchards found contracts and prices, and the variation in details produced many testable implications."
+     },
+     {
+      "id": "5.1-21",
+      "how": "He sets the bees study beside his month spent tracing Pigou's footnotes on farm institutions without finding any supporting evidence, to show how an unchecked example becomes accepted 'fact' unless the details are investigated."
+     }
+    ],
+    "steps": [
+     "State what was observed, where and when, and how you know; if the fact rests on someone else's example or a chain of citations, check it.",
+     "Collect the details: the contract terms, the prices actually charged, how the arrangement varies across cases.",
+     "Ask whether the phenomenon is a regularity, not a one-off: a rare stray observation in living behaviour need not overturn a regular pattern (卷五 p. 208), but an awkward fact may not simply be set aside as an exception (卷一 p. 89).",
+     "If the user's fact cannot be confirmed, say the analysis is conditional on it rather than explain a phenomenon that may not exist."
+    ]
+   },
+   "why": "Case 2 wording overstated Pigou's footnotes as about sharecropping; step 3 relied on an uncited page and omitted his warning against treating hard cases as exceptions."
+  },
+  {
+   "id": "M02",
+   "fixed": {
+    "cases": [
+     {
+      "id": "1.1-06",
+      "how": "Lester inferred from managers not knowing marginal product that wages do not equal marginal value product, which he classes as denying the antecedent."
+     },
+     {
+      "id": "1.1-04",
+      "how": "Testing whether private firms produce at minimum cost is a tautology under the definition of profit-seeking, so the test can never fail and has no content."
+     },
+     {
+      "id": "3.1-13",
+      "how": "He rejects Alchian's non-profit explanation of underpriced good seats: a non-profit seller could equally well price good seats high, and the same underpricing appears in Hong Kong where non-profit operation is hard to imagine, so the hypothesis does not generalise."
+     }
+    ],
+    "steps": [
+     "Write the implication as: if this observable change occurs, this observable result follows.",
+     "Write the refuting observation (A present, B absent) and check the test is not run the wrong way (from not-A to not-B).",
+     "Check each of the five untestable forms; a tautology can become useful only once constraints narrow it.",
+     "Check the prediction is restricted: a list of possible outcomes with no limit cannot be refuted.",
+     "If facts refute it, either abandon the theory or rescue it with added conditions, and rescue only when the price of doing so is not too high."
+    ]
+   },
+   "why": "Case 3 framed the Hong Kong evidence as a failed implication, which his own contrapositive rule does not support; step 5 overstated a preference for abandonment."
+  },
+  {
+   "id": "M12",
+   "fixed": {
+    "move": "Competition must be constrained or rent dissipation would destroy people, and every way of constraining it (private property, rank, regulation, custom and religion) can be read as a contract, explicit or implicit, voluntary or forced. When different contracts give the same production result, as share, wage and fixed-rent contracts do, the question becomes why one is chosen, and the answer lies in transaction costs (which he later takes to include information costs, 訊息費用, in place of risk; for the firm, the cost of knowing prices). The firm is one contract replacing another, not the firm replacing the market. His working routine: first view the arrangements as variants of a piece-rate contract to see what they share, then add constraint differences to explain why they differ.",
+    "steps": [
+     "Restate the arrangement as a contract: who gives up which right to whom, on what terms, and what competition it restrains.",
+     "Check whether alternative contracts would give the same resource use if transaction costs were zero; if so, the choice among them is what needs explaining.",
+     "Reduce the alternatives to a common form (payment by measured output) to see what is the same.",
+     "Name the observable constraint (measurement cost, the cost of knowing prices or other information, enforcement) that differs across cases, and predict which contract appears where.",
+     "Do not ask whether the institution is good; ask why it is there."
+    ],
+    "li": [
+     {
+      "anchor": "L14.S4.P04",
+      "what": "Li restates Coase's firm-for-market substitution as factor contracts replacing product contracts and treats a choice of institution as a choice of contract."
+     }
+    ],
+    "aa": {
+     "counterpart": "property-rights-shape-competition",
+     "relation": "Same root (Alchian's view that the rules deciding competition are property rights, which he credits at 卷四 p. 131), extended by him: every constraint on competition, rank and custom included, is a contract, and the choice among contracts is explained by observable transaction costs rather than by comparing how systems perform. Alchian and Allen also explain firm organisation, but through team production, shirking and a monitoring owner, which he rejects as resting on unobservables and reverses (not knowing prices causes shirking).",
+     "anchors": [
+      "ch01.p02",
+      "ch01.s04.s05.p01",
+      "ch22.s04.p03"
+     ],
+     "crosswalk": [
+      "CONTRACT",
+      "FIRM",
+      "STATE"
+     ]
+    }
+   },
+   "why": "The move text and step 4 glossed his later information-cost view as 'what cannot be known'; li missed a paragraph that teaches the move; aa omitted Alchian and Allen's own, rejected, account of the firm."
+  },
+  {
+   "id": "M13",
+   "fixed": {
+    "aa": {
+     "counterpart": "property-rights-shape-competition",
+     "relation": "Same family: both read competition and resource use through property rights, and both split private property into use, income and transfer rights (Alchian and Allen ch02.s02.p01). His version adds ownership as a fourth right only to dismiss it, holds that leaving even part of the income undefined dissipates rent just as undefined use does (the commons), and supplies the rent-versus-tax test of how clearly the income right is defined.",
+     "anchors": [
+      "ch02.s02.p01",
+      "ch22.s05.s09.p05",
+      "ch01.p02"
+     ],
+     "crosswalk": [
+      "COASE",
+      "DISSIPATION",
+      "STATE"
+     ]
+    },
+    "pitfalls": [
+     {
+      "text": "Using taxation to redistribute income, which blurs income rights and dissipates rent.",
+      "pages": [
+       {
+        "vol": 4,
+        "page": 119
+       }
+      ]
+     },
+     {
+      "text": "Focusing on formal ownership rather than on who holds the use and income rights.",
+      "pages": [
+       {
+        "vol": 4,
+        "page": 141
+       },
+       {
+        "vol": 4,
+        "page": 142
+       }
+      ]
+     }
+    ],
+    "note": "name_zh is a descriptive phrase taken from the title of 卷四 第四章 第一節 (4.4.1)."
+   },
+   "why": "The Alchian and Allen relation credited him with a rights split their book already makes; the ownership pitfall's clearest statement is on p. 142; the note misplaced the source of name_zh."
+  }
+ ]
+}

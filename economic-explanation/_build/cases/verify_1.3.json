@@ -1,0 +1,18 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "ok", "reason": ""},
+    {"index": 1, "verdict": "ok", "reason": "Both ranges checked. The case starts at the foot of p. 103 (the housing market) and runs through pp. 104-105; p. 106 does not name the university but relabels the waste just described as rent dissipation, which the conclusion relies on, so the range stands. P. 109 lists housing allocation under the second part of economics and p. 110 asks why the university rations by points. Points categories, the cadre-housing comparison and the public-asset constraint are all as printed."},
+    {"index": 2, "verdict": "fix", "reason": "price-control tag is not supported: pp. 105 and 109 treat queuing only as a non-price competition criterion that wastes waiting time and never mention a price ceiling. Tag removed, the two remaining tags fit. The rent-dissipation label is given on p. 106, so that page is added. Uncertain note updated.",
+     "fixed": {"problem_types": ["competition-criteria", "rent-dissipation"],
+               "pages": [{"vol": 1, "from": 105, "to": 106}, {"vol": 1, "from": 109, "to": 109}],
+               "uncertain": "A generic practice mentioned in two sentences with no place or time; p. 109 calls it queuing to shop. The rent-dissipation label comes from p. 106, which renames the waste described on p. 105 without naming queuing."}},
+    {"index": 3, "verdict": "fix", "reason": "commons-open-access tag is not supported: the page uses the episode for the waste caused by a speed-of-arrival criterion and says nothing about the diggings being unowned or open to all; the only link to open access is the p. 106 remark that this waste resembles open-sea fishing. Tag removed; the other two fit. Everything else matches p. 105.",
+     "fixed": {"problem_types": ["competition-criteria", "rent-dissipation"],
+               "uncertain": "No date given. The rent-dissipation label comes from p. 106, which renames the waste described on p. 105 without naming this episode."}},
+    {"index": 4, "verdict": "drop", "reason": "A general claim in one sentence on p. 106 with no place, episode or people; it is the inference he draws from the rent-dissipation point, not a situation used as a case."},
+    {"index": 5, "verdict": "ok", "reason": "Brief (one sentence on p. 106) but it has people and an act and is used to mark what falls inside economic analysis; fields match the page."},
+    {"index": 6, "verdict": "ok", "reason": ""},
+    {"index": 7, "verdict": "drop", "reason": "Hypothetical on p. 111: it is framed as what legislators would say if asked about some unnamed law, with no particular law, occasion or reply. It is a criticism of lay explanations with no situation attached."}
+  ],
+  "missed": []
+}

@@ -1,0 +1,12 @@
+[
+  {"pdf_page": 114, "char_errors": 0, "punct_errors": 1, "errors": ["utility功用 -> utility——功用 (dash missing)"], "structure_issues": [], "notes": "Single paragraph; only the em dash after utility is lost."},
+  {"pdf_page": 226, "char_errors": 0, "punct_errors": 0, "errors": [], "structure_issues": ["Two-line chapter title split into '#' line and '###' line (哲學性質 should be same heading)"], "notes": "Body text matches image exactly."},
+  {"pdf_page": 372, "char_errors": 0, "punct_errors": 0, "errors": [], "structure_issues": ["Table flattened into one run-on line (headings 勞工產量... and numbers merged)", "Table column header 英國葡萄牙 marked as ### heading, not a heading"], "notes": "Prose and all numbers match; only table layout lost."},
+  {"pdf_page": 440, "char_errors": 0, "punct_errors": 0, "errors": [], "structure_issues": [], "notes": "Clean."},
+  {"pdf_page": 554, "char_errors": 0, "punct_errors": 0, "errors": [], "structure_issues": [], "notes": "Clean; centred subheading correctly marked."},
+  {"pdf_page": 684, "char_errors": 1, "punct_errors": 1, "errors": ["註意力 -> 注意力", "成本— -> 成本——"], "structure_issues": [], "notes": "First em dash in the paired dash reduced to a single dash. 註/注 counted as an error (not a glyph variant); borderline."},
+  {"pdf_page": 767, "char_errors": 1, "punct_errors": 0, "errors": ["鷹品 -> 贋品"], "structure_issues": [], "notes": "Otherwise clean."},
+  {"pdf_page": 894, "char_errors": 1, "punct_errors": 2, "errors": ["下註 -> 下注", "結果—一望 -> 結果——一望", "窄的一私人 -> 窄的——私人"], "structure_issues": [], "notes": "Two em dashes damaged: one became single dash, one became the character 一."},
+  {"pdf_page": 1090, "char_errors": 0, "punct_errors": 2, "errors": ["向上一不要 -> 向上——不要", "Resource,\"' -> Resource,\""], "structure_issues": ["Two Buck references (1930 and 1937) merged into one paragraph; they are separate entries in the image"], "notes": "Dash read as the character 一; stray apostrophe after closing quote in bibliography."},
+  {"pdf_page": 1218, "char_errors": 1, "punct_errors": 0, "errors": ["valuein -> value in"], "structure_issues": [], "notes": "Math subscripts (qB, dA, dB) flattened to plain letters; not counted as errors. Extra space before 就 in NFED not counted."}
+]

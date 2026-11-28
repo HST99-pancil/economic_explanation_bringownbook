@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "drop", "reason": "Stylised and not used to argue about a situation: two one-sentence hypotheticals (p. 142-143) offered as logical counterexamples to Friedman's general-equilibrium argument, i.e. a criticism of a theory. If kept, two details need correcting: the page says the people's real income rises in the harvest case (not 'farm-produce consumers'), and the remark that total social income does not rise is made only of the education subsidy."},
+    {"index": 1, "verdict": "drop", "reason": "Stylised; pages and content are accurate (p. 143-144), but it only illustrates the distinction between demand and quantity demanded and the need to hold demand-side factors constant. No situation is argued about."},
+    {"index": 2, "verdict": "drop", "reason": "Stylised; accurately reported (p. 144, 146-147), but it only illustrates the methodological rule that an observable change in information, not an unobservable change of taste, yields a testable implication. No situation is argued about."},
+    {"index": 3, "verdict": "drop", "reason": "Stylised; accurately reported (p. 147), but it is a second illustration of the constant-taste assumption, not an argument about a situation."},
+    {"index": 4, "verdict": "ok", "reason": ""},
+    {"index": 5, "verdict": "ok", "reason": ""},
+    {"index": 6, "verdict": "ok", "reason": "Grades, sizes and the yolk-firmness basis are as printed; the standard-setting body is given on the page as 農林處."},
+    {"index": 7, "verdict": "fix", "reason": "The page does not report the 1969 Hong Kong study or any finding from it: it says only that the idea of a proxy quantity occurred to him in 1969 while investigating piece-rate contracts in Hong Kong factories, then gives a generic factory example. So the kind is not 'investigation' and the place and time of the example are not Hong Kong 1969. The page also says he used the idea again in 2002 when writing the first edition of volume 3.",
+     "fixed": {
+       "kind": "observed",
+       "place_time": "Factories in general (place and date of the example not stated); the proxy idea itself came to him in Hong Kong in 1969 while he was investigating piece-rate contracts, and he used it in his 1983 paper on the firm and again in 2002"
+     }},
+    {"index": 8, "verdict": "ok", "reason": ""},
+    {"index": 9, "verdict": "ok", "reason": ""},
+    {"index": 10, "verdict": "ok", "reason": "Minor: the page says rounds of different sizes often sell at one price, not always."},
+    {"index": 11, "verdict": "ok", "reason": "Only a parenthetical on p. 159, but he does give the practice an explanation (competition, single bottles on sale alongside, a discount for transaction-cost saving), so it stands as a short case."},
+    {"index": 12, "verdict": "fix", "reason": "Keep: though stylised, he introduces it expressly as the hypothetical that explains real clubs and their fees (the next entry), so it is used to argue about a situation. Numbers check (20 cost and price, 8 visits, average use value 50 over the eight visits, 3 visits at 50, fee 240 = 30 x 8). The conclusion drops his proviso: the angler keeps coming eight times only so long as the fee itself does not lower his demand.",
+     "fixed": {
+       "conclusion": "Charge 20 per visit plus an annual membership fee of 240 (30 times 8), with entry for members only. The fee is the consumer surplus of eight visits; provided the fee does not itself reduce his demand, he still comes eight times, because 20 a visit has little marginal effect whereas 50 a visit would cut visits sharply. The fee is a choice between all eight visits and none, the same as an all-or-nothing (全部或零) arrangement. How to set one fee when customers' demand curves differ is left to volume 3."
+     }},
+    {"index": 13, "verdict": "ok", "reason": ""},
+    {"index": 14, "verdict": "ok", "reason": ""},
+    {"index": 15, "verdict": "ok", "reason": "1997, 30, discounts, 40, revenue fall, 35 and the speculative 20 are all as printed. Minor: the page says only that a toll of 20 might perhaps bring in much more, a guess rather than a suggestion."},
+    {"index": 16, "verdict": "ok", "reason": ""},
+    {"index": 17, "verdict": "fix", "reason": "Merge with entry 18. He presents the two guesses as one pair made for the same publisher with the same method, one wrong and one right, and the lesson comes only from the contrast; neither guess is used on its own. Folded the books into this entry. The English romanisation of 周慧珺 is not on the page, so the name is left in Chinese.",
+     "fixed": {
+       "name_zh": "周慧珺書法影碟與兩本文集定價：一錯一對",
+       "name_en": "Pricing 周慧珺's calligraphy video and his own two books: one guess wrong, one right",
+       "place_time": "Not long before writing, for a certain publisher; the two books had been assembled a few years earlier and were priced in Hong Kong dollars; place otherwise not stated",
+       "phenomenon": "He guessed prices for two publications. For a calligraphy-teaching video by teacher 周慧珺 he reasoned that her demonstrations had no close substitute, that one lesson with a teacher costs a hundred-odd to 200, and that the video can be watched again and again, so demand should be inelastic at 50 and 100 should be safe; the price proved too high. For two books he had put together from earlier articles on education and scholarship he advised HK$100, double the usual, again because he saw no close substitute; the books still sold quite well.",
+       "constraint": "The price elasticity of demand, which he takes to depend mainly on the number and prices of substitutes and which cannot be known beforehand.",
+       "conclusion": "One guess wrong and one right with exactly the same method, and the wrong one was the video, which he judged to have even fewer substitutes than the books. Anyone who could reliably guess elasticities in advance would be immensely rich, and even roughly right guesses would earn a great deal; no such person has appeared, so the elasticity coefficient cannot be foreseen.",
+       "anchor_terms": ["周慧珺", "影碟", "兩本書"]
+     }},
+    {"index": 18, "verdict": "drop", "reason": "Duplicate of entry 17 after merging: the two price guesses are one paired case on p. 164. Its content (HK$100, double the usual price, no close substitute, sales still good) is folded into the fixed entry 17."},
+    {"index": 19, "verdict": "ok", "reason": "Kept separate from entry 20: he calls them two phenomena, each is a distinct market with its own known substitute, and each refutes the second law on its own. The taxi observation itself is on p. 166; p. 165 states the law being refuted, so the range is acceptable."},
+    {"index": 20, "verdict": "ok", "reason": "Kept separate from entry 19 (own substitute, the ferry, and its own evidence, the colleague's usage figures). Details as printed: figures from a toll rise many years earlier, a paper of fifty to sixty pages that no journal would take."}
+  ],
+  "missed": []
+}

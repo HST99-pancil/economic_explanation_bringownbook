@@ -1,0 +1,300 @@
+[
+  {
+    "id": "M01",
+    "verdict": "confirm",
+    "fixed": {},
+    "reason": "All four stated_at pages, both pitfall pages and both cases (卷四 pp. 84-85, 卷五 pp. 34-35) say what the draft says. Step 3 (one exception does not refute a regularity in living behaviour) rests on 卷五 p. 208, which is not cited in the entry but is accurate."
+  },
+  {
+    "id": "M02",
+    "verdict": "confirm",
+    "fixed": {},
+    "reason": "卷一 pp. 54, 56, 57, 58, 64 state the move as drafted; cases at 卷一 pp. 53, 57-58 and 卷三 p. 27 and both 李俊慧 paragraphs fit. The A&A relation (their probabilistic wording against his contrapositive test) matches ch02.s09."
+  },
+  {
+    "id": "M03",
+    "verdict": "correct",
+    "fixed": {
+      "cases": [
+        {
+          "id": "2.8-01",
+          "how": "His 1981 forecast that China would take the market road rested on a named, observed and stable change in transaction or institution costs."
+        },
+        {
+          "id": "1.2-05",
+          "how": "Run Run Shaw gives to universities selectively, not at random; he says calling Shaw generous explains nothing and that the task is to find the constraints under which giving, or giving for a name, rises. He does not name Shaw's own constraints."
+        },
+        {
+          "id": "1.6-05",
+          "how": "Why Hong Kong does not adopt school vouchers: he says saying pressure groups oppose them is not enough; one must find the constraints under which their opposition carries weight, with a demand curve doing the rest."
+        }
+      ]
+    },
+    "reason": "Stated_at and pitfalls check out (卷二 pp. 191-194, 卷一 pp. 71, 177). Case 1.2-05 overreached: on 卷一 p. 89 tax exemption and giving for a name are questions he poses about donors in general, not constraints he assigns to Shaw."
+  },
+  {
+    "id": "M04",
+    "verdict": "correct",
+    "fixed": {
+      "stated_at": [
+        {
+          "vol": 1,
+          "page": 88,
+          "what": "He states the postulate (maximizing under constraints), says whether human nature is selfish is irrelevant, and that calling every act selfish empties it unless constraint changes specify when an act will rise or fall."
+        },
+        {
+          "vol": 1,
+          "page": 89,
+          "what": "He says the difficulty is to show which constraints make self-interest produce cheating in one place and giving in another, and that allowing exceptions would bring down the whole theory."
+        },
+        {
+          "vol": 1,
+          "page": 58,
+          "what": "With idiots opening petrol stations he shows that a false assumption of maximizing can still predict correctly, because selection leaves only the stations beside roads."
+        },
+        {
+          "vol": 5,
+          "page": 208,
+          "what": "He says his way of handling axioms that cannot be observed is to interpret, revise and supplement them from observed regularities of behaviour, the survival-of-the-fittest angle he credits to Smith and above all to Alchian's 1950 paper; the point runs on to p. 209."
+        }
+      ],
+      "aa": {
+        "counterpart": "wealth-maximizing-postulate",
+        "relation": "Same starting point, handled differently: Alchian and Allen define self-interest broadly enough to include helping others and, like him, say the theory deduces behaviour and not a process of thought; he goes further, treating it as an arbitrary postulate whose truth is beside the point, which by itself is a tautology and which admits no exceptions.",
+        "anchors": [
+          "ch01.s03.p01",
+          "ch05.s05.p01"
+        ],
+        "crosswalk": [
+          "SELF"
+        ]
+      },
+      "note": "The survival reading of the axioms is at 卷五 pp. 208-209. 卷一 p. 90 (people cannot be selfish only sometimes) is kept as a pitfall page."
+    },
+    "reason": "The move text gives the survival reading but stated_at did not cite it; 卷五 p. 208 states it, so it replaces 卷一 p. 90, which stays under pitfalls (four-page limit). The A&A relation said they defend the postulate as a description of people; ch05.s05.p01 says the opposite (behaviour, not thought processes), so the relation is reworded."
+  },
+  {
+    "id": "M05",
+    "verdict": "correct",
+    "fixed": {
+      "li": [
+        {
+          "anchor": "L08.S1.P06",
+          "what": "Li states that the price in the law of demand is the relative (real) price in terms of other goods, not the money price."
+        }
+      ],
+      "aa": {
+        "counterpart": "full-price-incl-nonmoney-costs",
+        "relation": "Close: both count non-money costs as part of the price and both explain shipping-the-good-ones-out by a relative price change; he goes further, making the translation of every constraint into a price or cost the master step and keeping the law of demand as the only behavioural law.",
+        "anchors": [
+          "ch03.s03.s04.p01",
+          "ch01.s04.s04.p01",
+          "ch09.s02.p02"
+        ],
+        "crosswalk": [
+          "DEMAND"
+        ]
+      }
+    },
+    "reason": "The three stated_at pages (卷二 pp. 192-193, 卷一 p. 186) all state the move and three is within the two-to-four rule; 卷二 p. 193 is the canonical statement. The 李俊慧 paragraph cited (P07) is about quantity demanded being an intention and does not mention relative prices; P06 does. The relation claims both authors explain shipping the better goods, but no anchor supported it; ch09.s02.p02 does."
+  },
+  {
+    "id": "M06",
+    "verdict": "confirm",
+    "fixed": {},
+    "reason": "卷一 pp. 63, 174, 176, 178 and the cases at pp. 178-181 match; 卷五 p. 207 does call quantity demanded the one such variable he accepts. A&A ch08.s09.p01 treats the amount demanded as an average rate, as the relation says."
+  },
+  {
+    "id": "M07",
+    "verdict": "correct",
+    "fixed": {
+      "aa": {
+        "counterpart": "cost-as-forgone-alternative",
+        "relation": "Same move, shared with Alchian and Allen, who also define cost as the best alternative forgone and call the cost of a past act sunk and irrelevant to present choices; what is his own is the test 'highest forgone value unchanged, cost unchanged', the insistence on separating a change in the value of what is chosen from a change in its cost, and the remark that 'opportunity' is a redundant word.",
+        "anchors": [
+          "ch03.s01.p01",
+          "ch03.s03.s07.p02"
+        ],
+        "crosswalk": [
+          "COST"
+        ]
+      },
+      "li": [
+        {
+          "anchor": "L11.S2.P02",
+          "what": "Li states that without choice there is no cost, cost being the highest income given up."
+        },
+        {
+          "anchor": "L11.S2.P03",
+          "what": "Li explains that historical cost is not cost because nobody can choose again in the past."
+        }
+      ]
+    },
+    "reason": "He states it in his own way on 卷二 pp. 116-118 (definition, haircut, pool) and 卷五 p. 208; cases fit. But the only A&A anchor given (ch03.s03.s04.p01) is about the full cost of shopping time, not the highest-valued alternative or sunk cost; replaced with the anchors that say those things. 'Cost separate from an unwelcome outcome' was credited to A&A without support and is moved to his side. 李俊慧 teaches the move in 第十一講 and was left empty."
+  },
+  {
+    "id": "M08",
+    "verdict": "correct",
+    "fixed": {
+      "stated_at": [
+        {
+          "vol": 1,
+          "page": 105,
+          "what": "He shows that queueing, point systems, age and force as criteria all waste resources, and that market price is the only criterion without waste because winning requires producing more."
+        },
+        {
+          "vol": 2,
+          "page": 205,
+          "what": "He summarises price control theory: the controlled-away margin has no defined owner, competition dissipates it through other criteria such as queueing, and the market adopts the criterion that dissipates least under the constraints."
+        },
+        {
+          "vol": 4,
+          "page": 123,
+          "what": "He recounts the step that made the theory work: people act to reduce dissipation within their constraints, and those constraints decide which criteria replace price; on p. 124 he gives his first proposition, that income taken from a contracting party dissipates unless assigned to someone, through lower asset value, costlier contracts or both."
+        },
+        {
+          "vol": 5,
+          "page": 206,
+          "what": "He states that markets arise to reduce rent dissipation, with market price the only non-dissipating criterion, so visible transaction costs replace an invisible one."
+        }
+      ]
+    },
+    "reason": "All pages say what the draft says, but nothing in stated_at came from 卷四 第四章 第三節, which the old method.md used for 'shortage', and the move's claim that dissipation runs through changed contracts or lower asset value had no cited page; 卷四 pp. 123-124 state it. It replaces 卷二 p. 206, which adjoins p. 205 and stays cited under pitfalls."
+  },
+  {
+    "id": "M09",
+    "verdict": "correct",
+    "fixed": {
+      "cases": [
+        {
+          "id": "2.8-09",
+          "how": "Correcting Gordon on the open-sea fishery, he shows that rent is fully dissipated only at the margin and only with many identical fishers."
+        },
+        {
+          "id": "2.8-10",
+          "how": "Priced fishing-boat licences and unions limiting membership show that a constraint is keeping rent from dissipating, as the check predicts."
+        },
+        {
+          "id": "4.3-16",
+          "how": "Reworking Pigou's two roads, he shows the good road's rent is fully dissipated only when it is crowded enough to push cars onto a rent-free poor road, not at all when uncrowded, and only partly with a single road; drivers whose time is worth more still keep rent."
+        }
+      ]
+    },
+    "reason": "卷二 pp. 204, 207 and 卷五 pp. 206-207 state the check exactly as drafted, including its one-sidedness. The gloss on case 4.3-16 misstated Knight: on 卷四 pp. 92-96 Knight's point is that an owner would charge the toll; the three cases of full, no and partial dissipation are his own."
+  },
+  {
+    "id": "M10",
+    "verdict": "confirm",
+    "fixed": {},
+    "reason": "卷二 pp. 194, 197, 199, 213-214 and 卷五 p. 213 support every sentence; the buffet, cinema and Crusoe cases fit. The A&A relation is fair: ch02.s06.s02.p02 does call interior points inefficient."
+  },
+  {
+    "id": "M11",
+    "verdict": "confirm",
+    "fixed": {},
+    "reason": "卷二 p. 192, 卷四 pp. 30-33 and 卷五 pp. 207-209 support the move, the three cases and both pitfalls. Utility belongs here: at 卷五 pp. 207-208 he drops it on the same ground of observability and keeps only quantity demanded, so a separate move is not warranted."
+  },
+  {
+    "id": "M12",
+    "verdict": "correct",
+    "fixed": {
+      "cases": [
+        {
+          "id": "2.8-03",
+          "how": "The three farm contracts with identical production effects posed the question of contract choice, which he then applied to the firm."
+        },
+        {
+          "id": "1.9-01",
+          "how": "A lone peanut seller who joins a factory is viewed through piece rates as still selling his output to the manager, so it remains a product market; only time wages make the two markets look separate."
+        },
+        {
+          "id": "4.1-11",
+          "how": "Back-door dealing and cadre ranking seen in Guangzhou in 1979 led him to read ranking as an arrangement that constrains competition and lowers dissipation where private property is absent, and China's reform as a move from rank to assets."
+        }
+      ]
+    },
+    "reason": "卷四 pp. 41, 131, 卷二 p. 196 and 卷五 p. 213 state the move. Case 2.1-05 (shoeshine boy) shows product and factor markets are one market but the entry's gloss about firms as contract choices is not on the pages; 1.9-01 (卷一 pp. 229-230) shows the piece-rate reduction itself at work."
+  },
+  {
+    "id": "M13",
+    "verdict": "confirm",
+    "fixed": {},
+    "reason": "卷四 pp. 115-116, 119, 140-143 support the four rights, the two kinds of non-definition, the three marks of rent against tax and the transfer-right step (p. 143); cases and both 李俊慧 paragraphs fit."
+  },
+  {
+    "id": "M14",
+    "verdict": "correct",
+    "fixed": {
+      "move": "Once an investment is made, the outlay is history and not cost. What remains is direct cost (直接成本), which by his law of cost (成本定律) is whatever is paid according to measured output and is avoided by not producing, and overhead (上頭成本), which he recasts as a rent. Overhead is not allocated from the top down: the market sets each product's price, the margins over direct cost add up to the overhead rent, and entrants' need to make a like investment protects it; the seller takes what competition allows and aims at the largest total rent. Where resources stand idle, direct and marginal cost fall into a grey zone, so price differences between buyers (價格分歧) follow from idle resources plus information costs, not from differing elasticities; a busy seller may instead hold price down so that orders queue, since crowding (擠迫) makes direct cost definite and raises total rent.",
+      "steps": [
+        "Split the firm's outlays into direct costs (paid by measured output, avoided by not producing) and sunk outlays; drop the latter.",
+        "Treat what each product earns above direct cost as a contribution to overhead rent set by competition, not by the seller's cost accounts.",
+        "Ask whether resources are idle; if so, direct and marginal cost are unclear: expect the seller to vary price to fill capacity, and add information costs to explain which buyers pay more.",
+        "If instead customers queue and price is not raised, read it as crowding chosen to make costs definite and maximise total rent, not as a price set too low.",
+        "Test with variation in idleness: as capacity fills (a queue, a full hotel, cancelled flights), price differences should shrink."
+      ],
+      "stated_at": [
+        {
+          "vol": 2,
+          "page": 165,
+          "what": "He says overhead is a rent obtained by summing each product's market-set margin over direct cost, not a sum allocated first, and that a seller who claims to add plant cost into the price is not telling the truth."
+        },
+        {
+          "vol": 2,
+          "page": 168,
+          "what": "He summarises that overhead must be viewed as rent determined from below by market prices and protected by entrants' costs, and that without it competition and pricing cannot be explained."
+        },
+        {
+          "vol": 3,
+          "page": 216,
+          "what": "He offers idle resources plus information costs as the constraint change that explains price discrimination, without elasticities."
+        },
+        {
+          "vol": 3,
+          "page": 194,
+          "what": "In his crowding theory he says an owner adjusts crowding through price: crowding removes the grey zone so that direct and marginal cost become definite, and up to a point raises the total rent on overhead, which is how full capacity should be defined."
+        }
+      ],
+      "cases": [
+        {
+          "id": "3.7-19",
+          "how": "Wide airline discounts with empty seats and more frequent flight cancellations later, as discounts narrowed, support idle capacity as the cause of price differences."
+        },
+        {
+          "id": "3.6-11",
+          "how": "A maker of brocade boxes keeps customers queueing and does not raise price when busy; crowding the workshop makes marginal cost definite and pushes the rent on plant, tools and name to its peak."
+        },
+        {
+          "id": "1.9-02",
+          "how": "He finds the elasticity theory of price discrimination at odds with what he observed and replaces it with idle resources, which his field checks support."
+        },
+        {
+          "id": "2.6-09",
+          "how": "A factory owner who says his plant cost must enter the quoted price is in fact charging what competition allows; the plant cost is history and the margin is rent."
+        }
+      ],
+      "aa": {
+        "counterpart": "cost-as-forgone-alternative",
+        "relation": "Partly shared and partly rejected: Alchian and Allen agree that past investment does not govern output once made and call the earnings of an existing plant a quasi-rent, but they explain price discrimination by differing elasticities and marginal revenues, which he rejects in favour of idle capacity plus information costs.",
+        "anchors": [
+          "ch16.s16.p01",
+          "ch17.s07.p01",
+          "ch20.s03.p03"
+        ],
+        "crosswalk": [
+          "OVERHEAD",
+          "DISCRIM"
+        ]
+      },
+      "glossary_terms": [
+        "上頭成本",
+        "直接成本",
+        "成本定律",
+        "擠迫",
+        "價格分歧"
+      ],
+      "note": "The candidate 'pricing arrangement that recovers overhead' was reframed: he does not present price discrimination as a device to recover overhead but as following from idle resources and information costs (卷三 pp. 216-218), tied to overhead through the law of cost and the grey zone (卷三 pp. 178, 194, 217). 卷一 p. 238 is cited through case 1.9-02. Bundling (卷三 第七章 第三節) was not opened and is left out."
+    },
+    "reason": "The reframing is right: 卷二 pp. 164-165, 168 say overhead is a rent set, protected and divided by the market, and 卷三 pp. 216-218 explain price differences by idle resources plus information costs. But the entry jumped from 卷二 to price discrimination without the link he gives in 卷三 第六章: the law of cost (p. 178) and the crowding theory (pp. 192-194), where pricing is used to maximise overhead rent. Added to move, steps, stated_at (replacing 卷一 p. 238, a one-line report) and cases. The A&A quasi-rent claim had no anchor; ch17.s07.p01 supplies it."
+  }
+]

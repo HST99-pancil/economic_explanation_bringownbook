@@ -1,0 +1,55 @@
+{
+  "entries": [
+    {"index": 0, "verdict": "ok", "reason": ""},
+    {"index": 1, "verdict": "ok", "reason": "Source description matches the page (an unnamed economist writing in a Hong Kong newspaper twenty-odd years earlier); nobody is named who is not on the page."},
+    {"index": 2, "verdict": "fix", "reason": "The value-judgment remark on p. 212 has no stated subject and follows the statement of both contradictory views; the entry pins it on the no-charge prescription alone and attaches 'subsidise-and-regulate', which comes from the preceding paragraph.",
+     "fixed": {"conclusion": "Cheung says the literature holds two contradictory views of charging for public goods: full price discrimination to reach the Pareto condition, versus charging nothing because marginal cost is zero. He grants that pricing below average cost means private losses and that pricing at or above it exceeds marginal cost, and calls the conclusion that follows (no charge, or government subsidy with price regulation) a commonplace. He then remarks, without saying which view he means, that this is an interesting value judgment that cannot explain market phenomena, though it can explain the behaviour of some politicians and economists."}},
+    {"index": 3, "verdict": "ok", "reason": "Merge matches the page: the Guangzhou case follows the Hong Kong one in the same paragraph, introduced as a like case, under a single conclusion."},
+    {"index": 4, "verdict": "ok", "reason": ""},
+    {"index": 5, "verdict": "ok", "reason": ""},
+    {"index": 6, "verdict": "fix", "reason": "'partly' is not on the page: p. 213 says flatly that he went on to win the Nobel prize by opposing private production of public goods.",
+     "fixed": {"phenomenon": "Each copy of Samuelson's textbook is a private good while the ideas in it are shared; by selling his ideas tied to the books he grew rich, and then, as Cheung puts it with a laugh, won the Nobel prize in economics by opposing private production of public goods."}},
+    {"index": 7, "verdict": "ok", "reason": "Source description matches the page (several unnamed masters); no one is named."},
+    {"index": 8, "verdict": "ok", "reason": "Merge matches the page: the apple is introduced on p. 217 as a like case to the diamond and carried onto p. 218 to the same point about pricing by the private attribute."},
+    {"index": 9, "verdict": "ok", "reason": "Note only: on p. 218 the man holding her hand is the author himself, speaking in the first person; 'one man' is not wrong."},
+    {"index": 10, "verdict": "ok", "reason": ""},
+    {"index": 11, "verdict": "ok", "reason": "Source description matches the page: the economists are unnamed, and he says he once showed the example to be a myth. No name is supplied that the body pages lack."},
+    {"index": 12, "verdict": "fix", "reason": "Constraint adds 'cannot be fenced off', which p. 219 does not say of ideas; the page says only that ideas are a public good and that he has no way of selling his lasting ideas in the market so that they stop being his.",
+     "fixed": {"constraint": "Ideas are a public good (共用品), and he has no way of selling his lasting ideas in the market so that they cease to be his; idea creation often cannot be traded in a market."}},
+    {"index": 13, "verdict": "fix", "reason": "place_time supplies 'China'; p. 220 gives only the time, over nine hundred years ago.",
+     "fixed": {"place_time": "Over nine hundred years ago; no place given"}},
+    {"index": 14, "verdict": "ok", "reason": "Merge matches the page: the big screens and the selectively given tickets are consecutive sentences of one paragraph (pp. 220-221) applying the same exclusion argument. The uncertain note on the equilibrium sentence is fair."}
+  ],
+  "missed": [
+    {
+      "name_zh": "蘋果：私用品的需求",
+      "name_en": "Apples as the private-good benchmark",
+      "kind": "stylised",
+      "place_time": "",
+      "phenomenon": "At one yuan an apple, he would take two and the reader three, so together they demand five; the market demand adds quantities at each price. Later he returns to apples: one eater goes down to the core while another takes a few bites and throws the rest away, so their marginal use values (邊際用值) differ.",
+      "constraint": "One person eating a whole apple means no one else can eat that same apple (exclusive use).",
+      "conclusion": "For a private good (私用品) market demand is summed horizontally (向右橫加). Unequal marginal use values between people are not peculiar to public goods, and he asks rhetorically whether government should intervene over apples.",
+      "problem_types": ["public-goods", "pricing-arrangement"],
+      "terms_zh": ["私用品", "向右橫加", "邊際用值", "需求量"],
+      "pages": [{"vol": 1, "from": 209, "to": 209}, {"vol": 1, "from": 213, "to": 213}],
+      "anchor_terms": ["蘋果", "需求量", "核心"],
+      "source": "own",
+      "uncertain": "Two short uses of the same example, joined here; the apple's eating-versus-looking use on pp. 217-218 is already in the diamonds-and-apples entry."
+    },
+    {
+      "name_zh": "鑽石幾量作價與西瓜論隻",
+      "name_en": "Choice of the unit priced: diamonds by several measures, watermelons by the piece",
+      "kind": "observed",
+      "place_time": "",
+      "phenomenon": "For private goods the measure chosen for pricing usually excludes nonpayers by its nature. Valuable diamonds are priced on several measures added together, while watermelons at a bumper harvest are not weighed but priced by the piece.",
+      "constraint": "Measuring has a cost and so does policing performance; the seller picks the measure with these in view.",
+      "conclusion": "From the buyer's side, cheating mostly arises in the qualities that are not measured and priced, which is why a seller's or shop's reputation matters. He attributes all this to transaction or information costs (交易或訊息費用) and defers the discussion.",
+      "problem_types": ["measurement-enforcement", "pricing-arrangement", "information-cost"],
+      "terms_zh": ["選量作價", "量度", "監管", "聲譽", "訊息費用"],
+      "pages": [{"vol": 1, "from": 220, "to": 220}],
+      "anchor_terms": ["西瓜", "豐收", "聲譽"],
+      "source": "own",
+      "uncertain": "Brief; he says it is taken up later."
+    }
+  ]
+}

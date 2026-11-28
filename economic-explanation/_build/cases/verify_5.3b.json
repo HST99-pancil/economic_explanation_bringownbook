@@ -1,0 +1,25 @@
+{
+  "entries": [
+    {"index": 17, "verdict": "ok", "reason": ""},
+    {"index": 18, "verdict": "ok", "reason": ""},
+    {"index": 19, "verdict": "ok", "reason": ""},
+    {"index": 20, "verdict": "ok", "reason": ""},
+    {"index": 21, "verdict": "ok", "reason": ""},
+    {"index": 22, "verdict": "ok", "reason": ""},
+    {"index": 23, "verdict": "fix", "reason": "page range one too wide: p. 162 holds only the lead-in half-sentence; the quantity-theory case and both anchor terms are on pp. 163-164",
+     "fixed": {"pages": [{"vol": 5, "from": 163, "to": 164}]}},
+    {"index": 24, "verdict": "fix", "reason": "overstates Friedman's view: the page says a large country can hardly use the currency-board anchor, not that it cannot",
+     "fixed": {"phenomenon": "Meltzer's proposal to control base money was popular in Europe and the US for a while but ran into difficulties, and under Greenspan the Fed switched to controlling interest rates; Friedman first disagreed, later did not object. Greenspan held great power over the US economy and the world watched his every move. Friedman's view was that a large country would find it hard to use the currency-board anchor a small country can."}},
+    {"index": 25, "verdict": "ok", "reason": "Kept as stylised: it is his design, but he uses it to argue about China's actual position (why it has not been adopted, what China could do) and the entry states nothing as observed."},
+    {"index": 26, "verdict": "ok", "reason": ""},
+    {"index": 27, "verdict": "ok", "reason": ""},
+    {"index": 28, "verdict": "ok", "reason": ""},
+    {"index": 29, "verdict": "fix", "reason": "the sentence comparing the losses of the unemployed with other buyers' losses is garbled on p. 172; the entry's reading is plausible but should be flagged",
+     "fixed": {"uncertain": "The last sentence on US unemployment (p. 172) is unclear as printed; the comparison of the unemployed workers' losses with other buyers' losses is the reader's best reading."}},
+    {"index": 30, "verdict": "fix", "reason": "place_time '2000s' is supplied; the page dates only the Iraq invasion (2003) and says the three acts came when China began buying US bonds heavily",
+     "fixed": {"place_time": "United States and China; at the time China began buying US bonds heavily (only the 2003 Iraq invasion is dated); article of December 2012"}},
+    {"index": 31, "verdict": "fix", "reason": "conclusion drops the page's condition that the financial centre is worth much to the country only if it is run properly; nothing is claimed about the dinosaur-egg example beyond the anchor term, which is correct",
+     "fixed": {"conclusion": "Every international financial centre of note has an open capital account; opening would not greatly increase outflows, which already occur, and would clear away the existing channels without closing underground banks. He does not claim the controls exist to facilitate corruption (though his general theory of corruption says controls arise to make corruption easier), but opening buys an international financial centre which, if run properly, would be worth a great deal to the country."}}
+  ],
+  "missed": []
+}

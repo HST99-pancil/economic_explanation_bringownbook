@@ -1,0 +1,90 @@
+[
+ {
+  "id": "3.2-11",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "3.3-02",
+  "verdict": "substantive",
+  "faults": [
+   {
+    "field": "other",
+    "kind": "not a case",
+    "note": "p. 89: the granddaughter is a two-sentence aside in the chapter opening that only illustrates the dictionary sense of monopoly (one seller in a market); he moves straight on to the economic definition (a downward-sloping demand curve) and never uses the anecdote for any argument. This is an example that only illustrates a definition, which the rules exclude. The entry's own uncertain field says it was kept for showing the literal meaning of monopoly, which is the excluded use."
+   }
+  ],
+  "fixed": {
+   "drop": true
+  }
+ },
+ {
+  "id": "3.3-10",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "3.3-16",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "3.4-02",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "3.4-06",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "3.4-13",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "3.4-21",
+  "verdict": "minor",
+  "faults": [
+   {
+    "field": "constraint",
+    "kind": "other",
+    "note": "The entry says theft, illegal leakage and independent discovery are each hard to prove. p. 130 says it is hard to prove theft, to prove illegal leakage, or to prove that the other party did NOT come up with the knowledge on his own. The third item is inverted: the difficulty is in ruling out independent discovery, not in proving it. The sense of the case is unchanged."
+   }
+  ],
+  "fixed": {
+   "constraint": "A secret holder can in principle stop free use but cannot forbid others from finding the secret out by fair means or their own research, so whether a trade secret is a property right at all is open to dispute; proving theft or illegal leakage, or proving that the other side did not work the knowledge out independently, is in every case difficult."
+  }
+ },
+ {
+  "id": "3.4-27",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "3.4-37",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "3.5-02",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ },
+ {
+  "id": "3.5-11",
+  "verdict": "clean",
+  "faults": [],
+  "fixed": {}
+ }
+]

@@ -1,0 +1,84 @@
+{
+  "entries": [
+    {
+      "index": 0,
+      "verdict": "fix",
+      "reason": "He specifies the worker's contribution as the value of his average (explicitly not marginal) daily product less the wage; the entry drops that qualifier. The conclusion recorded is drawn on pp. 79-80 (first and third of his three points), so the page range is two short.",
+      "fixed": {
+        "phenomenon": "A worker joins a factory. His contribution to society is the value of his daily average product (he stresses average, not marginal) less his daily wage, but because of diminishing marginal product every other worker's marginal product falls a little when he joins, and those small falls add up to a loss to society.",
+        "pages": [{"vol": 4, "from": 78, "to": 80}]
+      }
+    },
+    {
+      "index": 1,
+      "verdict": "fix",
+      "reason": "The last part of the conclusion (zero divergence is utopian; measuring externality by the size of the divergence is doubtful) runs over onto the top of p. 80, which the range leaves out.",
+      "fixed": {
+        "pages": [{"vol": 4, "from": 78, "to": 81}]
+      }
+    },
+    {"index": 2, "verdict": "ok", "reason": ""},
+    {"index": 3, "verdict": "ok", "reason": "The cost-saving point is stated in the section's closing summary on p. 82, not on p. 80; consistent with the text."},
+    {"index": 4, "verdict": "ok", "reason": ""},
+    {"index": 5, "verdict": "ok", "reason": ""},
+    {"index": 6, "verdict": "ok", "reason": ""},
+    {"index": 7, "verdict": "ok", "reason": ""},
+    {
+      "index": 8,
+      "verdict": "fix",
+      "reason": "The text does not say that the farmer pays for pollination when alfalfa is grown for seed; it says only that the bees then get very little nectar. That half of the constraint was supplied by the reader.",
+      "fixed": {
+        "constraint": "When alfalfa is grown for seed the bees get very little nectar; the text leaves the consequence for the hive rental implicit. When it is grown only as cattle feed and not for seed, pollination is worth nothing but nectar is plentiful, so the beekeeper pays the farmer to place hives on the farm."
+      }
+    },
+    {"index": 9, "verdict": "ok", "reason": ""},
+    {"index": 10, "verdict": "ok", "reason": ""},
+    {
+      "index": 11,
+      "verdict": "fix",
+      "reason": "One of the terms_zh is a phrase the reader composed; it does not occur in the book. Everything else checks against pp. 87-88.",
+      "fixed": {
+        "terms_zh": ["外部效應", "機場", "物業之價", "捆綁"]
+      }
+    },
+    {"index": 12, "verdict": "ok", "reason": ""},
+    {"index": 13, "verdict": "ok", "reason": ""},
+    {"index": 14, "verdict": "ok", "reason": ""},
+    {"index": 15, "verdict": "ok", "reason": ""},
+    {"index": 16, "verdict": "ok", "reason": ""},
+    {"index": 17, "verdict": "ok", "reason": ""},
+    {"index": 18, "verdict": "ok", "reason": ""},
+    {"index": 19, "verdict": "ok", "reason": ""},
+    {
+      "index": 20,
+      "verdict": "fix",
+      "reason": "The two sentences on p. 98 say only that under price control customers queue, that queuing time is a cost, and that it partly replaces the good's value. Waiting time as the rationing criterion is the reader's addition from his price-control theory elsewhere.",
+      "fixed": {
+        "constraint": "Price control, under which customers have to queue; the time spent queuing is a cost. He gives no further mechanism at this point."
+      }
+    },
+    {"index": 21, "verdict": "ok", "reason": ""},
+    {"index": 22, "verdict": "ok", "reason": ""},
+    {"index": 23, "verdict": "ok", "reason": ""},
+    {"index": 24, "verdict": "ok", "reason": "The first sentence of the constraint (a substitute supply removing the licence rent) is the reader's summary of a causal chain the text gives only by sequence and by the subsection heading; it does not misstate him."},
+    {
+      "index": 25,
+      "verdict": "fix",
+      "reason": "Page range too wide: p. 106 is the stylised costless-road analysis (entry 26) and does not describe the holiday jam, which is on p. 105 and returns on pp. 108-109.",
+      "fixed": {
+        "pages": [{"vol": 4, "from": 105, "to": 105}, {"vol": 4, "from": 108, "to": 109}]
+      }
+    },
+    {"index": 26, "verdict": "ok", "reason": ""},
+    {
+      "index": 27,
+      "verdict": "fix",
+      "reason": "The text says only that they feared scrambling behaviour would cause confusion; that drivers would be rushing to beat the higher charge is the reader's gloss.",
+      "fixed": {
+        "constraint": "Congestion keeps changing, so the ideal toll would have to keep changing; transaction costs make that adjustment hard and information costs mean frequent changes can cause confusion. They feared a scramble among users would cause chaos; he does not say more about the scramble."
+      }
+    },
+    {"index": 28, "verdict": "ok", "reason": ""}
+  ],
+  "missed": []
+}
