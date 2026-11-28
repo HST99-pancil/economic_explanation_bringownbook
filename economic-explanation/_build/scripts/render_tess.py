@@ -20,6 +20,11 @@ def work(p):
 
 
 if __name__ == "__main__":
+    need_tesseract()
+    for needed in (PDF_LOCAL, os.path.join(TESSDATA, "chi_tra.traineddata")):
+        if not os.path.exists(needed):
+            sys.exit("Missing %s. Copy your scan to book.pdf and chi_tra.traineddata to tessdata, both in the "
+                     "working folder (CHEUNG17_CACHE); see the README." % needed)
     os.makedirs(IMG, exist_ok=True); os.makedirs(TSV, exist_ok=True)
     pages = range(int(sys.argv[1]) if len(sys.argv) > 1 else 1, (int(sys.argv[2]) if len(sys.argv) > 2 else N_PAGES) + 1)
     with Pool(8) as pool:

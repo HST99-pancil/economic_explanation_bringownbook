@@ -85,7 +85,7 @@ The first command writes `li16_paragraphs.parquet` and `li16_sections.parquet`. 
 
 This takes hours and some setup. The pipeline reads each page with two OCR engines and a third as tie-breaker.
 
-1. Install the tools: `pip install pymupdf rapidocr onnxruntime`, and [Tesseract](https://github.com/tesseract-ocr/tesseract) with the `chi_tra` model from `tessdata_best`.
+1. Install the tools: `pip install pymupdf rapidocr onnxruntime`, and [Tesseract](https://github.com/tesseract-ocr/tesseract) with the `chi_tra` model from `tessdata_best`. If the `tesseract` program is not on your PATH, set the environment variable `TESSERACT` to its full path (on Windows the scripts also look in `C:\Program Files\Tesseract-OCR`).
 2. Choose a working folder for page images and OCR output (about 0.5 GB) and set `CHEUNG17_CACHE` to it. The default is `~/bookbuild/cheung17`.
 3. Copy your PDF to `$CHEUNG17_CACHE/book.pdf`, and put `chi_tra.traineddata` in `$CHEUNG17_CACHE/tessdata/`.
 4. Run the pipeline, in this order, from `economic-explanation/_build/scripts/`:
@@ -100,11 +100,15 @@ This takes hours and some setup. The pipeline reads each page with two OCR engin
 Things to know before you start:
 
 - **The pipeline was written for one particular scan**: a 1,286-page PDF of the 花千樹 2017 edition. `structure.py` holds that PDF's outline (the PDF page where each chapter starts), `common.py` holds its page count, and `cheung.py` holds the offset between PDF pages and printed pages for each volume (`OFFSET`). With a different scan you must edit all three.
-- **`proofread_patches.json`** holds 668 small corrections found by proofreading that scan's OCR against the page images. `assemble.py` applies a correction only where its snippet occurs exactly once on its page, so with a different scan most will simply not apply.
+- **`proofread_patches.json`** holds 668 small corrections found by proofreading that scan's OCR against the page images. `assemble.py` applies a correction only where its snippet occurs exactly once on its page, so with a different scan most will simply not apply. With the same scan about 370 apply; the build's own rules have already fixed the rest.
 - **Section summaries are not included.** `assemble.py` writes the sections file without them. To add them, run `summaries_prep.py`, have a model summarise each batch in its own words, save the result as `_build/summaries.json`, and run `assemble.py` again. `sections` then searches titles and summaries; without summaries it searches titles only.
 - **Three pages were typed by hand** in the original build because OCR failed on them; `cheung17_qa_report.md` says which. Yours will be whatever the OCR gives.
 - `cheung17_qa_report.md` describes the method, the checks and the known weak spots in full.
-- This release has not been rebuilt from scratch on a clean computer. Expect to fix small things.
+- **What has been tested.** On 28 November 2026 the build was run from a fresh clone of this repository, on the computer that holds the original scan:
+  - the three OCR steps on a 20-page sample, in an empty working folder: the page text came out identical to the original build, character for character (about three minutes for 20 pages with 4 workers, so allow three to four hours for the whole book);
+  - `assemble.py` on the whole book, from existing OCR output: 1,283 of 1,286 pages identical to the original index, with every printed page number, chapter and section the same. The three that differ are the hand-typed pages;
+  - the test set afterwards: 57 of 57 passed, without section summaries.
+- **What has not been tested:** a full OCR run of all 1,286 pages from scratch, a different computer, another operating system, or a different scan.
 
 ### The finding aids
 
@@ -119,7 +123,7 @@ python economic-explanation/_build/tests/run_tests.py --skill skills/economic-ex
 ```
 
 - Before you build anything, only the glossary, crosswalk, moves and file tests can pass.
-- After both builds, all should pass if your scan is the same edition and the OCR is good. The page tests check that a given printed page carries a given term, so they also tell you whether your page offsets are right. A few search tests expect a page among the top five results and can shift with OCR differences.
+- After both builds, all should pass if your scan is the same edition and the OCR is good (they did in the test described above). The page tests check that a given printed page carries a given term, so they also tell you whether your page offsets are right. A few search tests expect a page among the top five results and can shift with OCR differences.
 - `--list` prints the questions; `--id D05` shows one test's output.
 
 ## Rules the skill follows
